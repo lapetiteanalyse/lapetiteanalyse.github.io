@@ -1,0 +1,289 @@
+{
+ "maj": "2026-12-26",
+ "aujourdhui": "cry-ars-2026-12-27",
+ "historique": [
+  {
+   "date": "2026-12-21",
+   "sport": "foot",
+   "avis": "Victoire de FC Porto",
+   "logo": "FCP",
+   "ctx": "À Famalicão · Liga Portugal",
+   "score": "3-4",
+   "ok": true
+  },
+  {
+   "date": "2026-12-22",
+   "sport": "basket",
+   "avis": "Victoire des Lakers",
+   "logo": "LAL",
+   "ctx": "Contre Indiana · NBA",
+   "score": "109-108",
+   "ok": true
+  },
+  {
+   "date": "2026-12-23",
+   "sport": "foot",
+   "avis": "Victoire du Sporting",
+   "logo": "SCP",
+   "ctx": "Contre Estoril · Liga Portugal",
+   "score": "3-1",
+   "ok": true
+  },
+  {
+   "date": "2026-12-24",
+   "sport": "basket",
+   "avis": "Victoire de Minnesota",
+   "logo": "MIN",
+   "ctx": "À Milwaukee · NBA",
+   "score": "104-96",
+   "ok": true
+  },
+  {
+   "date": "2026-12-25",
+   "sport": "basket",
+   "avis": "Victoire de Boston",
+   "logo": "BOS",
+   "ctx": "Contre Miami · NBA",
+   "score": "131-85",
+   "ok": true
+  },
+  {
+   "date": "2026-12-26",
+   "sport": "foot",
+   "avis": "Aston Villa ne perd pas",
+   "logo": "AVL",
+   "ctx": "Contre Leeds · Premier League",
+   "score": "2-0",
+   "ok": true
+  },
+  {
+   "date": "2026-12-27",
+   "sport": "basket",
+   "avis": "Victoire de Memphis",
+   "logo": "MEM",
+   "ctx": "Aux Clippers · NBA, 4h30",
+   "score": null,
+   "ok": null
+  }
+ ],
+ "matchs": {
+  "cry-ars-2026-12-27": {
+   "sport": "foot",
+   "competition": "Premier League",
+   "date": "2026-12-27",
+   "heure": "20h00",
+   "lieu": "Selhurst Park",
+   "dom": {
+    "ab": "CRY",
+    "nom": "Crystal Palace",
+    "court": "Palace",
+    "rang": "19e",
+    "pts": 12,
+    "vnd": "3-3-10"
+   },
+   "ext": {
+    "ab": "ARS",
+    "nom": "Arsenal",
+    "court": "Arsenal",
+    "rang": "1er",
+    "pts": 37,
+    "vnd": "11-4-1"
+   },
+   "avis": "Victoire d'Arsenal",
+   "flammes": 4,
+   "proba": {
+    "dom": 12.5,
+    "nul": 17.9,
+    "ext": 69.6
+   },
+   "cles": [
+    {
+     "titre": "10 sur 10",
+     "detail": "Arsenal a marqué lors de ses 10 derniers matchs de championnat"
+    },
+    {
+     "titre": "1 victoire",
+     "detail": "pour Palace sur ses 10 derniers matchs de championnat"
+    },
+    {
+     "titre": "3 sur 3",
+     "detail": "Arsenal a gagné ses 3 derniers déplacements à Selhurst Park"
+    }
+   ],
+   "forme": {
+    "dom": [
+     [
+      "N",
+      "2-2",
+      "À Sunderland"
+     ],
+     [
+      "V",
+      "2-1",
+      "Man United"
+     ],
+     [
+      "N",
+      "3-3",
+      "À Aston Villa"
+     ],
+     [
+      "D",
+      "1-2",
+      "À Chelsea"
+     ],
+     [
+      "D",
+      "2-3",
+      "Hull"
+     ]
+    ],
+    "ext": [
+     [
+      "V",
+      "3-2",
+      "Man United"
+     ],
+     [
+      "V",
+      "4-1",
+      "Bournemouth"
+     ],
+     [
+      "N",
+      "1-1",
+      "À Tottenham"
+     ],
+     [
+      "N",
+      "1-1",
+      "À Brentford"
+     ],
+     [
+      "N",
+      "2-2",
+      "Man City"
+     ]
+    ]
+   },
+   "stats10": {
+    "titre": "Les 10 derniers matchs de championnat",
+    "lignes": [
+     [
+      "Buts marqués",
+      13,
+      18
+     ],
+     [
+      "Buts encaissés",
+      26,
+      9
+     ],
+     [
+      "Victoires",
+      1,
+      6
+     ],
+     [
+      "Défaites",
+      7,
+      0
+     ]
+    ]
+   },
+   "grille": {
+    "titre": "Arsenal marque à chaque match",
+    "ab": "ARS",
+    "valeurs": [
+     1,
+     2,
+     1,
+     1,
+     2,
+     2,
+     1,
+     1,
+     4,
+     3
+    ],
+    "resume": "10 sur 10"
+   },
+   "h2h": {
+    "titre": "Les 3 derniers matchs à Selhurst Park",
+    "lignes": [
+     [
+      "Mai 2026",
+      "1-2"
+     ],
+     [
+      "Déc. 2024",
+      "1-5"
+     ],
+     [
+      "Août 2023",
+      "0-1"
+     ]
+    ],
+    "note": "Arsenal : 9 victoires et 1 nul sur les 10 derniers face-à-face."
+   },
+   "classement": [
+    [
+     1,
+     "ARS",
+     "Arsenal",
+     37
+    ],
+    [
+     2,
+     "BRI",
+     "Brighton",
+     33
+    ],
+    [
+     3,
+     "MCI",
+     "Man City",
+     31
+    ],
+    [
+     "…"
+    ],
+    [
+     18,
+     "IPS",
+     "Ipswich",
+     13
+    ],
+    [
+     19,
+     "CRY",
+     "Crystal Palace",
+     12
+    ],
+    [
+     20,
+     "MUN",
+     "Man United",
+     11
+    ]
+   ],
+   "homme": {
+    "nom": "Kai Havertz",
+    "club": "ARS",
+    "photo": "",
+    "texte": "Buteur décisif contre Liverpool (1-0) et contre Man United (3-2) cette saison.",
+    "chiffres": [
+     [
+      "1-0",
+      "à Liverpool"
+     ],
+     [
+      "3-2",
+      "contre Man United"
+     ]
+    ]
+   },
+   "compos": "Les compositions officielles arrivent environ 1 heure avant le coup d'envoi. Reviens vérifier ici."
+  }
+ }
+}

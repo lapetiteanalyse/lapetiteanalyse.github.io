@@ -2,247 +2,226 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#060a18">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>La Petite Analyse</title>
-<meta name="description" content="Un match analysé chaque jour : classement, forme, face-à-face, homme à suivre. La série complète, réussie ou ratée, rien n'est supprimé.">
+<meta name="description" content="Un match analysé chaque jour : classement, forme, face-à-face, homme à suivre. Toute la série, réussie ou ratée, rien n'est supprimé.">
 <link rel="icon" href="img/favicon.png">
-<style>@font-face{font-family:"Bebas Neue";src:url(fonts/BebasNeue.ttf) format("truetype");font-display:swap}</style>
+<link rel="apple-touch-icon" href="img/favicon.png">
+<link rel="manifest" href="manifest.json">
 <style>
-:root{color-scheme:dark;--bg:#070b1a;--line:#ffffff1f;--ink:#f3f6ff;--soft:#a9b4d6;--or:#f67d24;--bl:#3eaaff;--li:#c8f53c;--ok:#34d378;--ko:#ef4b5a}
-:root[data-theme=light]{color-scheme:dark}
+@font-face{font-family:"Bebas Neue";src:url(fonts/BebasNeue.ttf) format("truetype");font-display:swap}
+:root{color-scheme:dark;--bg:#060a18;--card:#0d1430;--card2:#111a3d;--line:#ffffff17;--ink:#f2f5ff;--soft:#9aa6c9;--bl:#2f7bff;--bl2:#5aa0ff;--ok:#2fd27a;--ko:#ef4b5a;--nul:#8c95b2;--or:#f67d24;--li:#c8f53c}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
-h1,h2,h3,.bb{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.5px;line-height:1.05;margin:0}
-.grad{background:linear-gradient(90deg,var(--or),var(--bl) 50%,var(--li));-webkit-background-clip:text;background-clip:text;color:transparent}
-.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
-section{padding:44px 0}
-.glass{background:linear-gradient(180deg,#ffffff10,#ffffff06);border:1px solid var(--line);border-radius:24px}
-.lbl{font-size:13px;font-weight:800;color:var(--soft)}
-.logo-i{width:100%;height:100%;object-fit:contain}
-b,.score,.rec,.big-n{white-space:nowrap}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;
+ background-image:radial-gradient(70% 45% at 50% -5%,#1b3fa055,transparent 70%),radial-gradient(50% 30% at 100% 100%,#c0103a22,transparent);background-attachment:fixed}
+a{color:inherit}
+.bb{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.4px;line-height:1}
+.grad{background:linear-gradient(90deg,var(--or),var(--bl2) 50%,var(--li));-webkit-background-clip:text;background-clip:text;color:transparent}
+.app{max-width:560px;margin:0 auto;padding:0 14px calc(96px + env(safe-area-inset-bottom))}
+header{position:sticky;top:0;z-index:5;margin:0 -14px;padding:calc(10px + env(safe-area-inset-top)) 14px 0;background:#060a18e6;backdrop-filter:blur(12px)}
+.top{display:flex;align-items:center;gap:10px;height:44px}
+.logo{font-size:26px;text-decoration:none}
+.top .sp{margin-left:auto;font-size:12px;color:var(--soft)}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;padding:12px 12px 10px;text-decoration:none;color:var(--soft);font-weight:600;font-size:14px;border-bottom:2px solid transparent}
+.tabs a.on{color:var(--ink);border-color:var(--ink)}
+.pill{display:inline-block;background:var(--bl);color:#fff;font:800 11px/1 system-ui;letter-spacing:1.2px;text-transform:uppercase;padding:5px 10px;border-radius:99px}
+.pill.g{background:var(--ok);color:#052313}
+h2.t{font-size:34px;margin:22px 0 10px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;padding:16px;margin:12px 0}
+.lab{font-size:12px;font-weight:700;color:var(--soft);letter-spacing:.3px}
+.lg{width:44px;height:44px;border-radius:50%;background:#fff;padding:4px;flex:none;display:grid;place-items:center;overflow:hidden}
+.lg img{width:100%;height:100%;object-fit:contain}
+.lg.s{width:30px;height:30px;padding:3px}
+.lg.xl{width:76px;height:76px;padding:8px}
+.lg .ph{font:18px "Bebas Neue";color:#0b1433}
+/* perfs */
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.kpi{background:#ffffff0a;border-radius:14px;padding:10px 12px}
+.kpi b{display:block;font:34px/1 "Bebas Neue";white-space:nowrap}
+.kpi small{color:var(--soft);font-size:12px}
+.kpi.ok b{color:var(--ok)}
+.dots{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.dot{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px}
+.dot.w{background:var(--ok);color:#052313}.dot.l{background:var(--ko)}.dot.q{border:2px solid var(--bl2);color:var(--bl2)}
+/* carte match */
+.mc{display:block;text-decoration:none;position:relative;overflow:hidden;border-radius:22px;border:1px solid var(--line);margin:12px 0;
+ background:linear-gradient(105deg,var(--c1) 0%,transparent 48%),linear-gradient(255deg,var(--c2) 0%,transparent 48%),var(--card)}
+.mc .in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;padding:18px 14px 14px;text-align:center}
+.mc .nm{font:24px/1 "Bebas Neue";margin-top:8px}
+.mc .rk{font-size:12px;color:#dfe5f7}
+.mc .h{font:36px/1 "Bebas Neue"}
+.mc .when{font-size:12px;color:#dfe5f7}
+.mc .lg.xl{margin:0 auto}
+.verd{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#00000040;border-top:1px solid var(--line);padding:12px 16px}
+.verd .bb{font-size:26px}
+.fl{display:flex;gap:3px}
+.fl svg{width:20px;height:26px}
+.go{display:block;text-align:center;font-weight:700;color:var(--bl2);padding:12px;text-decoration:none}
+/* match page */
+.subtabs{display:flex;gap:4px;background:#ffffff0a;border-radius:14px;padding:4px;margin:14px 0}
+.subtabs button{flex:1;border:0;background:none;color:var(--soft);font:600 14px system-ui;padding:10px;border-radius:10px;cursor:pointer}
+.subtabs button.on{background:var(--bl);color:#fff}
+.key{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.key:first-of-type{border-top:0}
+.key b{font:30px/1 "Bebas Neue";color:var(--bl2);white-space:nowrap}
+.prob{display:flex;height:34px;border-radius:12px;overflow:hidden;margin-top:10px}
+.prob i{display:grid;place-items:center;font:700 13px system-ui;font-style:normal;color:#fff;white-space:nowrap;overflow:hidden}
+.plab{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-top:5px}
+.frow{display:grid;grid-template-columns:30px repeat(5,minmax(0,1fr));gap:5px;align-items:center;margin:8px 0}
+.fr{border-radius:10px;padding:6px 4px;text-align:center;background:#ffffff0a;border-bottom:3px solid var(--nul)}
+.fr b{display:block;font:20px/1 "Bebas Neue"}
+.fr small{display:block;font-size:10px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fr.V{border-color:var(--ok)}.fr.D{border-color:var(--ko)}
+.cmp{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;gap:8px;padding:9px 0;border-top:1px solid var(--line);text-align:center}
+.cmp b{font:26px/1 "Bebas Neue"}
+.cmp .bar{display:flex;gap:4px;height:8px;margin-top:6px}
+.cmp .bar i{border-radius:99px}
+.grid10{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:10px}
+.grid10 span{border:2px solid var(--ok);background:#2fd27a1f;color:#bdf5d4;border-radius:10px;text-align:center;font:26px/1 "Bebas Neue";padding:8px 0}
+.grid10 span.z{border-color:var(--nul);background:#ffffff08;color:var(--soft)}
+.rkrow{display:grid;grid-template-columns:26px 30px 1fr auto;gap:10px;align-items:center;padding:7px 8px;border-radius:12px}
+.rkrow.hl{background:#2f7bff22;outline:1.5px solid #2f7bff99}
+.rkrow .n{font:20px "Bebas Neue";color:var(--soft)}
+.rkrow b{font:20px "Bebas Neue"}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:10px;align-items:end}
+.hero img{width:100%;max-height:210px;object-fit:contain;object-position:bottom}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chips span{background:#ffffff10;border-radius:10px;padding:6px 10px;font-size:13px}
+.chips b{font:20px "Bebas Neue";margin-right:4px}
+.empty{text-align:center;color:var(--soft);padding:26px 10px}
+.empty .bb{font-size:28px;color:var(--ink);display:block;margin-bottom:6px}
+.hist{display:grid;grid-template-columns:28px 34px minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;margin:8px 0}
+.hist .bb{font-size:21px}
+.hist small{color:var(--soft);font-size:12px}
+.hist .sc{font:24px "Bebas Neue";white-space:nowrap}
+.cal-day{font:22px "Bebas Neue";color:var(--soft);margin:18px 0 4px}
+.scale .row{display:grid;grid-template-columns:116px 1fr;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.scale .row:first-child{border-top:0}
+.scale .fl svg{width:16px;height:21px}
+.scale small{display:block;color:var(--soft);font-size:12px}
+nav.bot{position:fixed;left:0;right:0;bottom:0;z-index:6;background:#060a18f2;backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px 10px calc(6px + env(safe-area-inset-bottom))}
+nav.bot div{max-width:560px;margin:0 auto;display:flex}
+nav.bot a{flex:1;text-align:center;text-decoration:none;color:var(--soft);font-size:11px;font-weight:600;padding:6px 0}
+nav.bot a svg{display:block;margin:0 auto 3px;width:22px;height:22px}
+nav.bot a.on{color:var(--ink)}
+footer{color:var(--soft);font-size:12px;text-align:center;padding:24px 0 10px}
+footer a{color:var(--soft)}
 </style>
 </head>
 <body>
-
-<style>
-header{position:sticky;top:0;z-index:5;background:#070b1ae6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;gap:16px;height:62px}
-.logo{font-size:28px}
-nav{margin-left:auto;display:flex;gap:4px}
-nav a{color:var(--soft);text-decoration:none;font-weight:600;font-size:14px;padding:10px 12px;border-radius:10px}
-nav a:hover,nav a:focus-visible{color:var(--ink);background:#ffffff12;outline:none}
-@media(max-width:640px){nav a{display:none}nav a.on{display:block}}
-</style>
-<header><div class="wrap">
-  <div class="logo bb">LA PETITE <span class="grad">ANALYSE</span></div>
-  <nav><a class="on" href="#perfs">Perfs</a><a href="#jour">Le match du jour</a><a href="#bonus">Avis bonus</a><a href="#serie">Historique</a></nav>
-</div></header>
-
-<style>
-.perf{padding:22px 0 10px;background:radial-gradient(55% 80% at 85% 0%,#1d3a8a88,transparent),radial-gradient(40% 70% at 0% 40%,#f67d2426,transparent)}
-.pgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:10px}
-@media(max-width:820px){.pgrid{grid-template-columns:minmax(0,1fr)}}
-.pbox{padding:14px 16px}
-.phead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
-.phead .bb{font-size:22px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{background:#ffffff0d;border-radius:12px;padding:6px 11px;display:flex;flex-direction:column;min-width:74px}
-.chip b{font:26px/1 "Bebas Neue"}
-.chip small{font-size:12px;color:var(--soft)}
-.chip.ok{background:#34d3781f}.chip.ok b{color:var(--ok)}
-.dots{display:flex;gap:5px;align-items:center}
-.dot{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800}
-.dot.w{background:var(--ok);color:#06260f}.dot.l{background:var(--ko)}.dot.n{border:2px solid var(--bl);color:var(--bl)}
-.pbox.bon{border-color:#c8f53c55}
-.tag{display:inline-block;font-size:12px;font-weight:800;color:#0b1433;background:var(--li);padding:4px 9px;border-radius:99px}
-.upd{font-size:12px;color:var(--soft);margin:8px 0 0}
-</style>
-<section class="perf" id="perfs"><div class="wrap pgrid">
-  <div class="glass pbox"><div class="phead"><span class="bb">Nos perfs · avis TikTok</span><span class="dots" id="k-dots"></span></div><div class="chips" id="k-main"></div><p class="upd" id="k-upd"></p></div>
-  <div class="glass pbox bon"><div class="phead"><span class="bb">Avis bonus · site</span><span class="tag">Exclusif</span></div><div class="chips" id="k-bonus"></div><p class="upd" id="k-bupd"></p></div>
-</div></section>
-
-<style>
-.jour h2{font-size:clamp(36px,5vw,54px)}
-.mhead{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:24px;margin:18px 0 14px;background:linear-gradient(100deg,#c8102e66,#c8102e22 48%,#5d76a933 52%,#5d76a977);border:1px solid var(--line);border-radius:26px}
-.tm{text-align:center}
-.tm .lg{width:96px;height:96px;margin:0 auto 6px;background:#fff;border-radius:50%;padding:10px}
-.tm .bb{font-size:30px}
-.tm small{color:#dfe5f7}
-.mid{text-align:center}
-.mid .bb{font-size:20px;color:#dfe5f7}
-.mid b{display:block;font:44px "Bebas Neue"}
-.agrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media(max-width:860px){.agrid{grid-template-columns:minmax(0,1fr)}}
-.blk{padding:20px}
-.blk h3{font-size:28px;margin-bottom:12px}
-.rk{display:grid;grid-template-columns:28px 34px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 10px;border-radius:12px}
-.rk.hl{background:#3eaaff1f;outline:2px solid #3eaaff99}
-.rk.bad{background:#ef4b5a1f;outline:2px solid #ef4b5a88;margin-top:8px}
-.rk .n{font:22px "Bebas Neue";color:var(--soft)}
-.rk .lg,.mini{width:34px;height:34px;background:#fff;border-radius:50%;padding:3px}
-.rk .nm{font-weight:600}
-.rk .rec{font:22px "Bebas Neue"}
-.gap{color:var(--soft);text-align:center;font-size:13px}
-.fm{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:center;margin-bottom:12px}
-.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:6px}
-.r{border-radius:12px;padding:8px 10px;background:#ffffff0b}
-.r b{font:22px "Bebas Neue";display:flex;gap:6px;align-items:center}
-.r b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--ok)}
-.r.l b::before{background:var(--ko)}
-.r small{color:var(--soft);font-size:13px}
-.h2h{display:flex;align-items:center;justify-content:center;gap:18px;padding:8px 0}
-.h2h .lg{width:70px;height:70px;background:#fff;border-radius:50%;padding:7px}
-.h2h b{font:72px "Bebas Neue"}
-.note{color:var(--soft);text-align:center;margin:6px 0 0}
-.hero-p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:10px}
-.hero-p img{width:100%;max-height:250px;object-fit:contain;object-position:bottom}
-.big-n{font:84px/1 "Bebas Neue"}
-.st{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.st span{background:#ffffff12;border-radius:10px;padding:6px 10px;font-weight:600;font-size:14px}
-.verdict{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:16px;padding:22px;border-radius:22px;background:#34d37814;border:1px solid #34d37866;text-align:center}
-.verdict .bb{font-size:clamp(34px,5vw,48px)}
-</style>
-<section class="jour" id="jour"><div class="wrap">
-  <span class="lbl">🏀 NBA · le match du jour</span>
-  <h2>L'analyse complète</h2>
-  <div class="mhead">
-    <div class="tm"><div class="lg"><img class="logo-i" src="img/LAC.png" alt="Logo des Clippers"></div><div class="bb">LA Clippers</div><small>14e à l'Ouest</small></div>
-    <div class="mid"><div class="bb">Nuit de sam. à dim.</div><b>4H30</b></div>
-    <div class="tm"><div class="lg"><img class="logo-i" src="img/MEM.png" alt="Logo des Grizzlies"></div><div class="bb">Memphis</div><small>5e à l'Ouest</small></div>
-  </div>
-  <div class="agrid">
-    <div class="glass blk"><h3>Le classement · Ouest</h3><div id="rank"></div></div>
-    <div class="glass blk"><h3>La forme · 3 derniers matchs</h3><div id="form"></div></div>
-    <div class="glass blk"><h3>Le dernier face-à-face</h3>
-      <div class="h2h"><div class="lg"><img class="logo-i" src="img/MEM.png" alt="Memphis"></div><b>115-97</b><div class="lg"><img class="logo-i" src="img/LAC.png" alt="Clippers"></div></div>
-      <p class="note">Le 26 novembre : Memphis gagne de 18 points.</p></div>
-    <div class="glass blk"><h3>L'homme à suivre · Memphis</h3>
-      <div class="hero-p"><div><div class="bb" style="font-size:40px">Cam Spencer</div><div class="big-n">21</div><span class="lbl">points au dernier match</span><div class="st"><span>11 passes</span><span>4 tirs à 3 pts</span></div></div><img src="img/spencer.webp" alt="Cam Spencer"></div></div>
-    <div class="verdict"><span class="dot w" style="width:40px;height:40px;font-size:20px">✓</span><div><span class="lbl">Mon avis</span><div class="bb">Victoire de <span class="grad">Memphis</span></div></div></div>
-  </div>
-</div></section>
-
-<style>
-.bonus{background:linear-gradient(180deg,#0b1433,#070b1a)}
-.bgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px;align-items:start}
-@media(max-width:860px){.bgrid{grid-template-columns:minmax(0,1fr)}}
-.tag{display:inline-block;font-size:12px;font-weight:800;color:#0b1433;background:var(--li);padding:5px 10px;border-radius:99px}
-.bonus h2{font-size:clamp(36px,5vw,52px);margin:12px 0 14px}
-.bcard{padding:22px}
-.bt{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;gap:10px;margin:8px 0 16px}
-.disc{width:70px;height:70px;margin:0 auto 6px;border-radius:50%;display:grid;place-items:center;font:24px "Bebas Neue"}
-.conf{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:16px;border-radius:18px;background:#f7e46314;border:1px solid #f7e46366}
-.flames{display:flex;gap:4px}
-.flames svg{width:32px;height:40px}
-.why{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:6px;color:var(--soft)}
-.why li::before{content:"✓  ";color:var(--ok);font-weight:800}
-.why li.x::before{content:"!  ";color:#f9b13c}
-.h2hb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.h2hb div{background:#ffffff0b;border-radius:12px;padding:10px;text-align:center}.h2hb b{display:block;font:36px/1 "Bebas Neue"}.h2hb div:first-child b{color:#f5a12d}.h2hb small{font-size:12px;color:var(--soft)}.hn{color:var(--soft);font-size:14px;margin:8px 0 0}
-.bst h4{font:20px "Bebas Neue";letter-spacing:.5px;margin:18px 0 8px;color:var(--ink)}
-.prob{display:flex;height:30px;border-radius:10px;overflow:hidden}
-.prob i{display:grid;place-items:center;font:600 13px system-ui;font-style:normal;color:#fff}
-.plab{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin-top:4px}
-.ct{width:100%;border-collapse:collapse;font-size:15px}
-.ct th{font-size:12px;color:var(--soft);font-weight:600;text-align:center;padding:4px}
-.ct td{text-align:center;padding:8px 4px;border-top:1px solid var(--line);font:20px "Bebas Neue"}
-.ct td:first-child,.ct th:first-child{text-align:left;font:600 15px system-ui}
-.fl2{display:grid;grid-template-columns:80px repeat(3,minmax(0,1fr));gap:6px;align-items:center;margin-bottom:6px;font-size:13px}
-.fl2 span{font-weight:600}
-.fl2 em{font-style:normal;background:#ffffff0b;border-radius:9px;padding:6px 7px;border-left:4px solid var(--ok);overflow-wrap:anywhere;line-height:1.3}
-@media(max-width:600px){.fl2{grid-template-columns:62px repeat(3,minmax(0,1fr));font-size:12px}}
-.fl2 em.d{border-color:#8a93ad}.fl2 em.l{border-color:var(--ko)}
-.scale{padding:22px}
-.scale h3{font-size:30px;margin-bottom:10px}
-.row{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
-.row .flames svg{width:19px;height:24px}
-.row small{display:block;color:var(--soft);font-size:13px}
-.sample{font-size:13px;color:var(--soft);margin-top:12px}
-</style>
-<section class="bonus" id="bonus"><div class="wrap bgrid">
-  <div>
-    <span class="tag">Exclusif site</span>
-    <h2>L'avis bonus <span class="grad">du jour</span></h2>
-    <article class="glass bcard" style="text-align:center;padding:40px 22px">
-      <div class="flames" id="fl-bonus" style="justify-content:center;margin-bottom:14px"></div>
-      <div class="bb" style="font-size:34px">Lancement le 28 décembre</div>
-      <p style="color:var(--soft);margin:8px 0 0">Chaque jour, un deuxième match analysé, uniquement ici, avec sa note en flammes.</p>
-    </article>
-  </div>
-  <aside class="glass scale"><h3>La note en flammes</h3><div id="scale"></div><p class="sample">Toujours les mêmes critères : probabilité, classement, forme, face-à-face, absents.</p></aside>
-</div></section>
-
-<style>
-.serie h2{font-size:clamp(36px,5vw,52px);margin-bottom:6px}
-.serie p{color:var(--soft);margin:0 0 18px}
-.list{display:grid;gap:10px}
-.item{display:grid;grid-template-columns:40px 44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px}
-.item .mini{width:44px;height:44px}
-.item .bb{font-size:24px}
-.item small{color:var(--soft)}
-.score{font:26px "Bebas Neue"}
-footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--soft);font-size:14px}
-footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
-</style>
-<section class="serie" id="serie"><div class="wrap">
-  <h2>L'historique <span class="grad">complet</span></h2>
-  <p>Chaque avis reste en ligne, réussi ou raté. Rien n'est supprimé.</p>
-  <div class="list" id="list"></div>
-</div></section>
-
-<footer><div class="wrap"><span class="bb" style="font-size:22px">LA PETITE <span class="grad">ANALYSE</span></span><span>De l'analyse sportive, pas des paris. Aucun lien vers des sites de jeux d'argent.</span><a href="mentions-legales.html" style="color:var(--soft)">Mentions légales</a></div></footer>
-
-<style>
-@media(max-width:600px){.kpi.big{grid-column:1/-1}.kpi.big b{font-size:72px}.kpi b{font-size:48px}.mhead{padding:16px 10px;gap:6px}.tm .lg{width:64px;height:64px;padding:6px}.tm .bb{font-size:22px}.tm small{font-size:12px}.mid b{font-size:32px}.mid .bb{font-size:15px}.h2h{gap:10px}.h2h b{font-size:52px}.h2h .lg{width:52px;height:52px}.r b{font-size:18px}.r{padding:8px}.item{grid-template-columns:32px 36px minmax(0,1fr) auto;padding:10px 12px;gap:10px}.item .mini{width:36px;height:36px}.item .bb{font-size:20px}}
-.hero-p img{max-height:200px}
-</style>
+<div class="app">
+<header>
+  <div class="top"><a class="logo bb" href="#/">LA PETITE <span class="grad">ANALYSE</span></a><span class="sp" id="maj"></span></div>
+  <div class="tabs" id="tabs"><a href="#/" data-r="">Découvrir</a><a href="#/calendrier" data-r="calendrier">Calendrier</a><a href="#/historique" data-r="historique">Historique</a><a href="#/flammes" data-r="flammes">Les flammes</a></div>
+</header>
+<main id="view"><p class="empty">Chargement…</p></main>
+<footer>Analyse statistique, pas un conseil de pari. Aucun lien vers des sites de jeux d'argent.<br>Non affilié aux clubs, ligues et compétitions cités. <a href="mentions-legales.html">Mentions légales</a></footer>
+</div>
+<nav class="bot"><div>
+  <a href="#/" data-r=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Accueil</a>
+  <a href="#/calendrier" data-r="calendrier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendrier</a>
+  <a href="#/historique" data-r="historique"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v5h5"/><path d="M12 8v4l3 2"/></svg>Historique</a>
+  <a href="#/flammes" data-r="flammes"><svg viewBox="0 0 24 30" fill="currentColor"><path d="M12 1c1 5 7 8 7 16a7 7 0 0 1-14 0c0-4 2-6 3-8 0 3 1 4 2 5 0-5 1-9 2-13z"/></svg>Flammes</a>
+</div></nav>
 <script>
-{
-/* ---- Historique : ajouter une ligne après chaque match, tout le reste se recalcule ---- */
-const HIST=[
-  {sport:"foot",pick:"FC Porto",logo:"FCP",ctx:"À Famalicão · Liga Portugal",score:"3-4",ok:true},
-  {sport:"basket",pick:"Lakers",logo:"LAL",ctx:"Contre Indiana · NBA",score:"109-108",ok:true},
-  {sport:"foot",pick:"Sporting",logo:"SCP",ctx:"Contre Estoril · Liga Portugal",score:"3-1",ok:true},
-  {sport:"basket",pick:"Minnesota",logo:"MIN",ctx:"À Milwaukee · NBA",score:"104-96",ok:true},
-  {date:"2026-12-25",sport:"basket",pick:"Boston",logo:"BOS",ctx:"Contre Miami · NBA",score:"131-85",ok:true},
-  {date:"2026-12-26",sport:"foot",avis:"Aston Villa ne perd pas",pick:"Aston Villa",logo:"AVL",ctx:"Contre Leeds · Premier League",score:"2-0",ok:true}
-];
-const NEXT={pick:"Memphis",logo:"MEM",ctx:"Aux Clippers · NBA, dim. 4h30"};
-const $=i=>document.getElementById(i);
-const n=HIST.length,w=HIST.filter(h=>h.ok).length;
-let cur=0;for(let i=n-1;i>=0&&HIST[i].ok;i--)cur++;
-let best=0,run=0;HIST.forEach(h=>{run=h.ok?run+1:0;best=Math.max(best,run)});
-const BONUS=[];  /* avis bonus du site : ajouter {pick,ok} après chaque match */
-const stat=H=>{const n=H.length,w=H.filter(h=>h.ok).length;let c=0;for(let i=n-1;i>=0&&H[i].ok;i--)c++;let b=0,r=0;H.forEach(h=>{r=h.ok?r+1:0;b=Math.max(b,r)});return{n,w,c,b,t:n?Math.round(w/n*100)+' %':'—'}};
-const chip=(v,l,ok)=>`<div class="chip${ok?' ok':''}"><b>${v}</b><small>${l}</small></div>`;
-const A=stat(HIST),B=stat(BONUS);
-const spc=k=>{const t=HIST.filter(h=>h.sport===k);return t.length?t.filter(h=>h.ok).length+'/'+t.length:'—'};
-$('k-main').innerHTML=chip(A.c+'/'+A.c,'série en cours',1)+chip(A.t,'réussite')+chip(A.n,'avis')+chip(spc('foot'),'⚽ foot')+chip(spc('basket'),'🏀 basket')+chip(spc('tennis'),'🎾 tennis');
-$('k-dots').innerHTML=HIST.map(h=>`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`).join('')+'<span class="dot n">?</span>';
-$('k-bonus').innerHTML=chip(B.n?B.c+'/'+B.n:'0','série')+chip(B.t,'réussite')+chip(B.n,'avis bonus');
-$('k-bupd').textContent=B.n?'':'Lancement le 28 décembre.';
-const fd=d=>new Date(d+'T12:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long'});
-$('k-upd').textContent=`Mis à jour le ${fd(HIST[HIST.length-1].date)}, après ${HIST[HIST.length-1].pick} ${HIST[HIST.length-1].score}.`;
+(function(){
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const COLS={CRY:"#1b458f",ARS:"#db0007",AVL:"#7a263a",LEE:"#1d428a",MEM:"#5d76a9",LAC:"#c8102e",BOS:"#007a33",MIN:"#236192",LAL:"#552583",SCP:"#008057",FCP:"#00428c"};
+const FCOL=["#f7e463","#f9b13c","#f57d24","#e8452c","#4fa3ff"];
+const FLAB=[["Risqué","Petit écart entre les deux équipes"],["Léger avantage","Un favori, rien d'acquis"],["Avantage net","Favori clair sur les chiffres"],["Gros favori","Tous les critères vont dans le même sens"],["Ultra solide","Rare : énorme écart"]];
+const flame=(c,on)=>`<svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1c1 5 7 8 7 16a7 7 0 0 1-14 0c0-4 2-6 3-8 0 3 1 4 2 5 0-5 1-9 2-13z" fill="${on?c:'#ffffff1c'}"/><path d="M12 14c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 1 1 2 1 2 0-2 0-4 1-6z" fill="${on?'#fff9':'#0000'}"/></svg>`;
+const flames=k=>`<span class="fl" role="img" aria-label="${k} flammes sur 5">${[0,1,2,3,4].map(i=>flame(FCOL[k-1],i<k)).join('')}</span>`;
+const logo=(ab,cls='')=>`<span class="lg ${cls}"><img src="img/${esc(ab)}.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'${esc(ab)}'}))"></span>`;
+const fd=(d,o)=>new Date(d+'T12:00').toLocaleDateString('fr-FR',o||{weekday:'long',day:'numeric',month:'long'});
+let D=null;
 
-/* ---- Match du jour ---- */
-const RANK=[[1,"SAS","San Antonio","27-6"],[2,"LAL","Los Angeles","23-7"],[3,"HOU","Houston","22-8"],[4,"MIN","Minnesota","21-10"],[5,"MEM","Memphis","21-11"],[6,"DAL","Dallas","18-11"]];
-const img=(ab,cls)=>`<div class="${cls}"><img class="logo-i" src="img/${ab}.png" alt=""></div>`;
-$('rank').innerHTML=RANK.map(r=>`<div class="rk${r[1]==='MEM'?' hl':''}"><span class="n">${r[0]}</span>${img(r[1],'lg')}<span class="nm">${r[2]}</span><span class="rec">${r[3]}</span></div>`).join('')+`<div class="gap">…</div><div class="rk bad"><span class="n">14</span>${img('LAC','lg')}<span class="nm">LA Clippers</span><span class="rec">6-23</span></div>`;
-const FORM=[["LAC","LA Clippers",[[1,"114-109","vs Golden State"],[0,"88-126","vs Denver"],[0,"124-132","vs Indiana"]]],["MEM","Memphis",[[1,"141-104","vs Toronto"],[1,"102-90","vs New Orleans"],[0,"96-105","vs Phoenix"]]]];
-$('form').innerHTML=FORM.map(([ab,nm,rs])=>`<div class="fm">${img(ab,'mini')}<span class="bb" style="font-size:24px">${nm}</span></div><div class="res">${rs.map(r=>`<div class="r${r[0]?'':' l'}"><b>${r[1]}</b><small>${r[2]}</small></div>`).join('')}</div>`).join('');
-
-/* ---- Flammes ---- */
-const COL=["#f7e463","#f9b13c","#f57d24","#e8452c","#4fa3ff"];
-const LAB=[["Risqué","Petit écart entre les deux équipes"],["Léger avantage","Un favori, rien d'acquis"],["Avantage net","Favori clair sur les chiffres"],["Gros favori","Tous les critères vont dans le même sens"],["Ultra solide","Rare : énorme écart"]];
-const flame=(c,on)=>`<svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1c1 5 7 8 7 16a7 7 0 0 1-14 0c0-4 2-6 3-8 0 3 1 4 2 5 0-5 1-9 2-13z" fill="${on?c:'#ffffff1a'}"/><path d="M12 14c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 1 1 2 1 2 0-2 0-4 1-6z" fill="${on?'#fff8':'#0000'}"/></svg>`;
-const fl=k=>Array.from({length:5},(_,i)=>flame(COL[k-1],i<k)).join('');
-$('fl-bonus').innerHTML=fl(5);
-$('scale').innerHTML=LAB.map((l,i)=>`<div class="row"><div class="flames">${fl(i+1)}</div><div><b style="color:${COL[i]}">${l[0]}</b><small>${l[1]}</small></div></div>`).join('');
-
-/* ---- Historique ---- */
-$('list').innerHTML=`<div class="glass item"><span class="dot n" style="width:40px;height:40px">?</span>${img(NEXT.logo,'mini')}<div><div class="bb">Victoire de ${NEXT.pick}</div><small>${NEXT.ctx}</small></div><div class="score">—</div></div>`+HIST.slice().reverse().map(h=>`<div class="glass item"><span class="dot ${h.ok?'w':'l'}" style="width:40px;height:40px">${h.ok?'✓':'✗'}</span>${img(h.logo,'mini')}<div><div class="bb">${h.avis||'Victoire de '+h.pick}</div><small>${h.ctx}</small></div><div class="score">${h.score}</div></div>`).join('');
+function perf(){
+  const done=D.historique.filter(h=>h.ok!==null),n=done.length,w=done.filter(h=>h.ok).length;
+  let c=0;for(let i=n-1;i>=0&&done[i].ok;i--)c++;
+  const sp=k=>{const t=done.filter(h=>h.sport===k);return t.length?t.filter(h=>h.ok).length+'/'+t.length:'—'};
+  return `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:24px">Nos perfs</span><span class="pill g">Série ${c} sur ${c}</span></div>
+  <div class="kpis" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div class="kpi ok"><b>${n?Math.round(w/n*100):0}%</b><small>réussite</small></div><div class="kpi"><b>${n}</b><small>avis</small></div><div class="kpi"><b>${sp('foot')}</b><small>⚽ foot</small></div><div class="kpi"><b>${sp('basket')}</b><small>🏀 basket</small></div></div>
+  <div class="dots">${D.historique.map(h=>h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`).join('')}</div></div>`;
 }
+function card(id,m){
+  return `<a class="mc" href="#/match/${esc(id)}" style="--c1:${COLS[m.dom.ab]||'#334'}99;--c2:${COLS[m.ext.ab]||'#334'}99">
+  <div class="in"><div>${logo(m.dom.ab,'xl')}<div class="nm">${esc(m.dom.court)}</div><div class="rk">${esc(m.dom.rang)}</div></div>
+  <div><div class="when">${esc(fd(m.date,{weekday:'short',day:'numeric',month:'short'}))}</div><div class="h">${esc(m.heure)}</div><div class="when">${esc(m.competition)}</div></div>
+  <div>${logo(m.ext.ab,'xl')}<div class="nm">${esc(m.ext.court)}</div><div class="rk">${esc(m.ext.rang)}</div></div></div>
+  <div class="verd"><div><div class="lab">MON AVIS</div><div class="bb">${esc(m.avis)}</div></div>${flames(m.flammes)}</div></a>`;
+}
+function home(){
+  const id=D.aujourdhui,m=D.matchs[id];
+  return `<h2 class="t bb">L'avis <span class="grad">du jour</span></h2>${m?card(id,m)+`<a class="go" href="#/match/${esc(id)}">Voir l'analyse complète →</a>`:'<p class="empty">Pas encore d\'avis aujourd\'hui.</p>'}
+  ${perf()}
+  <div class="card"><div class="bb" style="font-size:24px">L'avis bonus</div><p style="color:var(--soft);margin:6px 0 0">Un deuxième match analysé chaque jour, uniquement ici. <b style="color:var(--ink)">Lancement le 28 décembre.</b></p></div>`;
+}
+function matchPage(id,tab){
+  const m=D.matchs[id];if(!m)return '<p class="empty">Match introuvable.</p>';
+  tab=tab||'details';
+  const T=[['details','Détails'],['stats','Stats'],['compos','Compos']];
+  let body='';
+  if(tab==='details'){
+    const p=m.proba;
+    body=`<div class="card"><span class="pill">Mon avis</span><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px"><span class="bb" style="font-size:32px">${esc(m.avis)}</span>${flames(m.flammes)}</div>
+    <p class="lab" style="margin:6px 0 0;color:${FCOL[m.flammes-1]}">${m.flammes} flammes sur 5 · ${FLAB[m.flammes-1][0]}</p></div>
+    <div class="card"><span class="bb" style="font-size:22px">Le match en chiffres</span>${m.cles.map(k=>`<div class="key"><b>${esc(k.titre)}</b><span>${esc(k.detail)}</span></div>`).join('')}</div>
+    <div class="card"><span class="bb" style="font-size:22px">Les probabilités</span><div class="prob"><i style="width:${p.dom}%;background:${COLS[m.dom.ab]}">${Math.round(p.dom)}%</i><i style="width:${p.nul}%;background:#5b6585">${Math.round(p.nul)}%</i><i style="width:${p.ext}%;background:${COLS[m.ext.ab]}">${Math.round(p.ext)}%</i></div><div class="plab"><span>${esc(m.dom.court)}</span><span>Nul</span><span>${esc(m.ext.court)}</span></div></div>
+    <div class="card"><span class="bb" style="font-size:22px">La forme · 5 derniers matchs</span>${[['dom',m.dom],['ext',m.ext]].map(([k,t])=>`<div class="frow">${logo(t.ab,'s')}${m.forme[k].map(r=>`<div class="fr ${r[0]}"><b>${esc(r[1])}</b><small>${esc(r[2])}</small></div>`).join('')}</div>`).join('')}
+    <p class="lab" style="margin:4px 0 0">Du plus récent au plus ancien · V victoire · N nul · D défaite</p></div>
+    <div class="card"><span class="bb" style="font-size:22px">L'homme à suivre</span><div class="hero"><div><div class="lab">${esc(D.matchs[id][m.homme.club===m.dom.ab?'dom':'ext'].nom)}</div><div class="bb" style="font-size:36px;margin-top:4px">${esc(m.homme.nom)}</div><p style="color:#d5dcf0;margin:8px 0 0">${esc(m.homme.texte)}</p><div class="chips">${m.homme.chiffres.map(c=>`<span><b>${esc(c[0])}</b>${esc(c[1])}</span>`).join('')}</div></div>${m.homme.photo?`<img src="${esc(m.homme.photo)}" alt="${esc(m.homme.nom)}">`:`<div style="display:grid;place-items:center">${logo(m.homme.club,'xl')}</div>`}</div></div>`;
+  }else if(tab==='stats'){
+    const s=m.stats10,g=m.grille,h=m.h2h;
+    body=`<div class="card"><span class="bb" style="font-size:22px">${esc(s.titre)}</span><div class="cmp" style="border-top:0">${logo(m.dom.ab,'s')}<span></span>${logo(m.ext.ab,'s')}</div>${s.lignes.map(l=>{const t=(l[1]+l[2])||1;return `<div class="cmp"><b>${l[1]}</b><div><div class="lab">${esc(l[0])}</div><div class="bar"><i style="flex:${l[1]||.001};background:${COLS[m.dom.ab]}"></i><i style="flex:${l[2]||.001};background:${COLS[m.ext.ab]}"></i></div></div><b>${l[2]}</b></div>`}).join('')}</div>
+    <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">${esc(g.titre)}</span><span class="bb" style="font-size:30px;color:var(--ok)">${esc(g.resume)}</span></div><div class="grid10">${g.valeurs.map(v=>`<span class="${v?'':'z'}">${v}</span>`).join('')}</div><p class="lab" style="margin:8px 0 0">Du plus ancien au plus récent</p></div>
+    <div class="card"><span class="bb" style="font-size:22px">${esc(h.titre)}</span>${h.lignes.map(l=>`<div class="cmp">${logo(m.dom.ab,'s')}<div><div class="lab">${esc(l[0])}</div><b>${esc(l[1])}</b></div>${logo(m.ext.ab,'s')}</div>`).join('')}<p style="color:var(--soft);margin:8px 0 0;font-size:13px">${esc(h.note)}</p></div>
+    <div class="card"><span class="bb" style="font-size:22px">Le classement · ${esc(m.competition)}</span>${m.classement.map(r=>r.length<2?'<div class="lab" style="text-align:center">…</div>':`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span>${esc(r[2])}</span><b>${r[3]} pts</b></div>`).join('')}</div>`;
+  }else{
+    body=`<div class="card empty"><span class="bb">Compos à venir</span>${esc(m.compos)}</div>`;
+  }
+  return `${card(id,m).replace('class="mc"','class="mc" style="pointer-events:none"').replace('<a ','<div ').replace(/<\/a>$/,'</div>')}
+  <div class="subtabs" role="tablist">${T.map(([k,l])=>`<button role="tab" aria-selected="${k===tab}" class="${k===tab?'on':''}" data-tab="${k}">${l}</button>`).join('')}</div>${body}`;
+}
+function hist(){
+  const rows=D.historique.slice().reverse();
+  return `<h2 class="t bb">L'historique <span class="grad">complet</span></h2><p style="color:var(--soft);margin:0 0 8px">Chaque avis reste en ligne, réussi ou raté. Rien n'est supprimé.</p>${perf()}
+  ${rows.map(h=>`<div class="card hist">${h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`}${logo(h.logo,'s')}<div><div class="bb">${esc(h.avis)}</div><small>${esc(fd(h.date,{day:'numeric',month:'short'}))} · ${esc(h.ctx)}</small></div><span class="sc">${esc(h.score||'—')}</span></div>`).join('')}`;
+}
+function cal(){
+  const ids=Object.keys(D.matchs).sort((a,b)=>D.matchs[a].date.localeCompare(D.matchs[b].date));
+  let out='<h2 class="t bb">Le <span class="grad">calendrier</span></h2>',last='';
+  ids.forEach(id=>{const m=D.matchs[id];if(m.date!==last){out+=`<div class="cal-day">${esc(fd(m.date))}</div>`;last=m.date}out+=card(id,m)});
+  return out+'<p class="empty" style="padding:10px">Les prochains avis s\'ajoutent ici chaque jour.</p>';
+}
+function scale(){
+  return `<h2 class="t bb">La note en <span class="grad">flammes</span></h2><p style="color:var(--soft);margin:0">Chaque avis reçoit une note de 1 à 5 flammes, toujours sur les mêmes critères : probabilités, classement, forme, face-à-face, absents.</p>
+  <div class="card scale">${FLAB.map((l,i)=>`<div class="row">${flames(i+1)}<div><b style="color:${FCOL[i]}">${l[0]}</b><small>${l[1]}</small></div></div>`).join('')}</div>`;
+}
+function route(){
+  if(!D)return;
+  const h=location.hash.replace(/^#\/?/,''),parts=h.split('/');
+  const r=parts[0]||'';
+  document.querySelectorAll('[data-r]').forEach(a=>a.classList.toggle('on',a.dataset.r===(r==='match'?'':r)));
+  let html;
+  if(r==='match')html=matchPage(parts[1],parts[2]);
+  else if(r==='historique')html=hist();
+  else if(r==='calendrier')html=cal();
+  else if(r==='flammes')html=scale();
+  else html=home();
+  $('#view').innerHTML=html;
+  document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{location.hash=`#/match/${parts[1]}/${b.dataset.tab}`});
+  if(!parts[2])window.scrollTo(0,0);
+}
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;$('#maj').textContent='Mis à jour le '+fd(d.maj,{day:'numeric',month:'long'});route()}).catch(()=>{$('#view').innerHTML='<p class="empty">Impossible de charger les données.</p>'});
+addEventListener('hashchange',route);
+})();
 </script>
 <!-- goatcounter : à activer -->
 </body>
