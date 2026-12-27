@@ -200,9 +200,9 @@ footer a{color:var(--soft)}
 .hx{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
 .hd{background:#2f7bff1f;border:1px solid #2f7bff55;border-radius:14px;text-align:center;padding:6px 0}
 .hd b{display:block;font:30px/1 "Bebas Neue"}.hd span{display:block;font-size:12px;font-weight:700;text-transform:uppercase;color:var(--bl2)}.hd em{display:block;font-style:normal;font-size:12px;font-weight:800;color:var(--ink)}
-.hl{display:grid;grid-template-columns:30px minmax(0,1fr) auto minmax(0,1fr) 30px;gap:8px;align-items:center}
-.hl span{font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hl span:nth-of-type(2){text-align:right}
-.hl b{font:28px/1 "Bebas Neue";padding:0 4px}
+.hlx{display:grid;grid-template-columns:30px minmax(0,1fr) auto minmax(0,1fr) 30px;gap:8px;align-items:center}
+.hlx span{font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hlx span:nth-of-type(2){text-align:right}
+.hlx b{font:28px/1 "Bebas Neue";padding:0 4px}
 .hc{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;align-items:center}
 .hc .cpt{font-size:11px;font-weight:800;background:#ffffff12;border-radius:99px;padding:3px 8px}.hc small{color:var(--soft);font-size:12px}
 .bonusp{border-color:#c8f53c55}
@@ -226,6 +226,7 @@ footer a{color:var(--soft)}
 .fsel::after{content:"";position:absolute;right:12px;top:50%;width:7px;height:7px;border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:translateY(-70%) rotate(45deg);pointer-events:none}
 .fsel.act select{background:#2f7bff2e;border-color:#2f7bffaa}
 .fsel select option{background:#0d1430;color:#f2f5ff}
+.pl.abs{opacity:.55}.absb{color:var(--ko);font-weight:700}
 /* calendrier */
 .dstrip{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 8px;scroll-behavior:smooth}
 .dstrip::-webkit-scrollbar{display:none}
@@ -253,6 +254,7 @@ footer a{color:var(--soft)}
  .split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
  .split .card{margin-top:12px}
  .hcols{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+ .hcols.one{grid-template-columns:1fr;max-width:760px}
  .hgrid,.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;align-items:start}
  .dstrip{justify-content:center}
  .mc .in{padding:28px 30px 22px}
@@ -333,7 +335,7 @@ function avatar(slug,name,col){
   const ini=name.split(' ').map(w=>w[0]).slice(0,2).join('');
   return `<span class="av" style="--c:${col}"><img src="img/${esc(slug)}.png" alt="" onerror="this.remove()"><em>${esc(ini)}</em></span>`;
 }
-function fsel(key,val,opts){return `<label class="fsel ${val!=='all'&&val!==5?'act':''}"><select data-f="${key}">${opts.map(([k,l])=>`<option value="${esc(k)}" ${String(k)===String(val)?'selected':''}>${esc(l)}</option>`).join('')}</select></label>`}
+function fsel(key,val,opts,def){if(def===undefined)def=opts[0][0];return `<label class="fsel ${String(val)!==String(def)?'act':''}"><select data-f="${key}">${opts.map(([k,l])=>`<option value="${esc(k)}" ${String(k)===String(val)?'selected':''}>${esc(l)}</option>`).join('')}</select></label>`}
 function qcard(n,q,inner){return `<div class="card q"><div class="qh"><span class="qn">${n}</span><span class="bb">${q}</span></div>${inner}</div>`}
 function ring(p,col,label){const r=34,c=2*Math.PI*r;return `<div class="ring"><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="${r}" stroke="#ffffff14" stroke-width="9" fill="none"/><circle cx="42" cy="42" r="${r}" stroke="${col}" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="${c*p/100} ${c}" transform="rotate(-90 42 42)"/></svg><b>${p}%</b><small>${label}</small></div>`}
 function balls(v){const full=Math.floor(v),half=v-full>=.25;let o='';for(let i=0;i<full;i++)o+='<i class="ball"></i>';if(half)o+='<i class="ball h"></i>';return o}
@@ -374,14 +376,33 @@ function matchPage(id,tab,sub){
     <div class="fbar">${fsel('lpaL',lf,[['all','Tous les lieux'],['dom','À domicile'],['ext',"À l'extérieur"]])}${fsel('lpaDC',dc,[['all','Toutes compétitions'],...dcomps.map(c=>[c,c])])}${fsel('lpaN',n,[[5,'5 derniers'],[10,'10 derniers'],[99,'Toute la saison']])}</div>
     <div class="recap"><span class="rb V">${rec[0]}</span> victoires <span class="rb N">${rec[1]}</span> nuls <span class="rb D">${rec[2]}</span> défaites</div>
     <p class="lab" style="margin:2px 0 4px">${n===99?'Les '+rows.length+' matchs de la saison':'Les '+rows.length+' derniers matchs'}${lf==='dom'?' à domicile':lf==='ext'?" à l'extérieur":''}${dc!=='all'?' · '+esc(dc):''}</p>${rows.map(r=>`<div class="lm"><small>${esc(fd(r.date,{day:'numeric',month:'short'}))}</small>${logo(r.adv,'s')}<span class="nm">${esc(r.nom)}<span class="ha">${r.lieu==='dom'?'DOM':'EXT'}</span><em class="cpl">${esc(r.comp||'')}${r.note?' · '+esc(r.note):''}</em></span><b>${esc(sc(r))}</b><span class="rb ${r.res}">${r.res}</span></div>`).join('')}</div>
-    <div class="card"><span class="bb" style="font-size:22px">Les meilleurs buteurs</span>${['dom','ext'].map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${m.buteurs[k].map((b,i)=>`<div class="pl">${avatar(b[3],b[0],COLS[m[k].ab])}<div><b>${i+1}. ${esc(b[0])}</b><small>${b[1]} buts en ${b[2]} matchs</small></div><span class="rt">${(b[1]/b[2]).toFixed(2).replace('.',',')}<small>but/match</small></span></div>`).join('')}</div>`).join('')}<p class="lab" style="margin:8px 0 0">${esc(m.buteurs.note)}</p></div>
-    <div class="card"><span class="bb" style="font-size:22px">${esc(s.titre)}</span><div class="cmp" style="border-top:0">${logo(m.dom.ab,'s')}<span></span>${logo(m.ext.ab,'s')}</div>${s.lignes.map(l=>`<div class="cmp"><b>${l[1]}</b><div><div class="lab">${esc(l[0])}</div><div class="bar"><i style="flex:${l[1]||.001};background:${C1}"></i><i style="flex:${l[2]||.001};background:${C2}"></i></div></div><b>${l[2]}</b></div>`).join('')}</div>
-    <div class="card"><span class="bb" style="font-size:22px">Le classement · ${esc(m.competition)}</span>${m.classement.map(r=>r.length<2?'<div class="lab" style="text-align:center">…</div>':`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span>${esc(r[2])}</span><b>${r[3]} pts</b></div>`).join('')}<a class="more" href="#/match/${esc(id)}/classement">Voir tout le classement →</a></div>
+    ${(()=>{const bt=window.__lpaB||'all',ba=window.__lpaBA||'dispo';
+      const list=k=>{let L=m.buteurs[k].map(b=>[...b,'']);if(ba==='tous')L=L.concat((m.buteurs.absents&&m.buteurs.absents[k]||[]));return L.sort((x,y)=>y[1]-x[1]||x[2]-y[2]).slice(0,ba==='tous'?5:3)};
+      return `<div class="card"><span class="bb" style="font-size:22px">Les meilleurs buteurs</span>
+      <div class="fbar">${fsel('lpaB',bt,[['all','Les deux équipes'],['dom',m.dom.court],['ext',m.ext.court]])}${fsel('lpaBA',ba,[['dispo','Joueurs disponibles'],['tous','Avec les absents']])}</div>
+      ${['dom','ext'].filter(k=>bt==='all'||bt===k).map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${list(k).map((b,i)=>`<div class="pl ${b[4]?'abs':''}">${avatar(b[3],b[0],COLS[m[k].ab])}<div><b>${i+1}. ${esc(b[0])}</b><small>${b[1]} buts en ${b[2]} matchs${b[4]?' · <span class="absb">'+esc(b[4])+'</span>':''}</small></div><span class="rt">${(b[1]/b[2]).toFixed(2).replace('.',',')}<small>but/match</small></span></div>`).join('')}</div>`).join('')}<p class="lab" style="margin:8px 0 0">Buts en Premier League cette saison</p></div>`})()}
+    ${(()=>{const cn=window.__lpaCN||10,cl=window.__lpaCL||'all',cc=window.__lpaCC||'Premier League';
+      const pick=k=>{let L=m.derniers[k].filter(r=>(cc==='all'||r.comp===cc)&&(cl==='all'||(cl==='ctx'&&r.lieu===k)));return cn===99?L:L.slice(0,cn)};
+      const st=L=>{let bm=0,be=0,v=0,nn=0,dd=0,sc=0,cs=0;L.forEach(r=>{const[x,y]=r.score.split('-').map(Number);const us=r.lieu==='dom'?x:y,th=r.lieu==='dom'?y:x;bm+=us;be+=th;if(us>th)v++;else if(us===th)nn++;else dd++;if(us>0)sc++;if(th===0)cs++});return{n:L.length,bm,be,v,nn,dd,sc,cs}};
+      const A=st(pick('dom')),B=st(pick('ext'));
+      const L=[['Buts marqués','bm'],['Buts encaissés','be'],['Victoires','v'],['Nuls','nn'],['Défaites','dd'],['Matchs avec au moins 1 but','sc'],['Matchs sans encaisser','cs']];
+      return `<div class="card"><span class="bb" style="font-size:22px">Comparaison</span>
+      <div class="fbar">${fsel('lpaCN',cn,[[5,'5 derniers'],[10,'10 derniers'],[99,'Toute la saison']],10)}${fsel('lpaCL',cl,[['all','Tous les lieux'],['ctx',m.dom.court+' à dom. · '+m.ext.court+' à l\'ext.']])}${fsel('lpaCC',cc,[['Premier League','Premier League'],['all','Toutes compétitions']])}</div>
+      <div class="cmp" style="border-top:0">${logo(m.dom.ab,'s')}<span class="lab">${A.n} matchs · ${B.n} matchs</span>${logo(m.ext.ab,'s')}</div>${L.map(([l,k])=>`<div class="cmp"><b>${A[k]}</b><div><div class="lab">${l}</div><div class="bar"><i style="flex:${A[k]||.001};background:${C1}"></i><i style="flex:${B[k]||.001};background:${C2}"></i></div></div><b>${B[k]}</b></div>`).join('')}</div>`})()}
+    ${(()=>{const rk=window.__lpaRK||'gen';const T=rk==='dom'?m.classement_dom:rk==='ext'?m.classement_ext:m.classement_complet;
+      const pts=r=>rk==='gen'?r[6]:r[6];const keep=T.filter(r=>r[0]<=3||r[1]===m.dom.ab||r[1]===m.ext.ab);let out='',prev=0;
+      keep.forEach(r=>{if(prev&&r[0]>prev+1)out+='<div class="lab" style="text-align:center">…</div>';prev=r[0];out+=`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span>${esc(r[2])}</span><b>${pts(r)} pts</b></div>`});
+      return `<div class="card"><span class="bb" style="font-size:22px">Le classement · ${esc(m.competition)}</span><div class="fbar">${fsel('lpaRK',rk,[['gen','Classement général'],['dom','Classement à domicile'],['ext',"Classement à l'extérieur"]])}</div>${out}<a class="more" href="#/match/${esc(id)}/classement${rk==='gen'?'':'/'+rk}">Voir tout le classement →</a></div>`})()}
     ${m.classement_dom?(()=>{const d=m.classement_dom.find(r=>r[1]===m.dom.ab),e=m.classement_ext.find(r=>r[1]===m.ext.ab);
       const blk=(t,r,k,lab)=>`<div class="ha2">${logo(t.ab,'s')}<div><b>${esc(t.court)} ${lab}</b><small>${r[3]} V · ${r[4]} N · ${r[5]} D · ${r[7]} buts marqués, ${r[8]} encaissés</small></div><span class="rkb ${r[0]<=4?'top':r[0]>=17?'bot':''}">${r[0]}<small>e</small></span></div>`;
       return `<div class="card"><span class="bb" style="font-size:22px">Domicile et extérieur</span><p class="lab" style="margin:4px 0 6px">Le classement qui compte pour ce match</p>${blk(m.dom,d,'dom','à domicile')}${blk(m.ext,e,'ext',"à l'extérieur")}
       <div class="mini2"><a class="more" href="#/match/${esc(id)}/classement/dom">Classement à domicile →</a><a class="more" href="#/match/${esc(id)}/classement/ext">Classement à l'extérieur →</a></div></div>`})():''}
-    <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">${esc(g.titre)}</span><span class="bb" style="font-size:30px;color:var(--ok)">${esc(g.resume)}</span></div><div class="grid10">${g.valeurs.map(v=>`<span class="${v?'':'z'}">${v}</span>`).join('')}</div><p class="lab" style="margin:8px 0 0">Buts marqués, du plus ancien au plus récent</p></div>
+    ${(()=>{const gt=window.__lpaGT||(g.ab===m.dom.ab?'dom':'ext'),gn=window.__lpaGN||10,gc=window.__lpaGC||'Premier League';
+      let R=m.derniers[gt].filter(r=>gc==='all'||r.comp===gc);R=(gn===99?R:R.slice(0,gn)).slice().reverse();
+      const v=R.map(r=>{const[x,y]=r.score.split('-').map(Number);return{g:r.lieu==='dom'?x:y,r}});const k=v.filter(o=>o.g>0).length;
+      return `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">${esc(m[gt].court)} a marqué</span><span class="bb" style="font-size:30px;color:${k===v.length?'var(--ok)':'var(--ink)'}">${k} sur ${v.length}</span></div>
+      <div class="fbar">${fsel('lpaGT',gt,[['dom',m.dom.court],['ext',m.ext.court]],g.ab===m.dom.ab?'dom':'ext')}${fsel('lpaGN',gn,[[5,'5 derniers'],[10,'10 derniers'],[99,'Toute la saison']],10)}${fsel('lpaGC',gc,[['Premier League','Premier League'],['all','Toutes compétitions']])}</div>
+      <div class="grid10">${v.map(o=>`<span class="${o.g?'':'z'}" title="${esc(o.r.nom)}">${o.g}</span>`).join('')}</div><p class="lab" style="margin:8px 0 0">Buts marqués par match, du plus ancien au plus récent</p></div>`})()}
     ${next(m)}</div>`;
   }else if(tab==='h2h'){
     const h=m.h2h,b=h.bilan_pl;
@@ -404,7 +425,7 @@ function matchPage(id,tab,sub){
     <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><span class="bb" style="font-size:22px">${L.length} confrontation${L.length>1?'s':''} depuis ${L.length?esc(L[L.length-1][0].slice(0,4)):'—'}</span>
     <div class="recap" style="margin:0">${esc(m.ext.court)} <span class="rb V">${t.ext}</span> nuls <span class="rb N">${t.n}</span> ${esc(m.dom.court)} <span class="rb D">${t.dom}</span></div></div>
     ${L.map(r=>{const d=new Date(r[0]+'T12:00');return `<div class="hx"><div class="hd"><b>${d.getDate()}</b><span>${esc(d.toLocaleDateString('fr-FR',{month:'short'}).replace('.',''))}</span><em>${d.getFullYear()}</em></div>
-      <div class="hm"><div class="hl">${logo(r[2],'s')}<span>${esc(short(r[2]))}</span><b>${esc(r[3])}</b><span>${esc(short(r[4]))}</span>${logo(r[4],'s')}</div>
+      <div class="hm"><div class="hlx">${logo(r[2],'s')}<span>${esc(short(r[2]))}</span><b>${esc(r[3])}</b><span>${esc(short(r[4]))}</span>${logo(r[4],'s')}</div>
       ${(()=>{const[x,y]=r[3].split('-').map(Number);if(x===y)return `<div class="vres n"><span class="vic">=</span>Match nul</div>`;const wab=x>y?r[2]:r[4],nm=short(wab),de=/^[aeiouyhâéèêAEIOUYH]/.test(nm)?"d'":'de ';return `<div class="vres" style="--vc:${COLS[wab]||'#2f7bff'}">${logo(wab,'xs')}Victoire ${de}${esc(nm)}</div>`})()}
       <div class="hc"><span class="cpt">${esc(r[1])}</span>${r[5]?'<small>'+esc(r[5])+'</small>':''}<small>chez ${esc(short(r[2]))}</small></div></div></div>`}).join('')}</div>
     <p class="hint">${esc(h.note)}</p>`;
@@ -425,12 +446,14 @@ function next(m){
   return `<div class="card"><span class="bb" style="font-size:22px">Les 2 prochains matchs</span>${['dom','ext'].map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${m.a_venir[k].map(r=>`<div class="nx"><div class="dt"><b>${esc(fd(r[0],{day:'numeric'}))}</b><small>${esc(fd(r[0],{month:'short'}))}</small></div>${logo(r[2],'s')}<span class="nm">${r[4]==='dom'?'contre':'à'} ${esc(r[3])}<span class="ha">${r[4]==='dom'?'DOM':'EXT'}</span><em class="cp">${esc(r[5]||'')}</em></span><small>${esc(r[1])}</small></div>`).join('')}</div>`).join('')}</div>`;
 }
 function hist(){
-  const rows=D.historique.slice().reverse();
+  const hr=window.__lpaHR||'all',hs=window.__lpaHS||'all';
+  const rows=D.historique.slice().reverse().filter(h=>hr==='all'||(hr==='ok'?h.ok===true:hr==='ko'?h.ok===false:h.ok===null));
   const col=(k,t,ic)=>{const L=rows.filter(h=>h.sport===k),done=L.filter(h=>h.ok!==null),w=done.filter(h=>h.ok).length;
     return `<section class="hcol"><div class="hhead"><span class="bb">${ic} ${t}</span><span class="pill ${done.length&&w===done.length?'g':''}">${w} sur ${done.length}</span></div>
     ${L.length?L.map(h=>`<div class="card hist">${h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`}${logo(h.logo,'s')}<div><div class="bb">${esc(h.avis)}</div><small>${esc(fd(h.date,{day:'numeric',month:'short'}))} · ${esc(h.ctx)}</small></div><span class="sc">${esc(h.score||'—')}</span></div>`).join(''):'<p class="empty">Aucun avis pour l\'instant.</p>'}</section>`};
   return `<h2 class="t bb">L'historique <span class="grad">complet</span></h2><p style="color:var(--soft);margin:0 0 8px">Chaque avis reste en ligne, réussi ou raté. Rien n'est supprimé.</p>${perf()}${perfBonus()}
-  <div class="hcols">${col('foot','Foot','⚽')}${col('basket','Basket','🏀')}</div>`;
+  <div class="fbar">${fsel('lpaHS',hs,[['all','Tous les sports'],['foot','⚽ Foot'],['basket','🏀 Basket']])}${fsel('lpaHR',hr,[['all','Tous les résultats'],['ok','Avis validés'],['ko','Avis ratés'],['wait','En attente']])}</div>
+  <div class="hcols ${hs!=='all'?'one':''}">${hs!=='basket'?col('foot','Foot','⚽'):''}${hs!=='foot'?col('basket','Basket','🏀'):''}</div>`;
 }
 function dayItems(sel,today){
   const ms=Object.entries(D.matchs).filter(([,m])=>m.date===sel);
@@ -473,7 +496,7 @@ function route(){
   document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{location.hash=`#/match/${parts[1]}/${b.dataset.tab}`});
   document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{window.__lpaN=+b.dataset.n;const y=scrollY;route();scrollTo(0,y)});
   document.querySelectorAll('[data-cl]').forEach(b=>b.onclick=()=>{location.hash=`#/match/${parts[1]}/classement${b.dataset.cl==='gen'?'':'/'+b.dataset.cl}`});
-  document.querySelectorAll('select[data-f]').forEach(el=>el.onchange=()=>{const v=el.value;window['__'+el.dataset.f]=el.dataset.f==='lpaN'?+v:v;const y=scrollY;route();scrollTo(0,y)});
+  document.querySelectorAll('select[data-f]').forEach(el=>el.onchange=()=>{const v=el.value;window['__'+el.dataset.f]=['lpaN','lpaCN','lpaGN'].includes(el.dataset.f)?+v:v;const y=scrollY;route();scrollTo(0,y)});
   document.querySelectorAll('[data-dc]').forEach(b=>b.onclick=()=>{window.__lpaDC=b.dataset.dc;const y=scrollY;route();scrollTo(0,y)});
   document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{window.__lpaL=b.dataset.l;const y=scrollY;route();scrollTo(0,y)});
   document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{window.__lpaC=b.dataset.c;const y=scrollY;route();scrollTo(0,y)});

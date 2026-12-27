@@ -1116,7 +1116,26 @@
       "guimaraes"
      ]
     ],
-    "note": "Premier League cette saison · joueurs disponibles uniquement (absents : Mateta, Strand Larsen, Sarr côté Palace ; Saka côté Arsenal)"
+    "note": "Premier League cette saison · joueurs disponibles uniquement (absents : Mateta, Strand Larsen, Sarr côté Palace ; Saka côté Arsenal)",
+    "absents": {
+     "dom": [
+      [
+       "Jean-Philippe Mateta",
+       5,
+       8,
+       "mateta",
+       "Blessé (ischio-jambiers)"
+      ],
+      [
+       "Jørgen Strand Larsen",
+       3,
+       12,
+       "strandlarsen",
+       "Blessé (cheville)"
+      ]
+     ],
+     "ext": []
+    }
    },
    "classement_complet": [
     [
