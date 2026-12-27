@@ -64,6 +64,15 @@
    "ctx": "Aux Clippers · NBA",
    "score": "100-122",
    "ok": true
+  },
+  {
+   "date": "2026-12-27",
+   "sport": "foot",
+   "avis": "Victoire d'Arsenal",
+   "logo": "ARS",
+   "ctx": "Chez Crystal Palace · Premier League",
+   "score": "1-1",
+   "ok": false
   }
  ],
  "matchs": {
