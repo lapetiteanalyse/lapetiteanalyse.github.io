@@ -284,7 +284,10 @@ footer a{color:var(--soft)}
 .qmark{display:inline-flex;width:76px;height:76px;border-radius:50%;background:#ffffff14;border:2px dashed #ffffff40;align-items:center;justify-content:center;font-size:44px;font-weight:700;line-height:1;color:#ffffff90}
 .lockbig{font-size:54px;line-height:1.15;filter:grayscale(0)}
 .mc.locked .in>div:not(:nth-child(2)){filter:blur(2.5px)}
-.mc.locked{filter:grayscale(.9);opacity:.55;cursor:default}.mc.locked .verd .bb{font-size:22px}
+.mc.locked{filter:grayscale(.9);opacity:.55;cursor:default}
+.cgrid>div:empty{display:none}
+.fhead{grid-column:1/-1;margin:18px 0 10px}.fhead .bb{font-size:30px}.fhead p{color:var(--soft);margin:2px 0 0;font-size:15px}
+.ftag{display:inline-block;background:#2f7bff;color:#fff;font:800 12px Inter,sans-serif;letter-spacing:.08em;padding:4px 10px;border-radius:20px;margin-right:6px}.mc.locked .verd .bb{font-size:22px}
 </style>
 </head>
 <body>
@@ -343,21 +346,22 @@ function card(id,m){
   <div class="in"><div>${q}<div class="nm">???</div></div>
   <div><div class="when">${esc(fd(m.date,{weekday:'short',day:'numeric',month:'short'}))}</div><div class="lockbig">🔒</div><div class="when">Match secret</div></div>
   <div>${q}<div class="nm">???</div></div></div>
-  <div class="verd"><div><div class="lab">${m.bonus?'AVIS BONUS · EXCLUSIF SITE':'MON AVIS'}</div><div class="bb">${esc(lockTxt(m))}</div></div></div></div>`}
+  <div class="verd"><div><div class="lab">${m.feuille?`<span class="ftag">FEUILLE ${m.feuille} / ${m.nf}</span>`:m.bonus?'AVIS BONUS · EXCLUSIF SITE':'MON AVIS'}</div><div class="bb">${esc(lockTxt(m))}</div></div></div></div>`}
   return `<a class="mc" href="#/match/${esc(id)}" style="--c1:${COLS[m.dom.ab]||'#334'}99;--c2:${COLS[m.ext.ab]||'#334'}99">
   <div class="in"><div>${logo(m.dom.ab,'xl')}<div class="nm">${esc(m.dom.court)}</div><div class="rk">${esc(m.dom.rang)}</div></div>
   <div><div class="when">${esc(fd(m.date,{weekday:'short',day:'numeric',month:'short'}))}</div><div class="h">${esc(m.heure)}</div><div class="when">${esc(m.competition)}</div></div>
   <div>${logo(m.ext.ab,'xl')}<div class="nm">${esc(m.ext.court)}</div><div class="rk">${esc(m.ext.rang)}</div></div></div>
-  <div class="verd"><div><div class="lab">${m.bonus?'<span style="color:#c8f53c">AVIS BONUS · EXCLUSIF SITE</span>':'MON AVIS'}</div><div class="bb">${esc(m.avis)}</div></div>${flames(m.flammes)}</div></a>`;
+  <div class="verd"><div><div class="lab">${m.feuille?`<span class="ftag">FEUILLE ${m.feuille} / ${m.nf}</span>LA FEUILLE DE MATCH`:m.bonus?'<span style="color:#c8f53c">AVIS BONUS · EXCLUSIF SITE</span>':'MON AVIS'}</div><div class="bb">${esc(m.avis)}</div></div>${flames(m.flammes)}</div></a>`;
 }
 function home(){
   const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});
   const items=dayItems(today,today);
   return `<h2 class="t bb">Les avis <span class="grad">du jour</span></h2><p style="color:var(--soft);margin:-4px 0 6px;text-transform:capitalize">${esc(fd(today))}</p>
   ${items.length?`<div class="cgrid">${items.map(x=>`<div>${x}</div>`).join('')}</div>`:'<p class="empty">Pas encore d\'avis aujourd\'hui.</p>'}
-  ${(()=>{const tm=new Date(Date.now()+864e5).toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});const L=Object.entries(D.matchs).filter(([,m])=>m.date===tm&&m.locked);
-    return L.length?`<h3 class="sec bb">Demain</h3><div class="cgrid">${L.map(([id,m])=>`<div>${card(id,m)}</div>`).join('')}</div>`:''})()}
-  <h3 class="sec bb">La série</h3>${perf()}${perfBonus()}`;
+  ${(()=>{const tm=new Date(Date.now()+864e5).toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});const L=Object.entries(D.matchs).filter(([,m])=>m.date===tm&&m.locked).sort((a,b)=>(a[1].feuille||0)-(b[1].feuille||0));
+    return L.length?`<h3 class="sec bb">Demain</h3><div class="cgrid">${L.map(([id,m])=>`<div>${(m.feuille===1?FHEAD(m):'')+card(id,m)}</div>`).join('')}</div>`:''})()}
+  <h3 class="sec bb">La série</h3>${perf()}${perfBonus()}
+  <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span class="bb" style="font-size:26px">La feuille de match</span><span class="ftag">CHAQUE SOIR</span></div><p style="color:var(--soft);margin:8px 0 0">Je passe tous les matchs de la soirée aux mêmes critères : classement, forme, lieu du match, face-à-face, absents. Je ne garde que ceux où les stats ont vraiment quelque chose à dire, <b style="color:#fff">2 ou 3 feuilles</b>. Elles sortent d'abord en vidéo, puis ici.</p></div>`;
 }
 function avatar(slug,name,col){
   const ini=name.split(' ').map(w=>w[0]).slice(0,2).join('');
@@ -567,12 +571,13 @@ function hist(){
   <div class="fbar">${fsel('lpaHS',hs,[['all','Tous les sports'],['foot','⚽ Foot'],['basket','🏀 Basket']])}${fsel('lpaHR',hr,[['all','Tous les résultats'],['ok','Avis validés'],['ko','Avis ratés'],['wait','En attente']])}</div>
   <div class="hcols ${hs!=='all'?'one':''}">${hs!=='basket'?col('foot','Foot','⚽'):''}${hs!=='foot'?col('basket','Basket','🏀'):''}</div>`;
 }
+const FHEAD=m=>`</div><div class="fhead"><div class="bb">La feuille de <span class="grad">match</span></div><p>${m.nf} matchs passés aux mêmes critères, gardés parce que les stats ont vraiment quelque chose à dire. En vidéo d'abord, puis ici.</p></div><div>`;
 function dayItems(sel,today){
-  const ms=Object.entries(D.matchs).filter(([,m])=>m.date===sel);
-  const hs=D.historique.filter(h=>h.date===sel&&!ms.some(([,m])=>m.dom.ab===h.logo||m.ext.ab===h.logo));
-  let items=ms.map(([id,m])=>{const h=D.historique.find(x=>x.date===sel&&(x.logo===m.dom.ab||x.logo===m.ext.ab));
-    if(m.locked)return card(id,m);
-    return card(id,m)+(h&&h.ok!==null?`<div class="res ${h.ok?'w':'l'}">${h.ok?'Avis validé':'Avis raté'} · ${esc(h.score||'')}</div>`:'')+`<a class="go" href="#/match/${esc(id)}">Voir l'analyse complète →</a>`});
+  const ms=Object.entries(D.matchs).filter(([,m])=>m.date===sel).sort((a,b)=>(a[1].feuille||0)-(b[1].feuille||0));
+  const hs=D.historique.filter(h=>h.date===sel&&!ms.some(([,m])=>m.dom&&(m.dom.ab===h.logo||m.ext.ab===h.logo)));
+  let items=ms.map(([id,m])=>{const h=m.dom&&D.historique.find(x=>x.date===sel&&(x.logo===m.dom.ab||x.logo===m.ext.ab));
+    if(m.locked)return (m.feuille===1?FHEAD(m):'')+card(id,m);
+    return (m.feuille===1?FHEAD(m):'')+card(id,m)+(h&&h.ok!==null?`<div class="res ${h.ok?'w':'l'}">${h.ok?'Avis validé':'Avis raté'} · ${esc(h.score||'')}</div>`:'')+`<a class="go" href="#/match/${esc(id)}">Voir l'analyse complète →</a>`});
   items=items.concat(hs.map(h=>`<div class="card past">${logo(h.logo,'xl')}<div><div class="lab">${esc(h.ctx)}</div><div class="bb" style="font-size:28px;margin:4px 0">${esc(h.avis)}</div>${h.ok===null?'<span class="pill">En attente</span>':`<span class="pill ${h.ok?'g':'r'}">${h.ok?'Avis validé':'Avis raté'}</span>`}</div><span class="sc bb">${esc(h.score||'—')}</span></div>`));
   if(sel>=today&&items.length<2)items.push(`<div class="card bonus"><span class="pill">${items.length?'2e match':'À venir'}</span><div class="bb" style="font-size:28px;margin:10px 0 4px">${!items.length&&sel===today?"Les avis du jour arrivent à 10h":sel<'2026-12-28'?"L'avis bonus arrive demain":"L'analyse arrive bientôt"}</div><p style="color:var(--soft);margin:0">Chaque jour, deux matchs analysés : l'avis du jour et l'avis bonus.</p></div>`);
   return items;
@@ -621,7 +626,7 @@ function route(){
   document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{window.__lpaS=b.dataset.s;const y=scrollY;route();scrollTo(0,y)});
   if(!parts[2])window.scrollTo(0,0);
 }
-fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const _n=new Date();Object.values(d.matchs).forEach(m=>{m.locked=!!(m.pub&&(m.pub==='video'||new Date(m.pub)>_n))});D=d;$('#maj').textContent='Mis à jour le '+fd(d.maj,{day:'numeric',month:'long'});route()}).catch(()=>{$('#view').innerHTML='<p class="empty">Impossible de charger les données.</p>'});
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const _n=new Date();Object.values(d.matchs).forEach(m=>{m.locked=!!(m.pub&&(m.pub==='video'||new Date(m.pub)>_n));if(m.enc&&!m.locked){try{const b=Uint8Array.from(atob(m.enc),c=>c.charCodeAt(0));Object.assign(m,JSON.parse([...new TextDecoder().decode(b)].reverse().join('')))}catch(e){m.locked=true}}if(!m.dom)m.locked=true});D=d;$('#maj').textContent='Mis à jour le '+fd(d.maj,{day:'numeric',month:'long'});route()}).catch(()=>{$('#view').innerHTML='<p class="empty">Impossible de charger les données.</p>'});
 addEventListener('hashchange',route);
 })();
 </script>
