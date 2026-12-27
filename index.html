@@ -281,6 +281,7 @@ footer a{color:var(--soft)}
 .pch2 i{width:62%;max-width:18px;border-radius:5px 5px 0 0}.pch2 .dn i{border-radius:0 0 5px 5px}.pch2 em{font-style:normal;font-size:10px;font-weight:700;color:#cdd5ec;line-height:14px;white-space:nowrap}
 .pch2 .logo,.pch2 img{margin-top:4px}
 .pmini{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:2px}.pmini>div{border:1px solid #ffffff14;border-radius:12px;padding:8px 10px}.pmini small{display:block;font-size:11px;color:#9aa6c6;line-height:1.2}.pmini b{font-size:20px;font-family:inherit;display:block;margin-top:3px}.pmini b span{font-size:13px;color:#7f8aa8;font-weight:600}
+.qmark{display:inline-flex;width:76px;height:76px;border-radius:50%;background:#ffffff14;border:2px dashed #ffffff40;align-items:center;justify-content:center;font-size:44px;font-weight:700;line-height:1;color:#ffffff90}
 .mc.locked{filter:grayscale(.9);opacity:.55;cursor:default}.mc.locked .verd .bb{font-size:22px}
 </style>
 </head>
@@ -334,11 +335,12 @@ function lockTxt(m){const pd=new Date(m.pub).toLocaleDateString('en-CA',{timeZon
   const tm=new Date(Date.now()+864e5).toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});
   return 'Disponible '+(pd===td?"aujourd'hui":pd===tm?'demain':fd(pd,{weekday:'long',day:'numeric',month:'long'}))+' à '+h.replace(':00','h').replace(/^(\d+)$/,'$1h')}
 function card(id,m){
-  if(m.locked)return `<div class="mc locked" style="--c1:#33384a99;--c2:#33384a99">
-  <div class="in"><div>${logo(m.dom.ab,'xl')}<div class="nm">${esc(m.dom.court)}</div><div class="rk">${esc(m.dom.rang)}</div></div>
-  <div><div class="when">${esc(fd(m.date,{weekday:'short',day:'numeric',month:'short'}))}</div><div class="h">${esc(m.heure)}</div><div class="when">${esc(m.competition)}</div></div>
-  <div>${logo(m.ext.ab,'xl')}<div class="nm">${esc(m.ext.court)}</div><div class="rk">${esc(m.ext.rang)}</div></div></div>
-  <div class="verd"><div><div class="lab">${m.bonus?'AVIS BONUS · EXCLUSIF SITE':'MON AVIS'}</div><div class="bb">🔒 ${esc(lockTxt(m))}</div></div></div></div>`;
+  if(m.locked){const sp=m.sport==='basket'?'Basket':'Football',q='<span class="qmark">?</span>';
+    return `<div class="mc locked" style="--c1:#33384a99;--c2:#33384a99">
+  <div class="in"><div>${q}<div class="nm">???</div></div>
+  <div><div class="when">${esc(fd(m.date,{weekday:'short',day:'numeric',month:'short'}))}</div><div class="h">${m.sport==='basket'?'🏀':'⚽'}</div><div class="when">${sp}</div></div>
+  <div>${q}<div class="nm">???</div></div></div>
+  <div class="verd"><div><div class="lab">${m.bonus?'AVIS BONUS · EXCLUSIF SITE':'MON AVIS'}</div><div class="bb">🔒 ${esc(lockTxt(m))}</div></div></div></div>`}
   return `<a class="mc" href="#/match/${esc(id)}" style="--c1:${COLS[m.dom.ab]||'#334'}99;--c2:${COLS[m.ext.ab]||'#334'}99">
   <div class="in"><div>${logo(m.dom.ab,'xl')}<div class="nm">${esc(m.dom.court)}</div><div class="rk">${esc(m.dom.rang)}</div></div>
   <div><div class="when">${esc(fd(m.date,{weekday:'short',day:'numeric',month:'short'}))}</div><div class="h">${esc(m.heure)}</div><div class="when">${esc(m.competition)}</div></div>
