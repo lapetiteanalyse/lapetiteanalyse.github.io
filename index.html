@@ -205,6 +205,8 @@ footer a{color:var(--soft)}
 .hl b{font:28px/1 "Bebas Neue";padding:0 4px}
 .hc{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;align-items:center}
 .hc .cpt{font-size:11px;font-weight:800;background:#ffffff12;border-radius:99px;padding:3px 8px}.hc small{color:var(--soft);font-size:12px}
+.bonusp{border-color:#c8f53c55}
+.bonusp .kpi.ok b{color:var(--li)}
 /* calendrier */
 .dstrip{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 8px;scroll-behavior:smooth}
 .dstrip::-webkit-scrollbar{display:none}
@@ -277,6 +279,15 @@ const logo=(ab,cls='')=>`<span class="lg ${cls}"><img src="img/${esc(ab)}.png" a
 const fd=(d,o)=>new Date(d+'T12:00').toLocaleDateString('fr-FR',o||{weekday:'long',day:'numeric',month:'long'});
 let D=null;
 
+function perfBonus(){
+  const B=D.historique_bonus||[],done=B.filter(h=>h.ok!==null),n=done.length,w=done.filter(h=>h.ok).length;
+  let c=0;for(let i=n-1;i>=0&&done[i].ok;i--)c++;
+  const sp=k=>{const t=done.filter(h=>h.sport===k);return t.length?t.filter(h=>h.ok).length+'/'+t.length:'—'};
+  return `<div class="card bonusp"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:24px">Les avis bonus</span><span class="pill" style="background:#c8f53c;color:#1a2300">Exclusif site</span></div>
+  ${n?`<div class="kpis" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div class="kpi ok"><b>${Math.round(w/n*100)}%</b><small>réussite</small></div><div class="kpi"><b>${n}</b><small>avis bonus</small></div><div class="kpi"><b>${sp('foot')}</b><small>⚽ foot</small></div><div class="kpi"><b>${sp('basket')}</b><small>🏀 basket</small></div></div>
+  <div class="dots">${B.map(h=>h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`).join('')}</div>${c?`<p class="lab" style="margin:10px 0 0">Série en cours : ${c} sur ${c}</p>`:''}`
+  :`<p style="color:var(--soft);margin:8px 0 0">Un deuxième match analysé chaque jour, uniquement sur le site. Ses résultats sont comptés à part, ici. <b style="color:var(--ink)">Premier avis bonus le 28 décembre.</b></p>`}</div>`;
+}
 function perf(){
   const done=D.historique.filter(h=>h.ok!==null),n=done.length,w=done.filter(h=>h.ok).length;
   let c=0;for(let i=n-1;i>=0&&done[i].ok;i--)c++;
@@ -297,7 +308,7 @@ function home(){
   const items=dayItems(today,today);
   return `<h2 class="t bb">Les avis <span class="grad">du jour</span></h2><p style="color:var(--soft);margin:-4px 0 6px;text-transform:capitalize">${esc(fd(today))}</p>
   ${items.length?`<div class="cgrid">${items.map(x=>`<div>${x}</div>`).join('')}</div>`:'<p class="empty">Pas encore d\'avis aujourd\'hui.</p>'}
-  <h3 class="sec bb">La série</h3>${perf()}`;
+  <h3 class="sec bb">La série</h3>${perf()}${perfBonus()}`;
 }
 function avatar(slug,name,col){
   const ini=name.split(' ').map(w=>w[0]).slice(0,2).join('');
@@ -384,7 +395,7 @@ function hist(){
   const col=(k,t,ic)=>{const L=rows.filter(h=>h.sport===k),done=L.filter(h=>h.ok!==null),w=done.filter(h=>h.ok).length;
     return `<section class="hcol"><div class="hhead"><span class="bb">${ic} ${t}</span><span class="pill ${done.length&&w===done.length?'g':''}">${w} sur ${done.length}</span></div>
     ${L.length?L.map(h=>`<div class="card hist">${h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`}${logo(h.logo,'s')}<div><div class="bb">${esc(h.avis)}</div><small>${esc(fd(h.date,{day:'numeric',month:'short'}))} · ${esc(h.ctx)}</small></div><span class="sc">${esc(h.score||'—')}</span></div>`).join(''):'<p class="empty">Aucun avis pour l\'instant.</p>'}</section>`};
-  return `<h2 class="t bb">L'historique <span class="grad">complet</span></h2><p style="color:var(--soft);margin:0 0 8px">Chaque avis reste en ligne, réussi ou raté. Rien n'est supprimé.</p>${perf()}
+  return `<h2 class="t bb">L'historique <span class="grad">complet</span></h2><p style="color:var(--soft);margin:0 0 8px">Chaque avis reste en ligne, réussi ou raté. Rien n'est supprimé.</p>${perf()}${perfBonus()}
   <div class="hcols">${col('foot','Foot','⚽')}${col('basket','Basket','🏀')}</div>`;
 }
 function dayItems(sel,today){
