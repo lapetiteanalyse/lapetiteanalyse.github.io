@@ -276,6 +276,11 @@ footer a{color:var(--soft)}
 .pline{display:flex;justify-content:space-between;gap:8px;padding:6px 2px;border-top:1px solid #ffffff10;font-size:13.5px;color:#cdd5ec}.pline b{color:#fff}
 .pchart{display:flex;align-items:flex-end;gap:3px;height:90px;margin-top:10px;padding:0 2px}.pchart>div{flex:1;display:flex;align-items:flex-end;gap:1px;height:100%}.pchart i{flex:1;border-radius:3px 3px 0 0;min-height:2px}
 .plegend{display:flex;gap:12px;font-size:11px;color:#9aa6c6;margin-top:6px}.plegend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.pch2{display:flex;gap:2px;margin-top:4px;padding:0 2px}.pch2 .pc{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center}
+.pch2 .up,.pch2 .dn{width:100%;display:flex;flex-direction:column;align-items:center}.pch2 .up{justify-content:flex-end;border-bottom:1px solid #ffffff30}.pch2 .dn{justify-content:flex-start}
+.pch2 i{width:62%;max-width:18px;border-radius:5px 5px 0 0}.pch2 .dn i{border-radius:0 0 5px 5px}.pch2 em{font-style:normal;font-size:10px;font-weight:700;color:#cdd5ec;line-height:14px;white-space:nowrap}
+.pch2 .logo,.pch2 img{margin-top:4px}
+.pmini{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:2px}.pmini>div{border:1px solid #ffffff14;border-radius:12px;padding:8px 10px}.pmini small{display:block;font-size:11px;color:#9aa6c6;line-height:1.2}.pmini b{font-size:20px;font-family:inherit;display:block;margin-top:3px}.pmini b span{font-size:13px;color:#7f8aa8;font-weight:600}
 </style>
 </head>
 <body>
@@ -499,11 +504,10 @@ function basketPage(id,m,tab){
       return `<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)} ${pctx(k)}</b></div>
       ${S.n?`<p class="lab" style="margin:0 0 6px">${S.n} matchs · ${S.v} V – ${S.n-S.v} D</p>
       <div class="pgrid"><div><b class="bb" style="color:${col}">${f1x(S.pm)}</b><small>marqués / match</small></div><div><b class="bb">${f1x(S.pe)}</b><small>encaissés / match</small></div><div><b class="bb" style="color:${S.pm>=S.pe?'#4ade80':'#ef4b5a'}">${S.pm>=S.pe?'+':'−'}${f1x(Math.abs(S.pm-S.pe))}</b><small>écart moyen</small></div><div><b class="bb">${f1x(S.tot)}</b><small>points au total / match</small></div></div>
-      <div class="pline"><span>Record marqué</span><b>${S.hi}</b></div><div class="pline"><span>Plus faible total marqué</span><b>${S.lo}</b></div><div class="pline"><span>Le plus encaissé</span><b>${S.ehi}</b></div>
-      <div class="pline"><span>Matchs à 110 points marqués ou plus</span><b>${S.c110}/${S.n}</b></div><div class="pline"><span>Matchs à 120 points marqués ou plus</span><b>${S.c120}/${S.n}</b></div>
-      <div class="pline"><span>Matchs à moins de 110 points encaissés</span><b>${S.e110}/${S.n}</b></div><div class="pline"><span>Matchs à 220 points ou plus au total</span><b>${S.t220}/${S.n}</b></div>
-      <div class="pchart">${L.slice().reverse().map(r=>`<div title="${esc(fd(r.date,{day:'numeric',month:'short'}))} · ${esc(r.nom)} ${sc(r)}"><i style="height:${Math.max(2,(us(r)-mn)/(mx-mn)*100)}%;background:${col}"></i><i style="height:${Math.max(2,(th(r)-mn)/(mx-mn)*100)}%;background:#5b6585"></i></div>`).join('')}</div>
-      <div class="plegend"><span><i style="background:${col}"></i>marqués</span><span><i style="background:#5b6585"></i>encaissés</span><span style="margin-left:auto">du plus ancien au plus récent</span></div>`:'<p class="lab">Aucun match avec ces filtres.</p>'}</div>`};
+      <div class="pmini"><div><small>Meilleur / pire total marqué</small><b>${S.hi} · ${S.lo}</b></div><div><small>110 points marqués ou plus</small><b>${S.c110}<span>/${S.n}</span></b></div><div><small>Moins de 110 encaissés</small><b>${S.e110}<span>/${S.n}</span></b></div><div><small>220 points ou plus au total</small><b>${S.t220}<span>/${S.n}</span></b></div></div>
+      <p class="lab" style="margin:12px 0 2px">Écart de points match par match</p>
+      <div class="pch2">${(()=>{const R=L.slice().reverse(),M=Math.max(10,...R.map(r=>Math.abs(us(r)-th(r)))),E=R.map(r=>us(r)-th(r)),HU=Math.max(0,...E)/M*44+16,HD=Math.max(0,...E.map(x=>-x))/M*44+16;return R.map(r=>{const e=us(r)-th(r),h=Math.abs(e)/M*44;return `<div class="pc" title="${esc(fd(r.date,{day:'numeric',month:'short'}))} · ${esc(r.nom)} · ${sc(r)}"><div class="up" style="height:${HU}px">${e>0?`<em>+${e}</em><i style="height:${h}px;background:#4ade80"></i>`:''}</div><div class="dn" style="height:${HD}px">${e<0?`<i style="height:${h}px;background:#ef4b5a"></i><em>${e}</em>`:''}</div>${logo(r.adv,'xs')}</div>`}).join('')})()}</div>
+      <div class="plegend"><span>Plus ancien</span><span style="margin-left:auto">Plus récent →</span></div>`:'<p class="lab">Aucun match avec ces filtres.</p>'}</div>`};
     /* comparaison */
     const cn=window.__lpaCN||10, cl=window.__lpaCL||'all', cc=window.__lpaCC||'all';
     const pick=k=>{const L=m.derniers[k].filter(r=>(cl==='all'||r.lieu===k)&&compOk(r,cc));return cn===99?L:L.slice(0,cn)};
