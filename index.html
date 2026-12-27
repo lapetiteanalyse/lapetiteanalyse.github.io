@@ -187,6 +187,34 @@ a.more{display:block;text-align:center;color:var(--bl2);font-weight:700;padding:
 .nx>small{color:var(--soft);font-size:13px}
 footer{color:var(--soft);font-size:12px;text-align:center;padding:24px 0 10px}
 footer a{color:var(--soft)}
+
+/* ordinateur */
+.narrow{max-width:760px;margin-left:auto;margin-right:auto}
+@media (min-width:900px){
+ .app{max-width:1180px;padding:0 32px 40px}
+ header{margin:0 -32px;padding-left:32px;padding-right:32px}
+ nav.bot{display:none}
+ .logo{font-size:32px}
+ .tabs a{font-size:15px;padding:14px 16px 12px}
+ h2.t{font-size:44px;margin:30px 0 14px}
+ .cols{columns:2;column-gap:20px}
+ .cols>*{break-inside:avoid;page-break-inside:avoid;margin:0 0 20px;display:inline-block;width:100%}
+ .split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
+ .split .card{margin-top:12px}
+ .hgrid,.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+ .mc .in{padding:28px 30px 22px}
+ .mc .lg.xl{width:110px;height:110px;padding:12px}
+ .mc .nm{font-size:34px}
+ .mc .h{font-size:56px}
+ .mc .when,.mc .rk{font-size:14px}
+ .verd{padding:16px 26px}.verd .bb{font-size:34px}
+ .fl svg{width:26px;height:34px}
+ .subtabs{max-width:620px;margin:20px auto}
+ .sec{font-size:36px;margin:30px 2px 14px}
+ .scale,.empty{max-width:760px;margin-left:auto;margin-right:auto}
+ footer{padding-bottom:20px}
+}
+@media (min-width:1300px){.app{max-width:1260px}}
 </style>
 </head>
 <body>
@@ -234,9 +262,9 @@ function card(id,m){
 }
 function home(){
   const id=D.aujourdhui,m=D.matchs[id];
-  return `<h2 class="t bb">L'avis <span class="grad">du jour</span></h2>${m?card(id,m)+`<a class="go" href="#/match/${esc(id)}">Voir l'analyse complète →</a>`:'<p class="empty">Pas encore d\'avis aujourd\'hui.</p>'}
+  return `<h2 class="t bb">L'avis <span class="grad">du jour</span></h2><div class="split"><div>${m?card(id,m)+`<a class="go" href="#/match/${esc(id)}">Voir l'analyse complète →</a>`:'<p class="empty">Pas encore d\'avis aujourd\'hui.</p>'}</div><div>
   ${perf()}
-  <div class="card"><div class="bb" style="font-size:24px">L'avis bonus</div><p style="color:var(--soft);margin:6px 0 0">Un deuxième match analysé chaque jour, uniquement ici. <b style="color:var(--ink)">Lancement le 28 décembre.</b></p></div>`;
+  <div class="card"><div class="bb" style="font-size:24px">L'avis bonus</div><p style="color:var(--soft);margin:6px 0 0">Un deuxième match analysé chaque jour, uniquement ici. <b style="color:var(--ink)">Lancement le 28 décembre.</b></p></div></div></div>`;
 }
 function avatar(slug,name,col){
   const ini=name.split(' ').map(w=>w[0]).slice(0,2).join('');
@@ -257,7 +285,7 @@ function matchPage(id,tab){
     body=`<div class="card"><span class="pill">Mon avis</span><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px"><span class="bb" style="font-size:32px">${esc(m.avis)}</span>${flames(m.flammes)}</div>
     <p class="lab" style="margin:6px 0 0;color:${FCOL[m.flammes-1]}">${m.flammes} flammes sur 5 · ${FLAB[m.flammes-1][0]}</p></div>
     <h3 class="sec bb">Le match en 5 questions</h3>
-    ${qcard(1,'Qui va gagner ?',`<div class="win">${logo(fav.ab)}<div><b class="bb">${esc(fav.nom)}</b><small>favori à ${Math.round(Math.max(p.dom,p.ext))} %</small></div></div>
+    <div class="cols">${qcard(1,'Qui va gagner ?',`<div class="win">${logo(fav.ab)}<div><b class="bb">${esc(fav.nom)}</b><small>favori à ${Math.round(Math.max(p.dom,p.ext))} %</small></div></div>
       <div class="prob"><i style="width:${p.dom}%;background:${C1}">${Math.round(p.dom)}%</i><i style="width:${p.nul}%;background:#5b6585">${Math.round(p.nul)}%</i><i style="width:${p.ext}%;background:${C2}">${Math.round(p.ext)}%</i></div><div class="plab"><span>${esc(m.dom.court)}</span><span>Nul</span><span>${esc(m.ext.court)}</span></div>`)}
     ${qcard(2,'Qui va marquer ?',`<div class="who">${['ext','dom'].map(k=>m.buteurs[k].slice(0,2).map(b=>`<div class="pl">${avatar(b[3],b[0],COLS[m[k].ab])}<div><b>${esc(b[0])}</b><small>${logo(m[k].ab,'xs')} ${b[1]} buts en ${b[2]} matchs</small></div><span class="rt">${(b[1]/b[2]).toFixed(2).replace('.',',')}<small>but/match</small></span></div>`).join('')).join('')}</div>`)}
     ${qcard(3,'Les deux équipes vont marquer ?',`<div class="rings">${ring(Q.marquer.dom,C1,esc(m.dom.court)+' marque')}${ring(Q.btts.estim,'#2fd27a','les deux marquent')}${ring(Q.marquer.ext,C2,esc(m.ext.court)+' marque')}</div>
@@ -266,16 +294,15 @@ function matchPage(id,tab){
       <div class="dist">${Q.total.repartition.map(r=>`<div><i style="height:${r[1]*2}px"></i><b>${r[1]}%</b><small>${r[0]} but${r[0]==='0-1'?'':'s'}</small></div>`).join('')}</div>
       <p class="hint">${esc(m.dom.court)} : ${String(Q.total.moy_dom).replace('.',',')} buts par match en moyenne (3 buts ou plus ${Q.total.plus3_dom[0]} fois sur 10). ${esc(m.ext.court)} : ${String(Q.total.moy_ext).replace('.',',')} (${Q.total.plus3_ext[0]} fois sur 10).</p>`)}
     ${qcard(5,'Combien de buts par équipe ?',['dom','ext'].map(k=>`<div class="pe">${logo(m[k].ab,'s')}<div><b>${esc(m[k].court)}</b><small>${esc(Q.equipe[k+'_detail'])}</small></div><span class="balls">${balls(Q.equipe[k])}</span><b class="bb" style="font-size:30px">${String(Q.equipe[k]).replace('.',',')}</b></div>`).join(''))}
-    <p class="hint" style="margin:4px 4px 16px">${esc(Q.methode)}</p>
     <div class="card"><span class="bb" style="font-size:22px">L'homme à suivre</span><div class="hero"><div><div class="lab">${esc(m[m.homme.club===m.dom.ab?'dom':'ext'].nom)}</div><div class="bb" style="font-size:36px;margin-top:4px">${esc(m.homme.nom)}</div><p style="color:#d5dcf0;margin:8px 0 0">${esc(m.homme.texte)}</p><div class="chips">${m.homme.chiffres.map(c=>`<span><b>${esc(c[0])}</b>${esc(c[1])}</span>`).join('')}</div></div>${m.homme.photo?`<img src="${esc(m.homme.photo)}" alt="${esc(m.homme.nom)}">`:''}</div></div>
-    ${next(m)}`;
+    ${next(m)}</div><p class="hint" style="margin:4px 4px 16px">${esc(Q.methode)}</p>`;
   }else if(tab==='stats'){
     const s=m.stats10,g=m.grille;
     const n=window.__lpaN||5, side=window.__lpaS||'dom', team=m[side];
     const rows=m.derniers[side].slice(0,n);
     const sc=r=>{const [a,b]=r.score.split('-');return r.lieu==='ext'?b+'-'+a:a+'-'+b};
     const rec=['V','N','D'].map(k=>rows.filter(r=>r.res===k).length);
-    body=`<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">Les derniers matchs</span><span class="seg"><button data-n="5" class="${n===5?'on':''}">5</button><button data-n="10" class="${n===10?'on':''}">10</button></span></div>
+    body=`<div class="cols"><div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">Les derniers matchs</span><span class="seg"><button data-n="5" class="${n===5?'on':''}">5</button><button data-n="10" class="${n===10?'on':''}">10</button></span></div>
     <div class="teamsw">${['dom','ext'].map(k=>`<button data-s="${k}" class="${k===side?'on':''}">${logo(m[k].ab,'s')}${esc(m[k].court)}</button>`).join('')}</div>
     <div class="recap"><span class="rb V">${rec[0]}</span> victoires <span class="rb N">${rec[1]}</span> nuls <span class="rb D">${rec[2]}</span> défaites</div>
     ${rows.map(r=>`<div class="lm"><small>${esc(fd(r.date,{day:'numeric',month:'short'}))}</small>${logo(r.adv,'s')}<span class="nm">${esc(r.nom)}<span class="ha">${r.lieu==='dom'?'DOM':'EXT'}</span></span><b>${esc(sc(r))}</b><span class="rb ${r.res}">${r.res}</span></div>`).join('')}</div>
@@ -283,20 +310,20 @@ function matchPage(id,tab){
     <div class="card"><span class="bb" style="font-size:22px">${esc(s.titre)}</span><div class="cmp" style="border-top:0">${logo(m.dom.ab,'s')}<span></span>${logo(m.ext.ab,'s')}</div>${s.lignes.map(l=>`<div class="cmp"><b>${l[1]}</b><div><div class="lab">${esc(l[0])}</div><div class="bar"><i style="flex:${l[1]||.001};background:${C1}"></i><i style="flex:${l[2]||.001};background:${C2}"></i></div></div><b>${l[2]}</b></div>`).join('')}</div>
     <div class="card"><span class="bb" style="font-size:22px">Le classement · ${esc(m.competition)}</span>${m.classement.map(r=>r.length<2?'<div class="lab" style="text-align:center">…</div>':`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span>${esc(r[2])}</span><b>${r[3]} pts</b></div>`).join('')}<a class="more" href="#/match/${esc(id)}/classement">Voir tout le classement →</a></div>
     <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">${esc(g.titre)}</span><span class="bb" style="font-size:30px;color:var(--ok)">${esc(g.resume)}</span></div><div class="grid10">${g.valeurs.map(v=>`<span class="${v?'':'z'}">${v}</span>`).join('')}</div><p class="lab" style="margin:8px 0 0">Buts marqués, du plus ancien au plus récent</p></div>
-    ${next(m)}`;
+    ${next(m)}</div>`;
   }else if(tab==='h2h'){
     const h=m.h2h,b=h.bilan_pl;
     const comps={};h.tous.forEach(r=>{(comps[r[1]]=comps[r[1]]||[]).push(r)});
     const tally=L=>{let w={dom:0,ext:0,n:0};L.forEach(r=>{const[x,y]=r[3].split('-').map(Number);if(x===y)w.n++;else{const win=x>y?r[2]:r[4];w[win===m.dom.ab?'dom':'ext']++}});return w};
     body=`<div class="card"><span class="bb" style="font-size:22px">Premier League · bilan total</span><p class="lab" style="margin:4px 0 0">${b.matchs} matchs depuis 1992</p><div class="bil"><div>${logo(m.dom.ab,'s')}<b>${b.dom}</b><small>victoires ${esc(m.dom.court)}</small></div><div><b style="margin-top:30px">${b.nul}</b><small>nuls</small></div><div>${logo(m.ext.ab,'s')}<b>${b.ext}</b><small>victoires ${esc(m.ext.court)}</small></div></div>
     <div class="prob" style="margin-top:12px"><i style="width:${b.dom/b.matchs*100}%;background:${C1}"></i><i style="width:${b.nul/b.matchs*100}%;background:#5b6585"></i><i style="width:${b.ext/b.matchs*100}%;background:${C2}"></i></div></div>
-    ${Object.entries(comps).map(([c,L])=>{const t=tally(L);return `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">${esc(c)}</span><span class="lab">${L.length} match${L.length>1?'s':''} récent${L.length>1?'s':''}</span></div>
+    <div class="cols">${Object.entries(comps).map(([c,L])=>{const t=tally(L);return `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">${esc(c)}</span><span class="lab">${L.length} match${L.length>1?'s':''} récent${L.length>1?'s':''}</span></div>
       <div class="recap">${esc(m.ext.court)} <span class="rb V">${t.ext}</span> · nuls <span class="rb N">${t.n}</span> · ${esc(m.dom.court)} <span class="rb D">${t.dom}</span></div>
-      ${L.map(r=>`<div class="h2hrow">${logo(r[2],'s')}<span style="font-size:13px;font-weight:600">${esc(r[2]===m.dom.ab?m.dom.court:m.ext.court)}</span><b>${esc(r[3])}</b><span style="font-size:13px;font-weight:600">${esc(r[4]===m.dom.ab?m.dom.court:m.ext.court)}</span>${logo(r[4],'s')}<div class="meta">${esc(fd(r[0],{day:'numeric',month:'long',year:'numeric'}))}${r[5]?' · '+esc(r[5]):''}</div></div>`).join('')}</div>`}).join('')}
+      ${L.map(r=>`<div class="h2hrow">${logo(r[2],'s')}<span style="font-size:13px;font-weight:600">${esc(r[2]===m.dom.ab?m.dom.court:m.ext.court)}</span><b>${esc(r[3])}</b><span style="font-size:13px;font-weight:600">${esc(r[4]===m.dom.ab?m.dom.court:m.ext.court)}</span>${logo(r[4],'s')}<div class="meta">${esc(fd(r[0],{day:'numeric',month:'long',year:'numeric'}))}${r[5]?' · '+esc(r[5]):''}</div></div>`).join('')}</div>`}).join('')}</div>
     <p class="hint">${esc(h.note)}</p>`;
   }else if(tab==='classement'){
     return `<a class="back" href="#/match/${esc(id)}/stats">← Retour au match</a><h2 class="t bb">Classement · <span class="grad">${esc(m.competition)}</span></h2>
-    <div class="card fullrk"><div class="rkrow" style="color:var(--soft);font-size:11px;font-weight:800"><span>#</span><span></span><span>CLUB</span><i>V</i><i>N</i><i>D</i><span style="text-align:right">PTS</span></div>
+    <div class="card fullrk narrow"><div class="rkrow" style="color:var(--soft);font-size:11px;font-weight:800"><span>#</span><span></span><span>CLUB</span><i>V</i><i>N</i><i>D</i><span style="text-align:right">PTS</span></div>
     ${m.classement_complet.map(r=>`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(r[2])}</span><i>${r[3]}</i><i>${r[4]}</i><i>${r[5]}</i><b style="text-align:right">${r[6]}</b></div>`).join('')}</div>`;
   }else{
     body=`<div class="card empty"><span class="bb">Compos à venir</span>${esc(m.compos)}</div>`;
@@ -310,12 +337,12 @@ function next(m){
 function hist(){
   const rows=D.historique.slice().reverse();
   return `<h2 class="t bb">L'historique <span class="grad">complet</span></h2><p style="color:var(--soft);margin:0 0 8px">Chaque avis reste en ligne, réussi ou raté. Rien n'est supprimé.</p>${perf()}
-  ${rows.map(h=>`<div class="card hist">${h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`}${logo(h.logo,'s')}<div><div class="bb">${esc(h.avis)}</div><small>${esc(fd(h.date,{day:'numeric',month:'short'}))} · ${esc(h.ctx)}</small></div><span class="sc">${esc(h.score||'—')}</span></div>`).join('')}`;
+  <div class="hgrid">${rows.map(h=>`<div class="card hist">${h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`}${logo(h.logo,'s')}<div><div class="bb">${esc(h.avis)}</div><small>${esc(fd(h.date,{day:'numeric',month:'short'}))} · ${esc(h.ctx)}</small></div><span class="sc">${esc(h.score||'—')}</span></div>`).join('')}</div>`;
 }
 function cal(){
   const ids=Object.keys(D.matchs).sort((a,b)=>D.matchs[a].date.localeCompare(D.matchs[b].date));
   let out='<h2 class="t bb">Le <span class="grad">calendrier</span></h2>',last='';
-  ids.forEach(id=>{const m=D.matchs[id];if(m.date!==last){out+=`<div class="cal-day">${esc(fd(m.date))}</div>`;last=m.date}out+=card(id,m)});
+  ids.forEach(id=>{const m=D.matchs[id];if(m.date!==last){out+=(last?'</div>':'')+`<div class="cal-day">${esc(fd(m.date))}</div><div class="cgrid">`;last=m.date}out+=card(id,m)});if(last)out+='</div>';
   return out+'<p class="empty" style="padding:10px">Les prochains avis s\'ajoutent ici chaque jour.</p>';
 }
 function scale(){
