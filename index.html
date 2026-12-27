@@ -484,11 +484,11 @@ function basketPage(id,m,tab){
   const f1=v=>String(v).replace('.',',');
   let body='';
   if(tab==='essentiel'){
-    const fav=p.ext>p.dom?m.ext:m.dom;
+    const fav=p?(p.ext>p.dom?m.ext:m.dom):(m.avis.includes(m.ext.court)?m.ext:m.dom);
     body=`${m.bonus?'<div class="bonustag">AVIS BONUS · EXCLUSIF SITE</div>':''}
     <h3 class="sec bb">Le match en 3 questions</h3><div class="cols">
-    ${qcard(1,'Qui va gagner ?',`<div class="win">${logo(fav.ab)}<div><b class="bb">${esc(fav.nom)}</b><small>favori à ${Math.round(Math.max(p.dom,p.ext))} %</small></div></div>
-      <div class="prob"><i style="width:${p.dom}%;background:${C1}">${p.dom}%</i><i style="width:${p.ext}%;background:${C2}">${p.ext}%</i></div><div class="plab"><span>${esc(m.dom.court)}</span><span>${esc(m.ext.court)}</span></div>`)}
+    ${qcard(1,'Qui va gagner ?',`<div class="win">${logo(fav.ab)}<div><b class="bb">${esc(fav.nom)}</b><small>${p?`favori à ${Math.round(Math.max(p.dom,p.ext))} %`:'mon favori'}</small></div></div>
+      ${p?`<div class="prob"><i style="width:${p.dom}%;background:${C1}">${p.dom}%</i><i style="width:${p.ext}%;background:${C2}">${p.ext}%</i></div><div class="plab"><span>${esc(m.dom.court)}</span><span>${esc(m.ext.court)}</span></div>`:`${['dom','ext'].map(k=>`<div class="pe">${logo(m[k].ab,'s')}<div><b>${esc(m[k].court)}</b><small>${k==='dom'?'à domicile':"à l'extérieur"} cette saison</small></div><span></span><b class="bb" style="font-size:26px">${B.rec_lieu[k][0]}-${B.rec_lieu[k][1]}</b></div>`).join('')}`}`)}
     ${qcard(2,'Combien de points ?',`<div class="big"><b class="bb">${B.attendu.total}</b><span>points attendus au total</span></div>
       ${['dom','ext'].map(k=>`<div class="pe">${logo(m[k].ab,'s')}<div><b>${esc(m[k].court)}</b><small>${k==='dom'?'à domicile':"à l'extérieur"} : marque ${f1(B.lieu[k][0])} · encaisse ${f1(B.lieu[k][1])}</small></div><span></span><b class="bb" style="font-size:30px">${B.attendu[k]}</b></div>`).join('')}`)}
     ${qcard(3,'Qui a le plus de chances de finir meilleur marqueur ?',B.leaders.map(l=>`<div class="pl">${avatar(l[3],l[0],COLS[l[1]]||'#334')}<div><b>${esc(l[0])}</b><small>${logo(l[1],'xs')} meilleur marqueur de ${esc(l[1]===m.dom.ab?m.dom.court:m.ext.court)}</small></div><span class="rt">${f1(l[2])}<small>pts/match</small></span></div>`).join(''))}
@@ -548,7 +548,7 @@ function basketPage(id,m,tab){
     <div class="card"><span class="bb" style="font-size:22px">Comparaison</span>
     <div class="fbar">${fsel('lpaCN',cn,[[5,'5 derniers'],[10,'10 derniers'],[99,'Toute la saison']],10)}${fsel('lpaCL',cl,[['all','Tous les lieux'],['ctx',m.dom.court+' à dom. · '+m.ext.court+" à l'ext."]])}${hasCup?fsel('lpaCC',cc,compOpts):''}</div>
     <div class="cmp" style="border-top:0">${logo(m.dom.ab,'s')}<span class="lab">${A.n} matchs · ${Bb.n} matchs</span>${logo(m.ext.ab,'s')}</div>${CL.map(([l,k])=>`<div class="cmp"><b>${f1(A[k])}</b><div><div class="lab">${l}</div><div class="bar"><i style="flex:${A[k]||.001};background:${C1}"></i><i style="flex:${Bb[k]||.001};background:${C2}"></i></div></div><b>${f1(Bb[k])}</b></div>`).join('')}</div>
-    <div class="card"><span class="bb" style="font-size:22px">Conférence ${esc(m.conf||"Est")}</span>${m.classement_complet.map(r=>`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span>${esc(r[2])}</span><b>${r[3]}-${r[4]}</b></div>`).join('')}</div></div>`;
+    ${(m.classements||[[m.conf||"Est",m.classement_complet]]).map(([cn,rows])=>`<div class="card"><span class="bb" style="font-size:22px">Conférence ${esc(cn)}</span>${rows.map(r=>`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span>${esc(r[2])}</span><b>${r[3]}-${r[4]}</b></div>`).join('')}</div>`).join('')}</div>`;
   }
   return `<a class="back"
  href="#/" onclick="if(history.length>1){history.back();return false}">← Retour</a>${card(id,m).replace('class="mc"','class="mc" style="pointer-events:none"').replace('<a ','<div ').replace(/<\/a>$/,'</div>')}
