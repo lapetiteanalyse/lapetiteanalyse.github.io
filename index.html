@@ -244,13 +244,13 @@ footer a{color:var(--soft)}
 <div class="app">
 <header>
   <div class="top"><a class="logo bb" href="#/">LA PETITE <span class="grad">ANALYSE</span></a><span class="sp" id="maj"></span></div>
-  <div class="tabs" id="tabs"><a href="#/" data-r="">Découvrir</a><a href="#/calendrier" data-r="calendrier">Calendrier</a><a href="#/historique" data-r="historique">Historique</a><a href="#/flammes" data-r="flammes">Les flammes</a></div>
+  <div class="tabs" id="tabs"><a href="#/" data-r="">Les avis du jour</a><a href="#/calendrier" data-r="calendrier">Calendrier</a><a href="#/historique" data-r="historique">Historique</a><a href="#/flammes" data-r="flammes">Les flammes</a></div>
 </header>
 <main id="view"><p class="empty">Chargement…</p></main>
 <footer>Analyse statistique, pas un conseil de pari. Aucun lien vers des sites de jeux d'argent.<br>Non affilié aux clubs, ligues et compétitions cités. <a href="mentions-legales.html">Mentions légales</a></footer>
 </div>
 <nav class="bot"><div>
-  <a href="#/" data-r=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Accueil</a>
+  <a href="#/" data-r=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Avis du jour</a>
   <a href="#/calendrier" data-r="calendrier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendrier</a>
   <a href="#/historique" data-r="historique"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v5h5"/><path d="M12 8v4l3 2"/></svg>Historique</a>
   <a href="#/flammes" data-r="flammes"><svg viewBox="0 0 24 30" fill="currentColor"><path d="M12 1c1 5 7 8 7 16a7 7 0 0 1-14 0c0-4 2-6 3-8 0 3 1 4 2 5 0-5 1-9 2-13z"/></svg>Flammes</a>
@@ -284,10 +284,11 @@ function card(id,m){
   <div class="verd"><div><div class="lab">MON AVIS</div><div class="bb">${esc(m.avis)}</div></div>${flames(m.flammes)}</div></a>`;
 }
 function home(){
-  const id=D.aujourdhui,m=D.matchs[id];
-  return `<h2 class="t bb">L'avis <span class="grad">du jour</span></h2><div class="split"><div>${m?card(id,m)+`<a class="go" href="#/match/${esc(id)}">Voir l'analyse complète →</a>`:'<p class="empty">Pas encore d\'avis aujourd\'hui.</p>'}</div><div>
-  ${perf()}
-  <div class="card"><div class="bb" style="font-size:24px">L'avis bonus</div><p style="color:var(--soft);margin:6px 0 0">Un deuxième match analysé chaque jour, uniquement ici. <b style="color:var(--ink)">Lancement le 28 décembre.</b></p></div></div></div>`;
+  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});
+  const items=dayItems(today,today);
+  return `<h2 class="t bb">Les avis <span class="grad">du jour</span></h2><p style="color:var(--soft);margin:-4px 0 6px;text-transform:capitalize">${esc(fd(today))}</p>
+  ${items.length?`<div class="cgrid">${items.map(x=>`<div>${x}</div>`).join('')}</div>`:'<p class="empty">Pas encore d\'avis aujourd\'hui.</p>'}
+  <h3 class="sec bb">La série</h3>${perf()}`;
 }
 function avatar(slug,name,col){
   const ini=name.split(' ').map(w=>w[0]).slice(0,2).join('');
@@ -372,6 +373,15 @@ function hist(){
   return `<h2 class="t bb">L'historique <span class="grad">complet</span></h2><p style="color:var(--soft);margin:0 0 8px">Chaque avis reste en ligne, réussi ou raté. Rien n'est supprimé.</p>${perf()}
   <div class="hcols">${col('foot','Foot','⚽')}${col('basket','Basket','🏀')}</div>`;
 }
+function dayItems(sel,today){
+  const ms=Object.entries(D.matchs).filter(([,m])=>m.date===sel);
+  const hs=D.historique.filter(h=>h.date===sel&&!ms.some(([,m])=>m.dom.ab===h.logo||m.ext.ab===h.logo));
+  let items=ms.map(([id,m])=>{const h=D.historique.find(x=>x.date===sel&&(x.logo===m.dom.ab||x.logo===m.ext.ab));
+    return card(id,m)+(h&&h.ok!==null?`<div class="res ${h.ok?'w':'l'}">${h.ok?'Avis validé':'Avis raté'} · ${esc(h.score||'')}</div>`:'')+`<a class="go" href="#/match/${esc(id)}">Voir l'analyse complète →</a>`});
+  items=items.concat(hs.map(h=>`<div class="card past">${logo(h.logo,'xl')}<div><div class="lab">${esc(h.ctx)}</div><div class="bb" style="font-size:28px;margin:4px 0">${esc(h.avis)}</div>${h.ok===null?'<span class="pill">En attente</span>':`<span class="pill ${h.ok?'g':'r'}">${h.ok?'Avis validé':'Avis raté'}</span>`}</div><span class="sc bb">${esc(h.score||'—')}</span></div>`));
+  if(sel>=today&&items.length<2)items.push(`<div class="card bonus"><span class="pill">${items.length?'2e match':'À venir'}</span><div class="bb" style="font-size:28px;margin:10px 0 4px">${sel<'2026-12-28'?"L'avis bonus arrive demain":"L'analyse arrive bientôt"}</div><p style="color:var(--soft);margin:0">Chaque jour, deux matchs analysés : l'avis du jour et l'avis bonus.</p></div>`);
+  return items;
+}
 function cal(){
   const iso=d=>d.toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});
   const today=iso(new Date()), tom=iso(new Date(Date.now()+864e5));
@@ -380,12 +390,7 @@ function cal(){
   const sel=window.__lpaD&&set.has(window.__lpaD)?window.__lpaD:today;
   const lab=d=>d===today?"Aujourd'hui":d===tom?'Demain':fd(d,{weekday:'short'}).replace('.','');
   const strip=`<div class="dstrip" id="dstrip">${days.map(d=>`<button data-d="${d}" class="${d===sel?'on':''}"><small>${esc(lab(d))}</small><b>${esc(fd(d,{day:'numeric'}))}</b><small>${esc(fd(d,{month:'short'}))}</small></button>`).join('')}</div>`;
-  const ms=Object.entries(D.matchs).filter(([,m])=>m.date===sel);
-  const hs=D.historique.filter(h=>h.date===sel&&!ms.some(([,m])=>m.dom.ab===h.logo||m.ext.ab===h.logo));
-  let items=ms.map(([id,m])=>{const h=D.historique.find(x=>x.date===sel&&(x.logo===m.dom.ab||x.logo===m.ext.ab));
-    return card(id,m)+(h&&h.ok!==null?`<div class="res ${h.ok?'w':'l'}">${h.ok?'Avis validé':'Avis raté'} · ${esc(h.score||'')}</div>`:'')+`<a class="go" href="#/match/${esc(id)}">Voir l'analyse complète →</a>`});
-  items=items.concat(hs.map(h=>`<div class="card past">${logo(h.logo,'xl')}<div><div class="lab">${esc(h.ctx)}</div><div class="bb" style="font-size:28px;margin:4px 0">${esc(h.avis)}</div>${h.ok===null?'<span class="pill">En attente</span>':`<span class="pill ${h.ok?'g':'r'}">${h.ok?'Avis validé':'Avis raté'}</span>`}</div><span class="sc bb">${esc(h.score||'—')}</span></div>`));
-  if(sel>=today&&items.length<2)items.push(`<div class="card bonus"><span class="pill">${items.length?'2e match':'À venir'}</span><div class="bb" style="font-size:28px;margin:10px 0 4px">${sel<'2026-12-28'?"L'avis bonus arrive demain":"L'analyse arrive bientôt"}</div><p style="color:var(--soft);margin:0">Chaque jour, deux matchs analysés : l'avis du jour et l'avis bonus.</p></div>`);
+  const items=dayItems(sel,today);
   return `<h2 class="t bb">Le <span class="grad">calendrier</span></h2>${strip}
   <h3 class="sec bb">${sel===today?"Les matchs du jour":"Les matchs du "+esc(fd(sel,{weekday:'long',day:'numeric',month:'long'}))}</h3>
   ${items.length?`<div class="cgrid">${items.map(x=>`<div>${x}</div>`).join('')}</div>`:'<p class="empty">Aucun match analysé ce jour-là.</p>'}`;
