@@ -1855,7 +1855,205 @@
      8,
      19
     ]
-   ]
+   ],
+   "buteurs_lieu": {
+    "matchs": {
+     "dom": {
+      "dom": 7,
+      "ext": 9
+     },
+     "ext": {
+      "dom": 8,
+      "ext": 8
+     }
+    },
+    "dom": {
+     "dom": [
+      [
+       "Jean-Philippe Mateta",
+       2,
+       "mateta",
+       "Blessé"
+      ],
+      [
+       "Jørgen Strand Larsen",
+       2,
+       "strandlarsen",
+       "Blessé"
+      ],
+      [
+       "Yéremy Pino",
+       1,
+       "pino",
+       ""
+      ],
+      [
+       "Eddie Nketiah",
+       1,
+       "nketiah",
+       ""
+      ],
+      [
+       "Daichi Kamada",
+       1,
+       "kamada",
+       ""
+      ],
+      [
+       "Jefferson Lerma",
+       1,
+       "lerma",
+       ""
+      ],
+      [
+       "Adam Wharton",
+       1,
+       "wharton",
+       ""
+      ],
+      [
+       "Anan Khalaili",
+       1,
+       "khalaili",
+       ""
+      ]
+     ],
+     "ext": [
+      [
+       "Jean-Philippe Mateta",
+       3,
+       "mateta",
+       "Blessé"
+      ],
+      [
+       "Dario Osorio",
+       2,
+       "osorio",
+       ""
+      ],
+      [
+       "Tyrick Mitchell",
+       2,
+       "mitchell",
+       "Incertain"
+      ],
+      [
+       "Yéremy Pino",
+       2,
+       "pino",
+       ""
+      ],
+      [
+       "Jørgen Strand Larsen",
+       1,
+       "strandlarsen",
+       "Blessé"
+      ],
+      [
+       "Ben Chilwell",
+       1,
+       "chilwell",
+       "Blessé"
+      ]
+     ]
+    },
+    "ext": {
+     "dom": [
+      [
+       "Kai Havertz",
+       5,
+       "havertz",
+       ""
+      ],
+      [
+       "Martin Ødegaard",
+       5,
+       "odegaard",
+       ""
+      ],
+      [
+       "Bruno Guimarães",
+       2,
+       "guimaraes",
+       ""
+      ],
+      [
+       "Bukayo Saka",
+       1,
+       "saka",
+       "Blessé"
+      ],
+      [
+       "Gabriel",
+       1,
+       "gabriel",
+       ""
+      ],
+      [
+       "Riccardo Calafiori",
+       1,
+       "calafiori",
+       ""
+      ],
+      [
+       "Jurriën Timber",
+       1,
+       "timber",
+       ""
+      ],
+      [
+       "Piero Hincapié",
+       1,
+       "hincapie",
+       ""
+      ],
+      [
+       "Christos Tzolis",
+       1,
+       "tzolis",
+       ""
+      ]
+     ],
+     "ext": [
+      [
+       "Bukayo Saka",
+       2,
+       "saka",
+       "Blessé"
+      ],
+      [
+       "Eberechi Eze",
+       2,
+       "eze",
+       ""
+      ],
+      [
+       "Noni Madueke",
+       2,
+       "madueke",
+       ""
+      ],
+      [
+       "Kai Havertz",
+       1,
+       "havertz",
+       ""
+      ],
+      [
+       "Bruno Guimarães",
+       1,
+       "guimaraes",
+       ""
+      ],
+      [
+       "Gabriel",
+       1,
+       "gabriel",
+       ""
+      ]
+     ]
+    }
+   }
   }
  },
  "historique_bonus": []

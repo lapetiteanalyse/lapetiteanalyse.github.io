@@ -226,7 +226,8 @@ footer a{color:var(--soft)}
 .fsel::after{content:"";position:absolute;right:12px;top:50%;width:7px;height:7px;border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:translateY(-70%) rotate(45deg);pointer-events:none}
 .fsel.act select{background:#2f7bff2e;border-color:#2f7bffaa}
 .fsel select option{background:#0d1430;color:#f2f5ff}
-.pl.abs{opacity:.55}.absb{color:var(--ko);font-weight:700}
+.pl.abs{opacity:.55}
+.sqh .lab{font-size:11px;text-align:right}.absb{color:var(--ko);font-weight:700}
 /* calendrier */
 .dstrip{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 8px;scroll-behavior:smooth}
 .dstrip::-webkit-scrollbar{display:none}
@@ -376,11 +377,16 @@ function matchPage(id,tab,sub){
     <div class="fbar">${fsel('lpaL',lf,[['all','Tous les lieux'],['dom','À domicile'],['ext',"À l'extérieur"]])}${fsel('lpaDC',dc,[['all','Toutes compétitions'],...dcomps.map(c=>[c,c])])}${fsel('lpaN',n,[[5,'5 derniers'],[10,'10 derniers'],[99,'Toute la saison']])}</div>
     <div class="recap"><span class="rb V">${rec[0]}</span> victoires <span class="rb N">${rec[1]}</span> nuls <span class="rb D">${rec[2]}</span> défaites</div>
     <p class="lab" style="margin:2px 0 4px">${n===99?'Les '+rows.length+' matchs de la saison':'Les '+rows.length+' derniers matchs'}${lf==='dom'?' à domicile':lf==='ext'?" à l'extérieur":''}${dc!=='all'?' · '+esc(dc):''}</p>${rows.map(r=>`<div class="lm"><small>${esc(fd(r.date,{day:'numeric',month:'short'}))}</small>${logo(r.adv,'s')}<span class="nm">${esc(r.nom)}<span class="ha">${r.lieu==='dom'?'DOM':'EXT'}</span><em class="cpl">${esc(r.comp||'')}${r.note?' · '+esc(r.note):''}</em></span><b>${esc(sc(r))}</b><span class="rb ${r.res}">${r.res}</span></div>`).join('')}</div>
-    ${(()=>{const bt=window.__lpaB||'all',ba=window.__lpaBA||'dispo';
-      const list=k=>{let L=m.buteurs[k].map(b=>[...b,'']);if(ba==='tous')L=L.concat((m.buteurs.absents&&m.buteurs.absents[k]||[]));return L.sort((x,y)=>y[1]-x[1]||x[2]-y[2]).slice(0,ba==='tous'?5:3)};
+    ${(()=>{const bl=window.__lpaBL||'ctx',ba=window.__lpaBA||'dispo',BL=m.buteurs_lieu;
+      const venue=k=>bl==='ctx'?k:bl;
+      const lst=k=>{if(bl==='all'){let L=m.buteurs[k].map(b=>[b[0],b[1],b[3],'',b[2]]);if(ba==='tous')L=L.concat((m.buteurs.absents&&m.buteurs.absents[k]||[]).map(b=>[b[0],b[1],b[3],'Blessé',b[2]]));return L.sort((x,y)=>y[1]-x[1]).slice(0,3)}
+        return BL[k][venue(k)].filter(b=>ba==='tous'||b[3]!=='Blessé').slice(0,3)};
+      const more=k=>{if(bl==='all')return'';const F=BL[k][venue(k)].filter(b=>ba==='tous'||b[3]!=='Blessé');if(F.length<4)return'';const t=F[2][1],x=F.slice(3).filter(b=>b[1]===t);return x.length?`<p class="lab" style="margin:6px 0 0">Aussi ${t} but${t>1?'s':''} : ${x.map(b=>esc(b[0].split(' ').slice(-1)[0])).join(', ')}</p>`:''};
+      const head=k=>bl==='all'?'Premier League · toute la saison':(venue(k)==='dom'?'À domicile':"À l'extérieur")+' · '+BL.matchs[k][venue(k)]+' matchs';
       return `<div class="card"><span class="bb" style="font-size:22px">Les meilleurs buteurs</span>
-      <div class="fbar">${fsel('lpaB',bt,[['all','Les deux équipes'],['dom',m.dom.court],['ext',m.ext.court]])}${fsel('lpaBA',ba,[['dispo','Joueurs disponibles'],['tous','Avec les absents']])}</div>
-      ${['dom','ext'].filter(k=>bt==='all'||bt===k).map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${list(k).map((b,i)=>`<div class="pl ${b[4]?'abs':''}">${avatar(b[3],b[0],COLS[m[k].ab])}<div><b>${i+1}. ${esc(b[0])}</b><small>${b[1]} buts en ${b[2]} matchs${b[4]?' · <span class="absb">'+esc(b[4])+'</span>':''}</small></div><span class="rt">${(b[1]/b[2]).toFixed(2).replace('.',',')}<small>but/match</small></span></div>`).join('')}</div>`).join('')}<p class="lab" style="margin:8px 0 0">Buts en Premier League cette saison</p></div>`})()}
+      <div class="fbar">${fsel('lpaBL',bl,[['ctx',m.dom.court+' à dom. · '+m.ext.court+" à l'ext."],['dom','Les deux à domicile'],['ext',"Les deux à l'extérieur"],['all','Toute la saison']])}${fsel('lpaBA',ba,[['dispo','Joueurs disponibles'],['tous','Avec les absents']])}</div>
+      ${['dom','ext'].map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b><span class="lab" style="margin-left:auto">${esc(head(k))}</span></div>${lst(k).map((b,i)=>`<div class="pl ${b[3]==='Blessé'?'abs':''}">${avatar(b[2],b[0],COLS[m[k].ab])}<div><b>${i+1}. ${esc(b[0])}</b><small>${bl==='all'?b[1]+' buts en '+b[4]+' matchs':(b[1]>1?b[1]+' buts':'1 but')+(venue(k)==='dom'?' à domicile':" à l'extérieur")}${b[3]?' · <span class="absb">'+esc(b[3])+'</span>':''}</small></div><span class="rt">${b[1]}<small>but${b[1]>1?'s':''}</small></span></div>`).join('')||'<p class="empty">Aucun buteur.</p>'}${more(k)}</div>`).join('')}
+      <p class="lab" style="margin:8px 0 0">Buts en Premier League cette saison</p></div>`})()}
     ${(()=>{const cn=window.__lpaCN||10,cl=window.__lpaCL||'all',cc=window.__lpaCC||'Premier League';
       const pick=k=>{let L=m.derniers[k].filter(r=>(cc==='all'||r.comp===cc)&&(cl==='all'||(cl==='ctx'&&r.lieu===k)));return cn===99?L:L.slice(0,cn)};
       const st=L=>{let bm=0,be=0,v=0,nn=0,dd=0,sc=0,cs=0;L.forEach(r=>{const[x,y]=r.score.split('-').map(Number);const us=r.lieu==='dom'?x:y,th=r.lieu==='dom'?y:x;bm+=us;be+=th;if(us>th)v++;else if(us===th)nn++;else dd++;if(us>0)sc++;if(th===0)cs++});return{n:L.length,bm,be,v,nn,dd,sc,cs}};
