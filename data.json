@@ -3482,8 +3482,18 @@
       "note": ""
      },
      {
+      "date": "2026-12-11",
+      "comp": "Coupe NBA · finale",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "neu",
+      "score": "94-84",
+      "res": "V",
+      "note": "Titre remporté · Indianapolis"
+     },
+     {
       "date": "2026-12-08",
-      "comp": "NBA",
+      "comp": "Coupe NBA · demie",
       "adv": "ATL",
       "nom": "Atlanta",
       "lieu": "ext",
@@ -3493,7 +3503,7 @@
      },
      {
       "date": "2026-12-05",
-      "comp": "NBA",
+      "comp": "Coupe NBA · quart",
       "adv": "DET",
       "nom": "Detroit",
       "lieu": "ext",
@@ -3533,7 +3543,7 @@
      },
      {
       "date": "2026-11-27",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "ATL",
       "nom": "Atlanta",
       "lieu": "dom",
@@ -3543,7 +3553,7 @@
      },
      {
       "date": "2026-11-24",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "WAS",
       "nom": "Washington",
       "lieu": "ext",
@@ -3633,7 +3643,7 @@
      },
      {
       "date": "2026-11-06",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "CHA",
       "nom": "Charlotte",
       "lieu": "ext",
@@ -3673,7 +3683,7 @@
      },
      {
       "date": "2026-10-30",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "CHI",
       "nom": "Chicago",
       "lieu": "dom",
@@ -3845,7 +3855,7 @@
      },
      {
       "date": "2026-11-25",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "NYK",
       "nom": "New York",
       "lieu": "ext",
@@ -3865,7 +3875,7 @@
      },
      {
       "date": "2026-11-20",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "IND",
       "nom": "Indiana",
       "lieu": "dom",
@@ -3905,7 +3915,7 @@
      },
      {
       "date": "2026-11-13",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "MIA",
       "nom": "Miami",
       "lieu": "ext",
@@ -3945,7 +3955,7 @@
      },
      {
       "date": "2026-11-06",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "PHI",
       "nom": "Philadelphie",
       "lieu": "dom",
@@ -4041,19 +4051,31 @@
       "Jayson Tatum",
       27.8,
       28,
-      "tatum"
+      "tatum",
+      29.2,
+      13,
+      26.5,
+      15
      ],
      [
       "Paul George",
       18.5,
       25,
-      "george"
+      "george",
+      17.3,
+      14,
+      20.0,
+      11
      ],
      [
       "Derrick White",
       13.9,
       29,
-      "white"
+      "white",
+      14.8,
+      14,
+      13.0,
+      15
      ]
     ],
     "ext": [
@@ -4061,22 +4083,34 @@
       "Donovan Mitchell",
       25.0,
       30,
-      "dmitchell"
+      "dmitchell",
+      26.8,
+      16,
+      22.9,
+      14
      ],
      [
       "James Harden",
       19.2,
       29,
-      "harden"
+      "harden",
+      18.0,
+      15,
+      20.6,
+      14
      ],
      [
       "Evan Mobley",
       16.4,
       20,
-      "mobley"
+      "mobley",
+      18.4,
+      10,
+      14.3,
+      10
      ]
     ],
-    "note": "Points par match, saison régulière NBA"
+    "note": "Points par match en saison régulière NBA (source ESPN, au 27 décembre)"
    },
    "h2h": {
     "note": "Boston a gagné 7 des 10 derniers face-à-face en saison régulière, dont les 3 derniers.",
@@ -4346,7 +4380,7 @@
      },
      {
       "date": "2026-11-25",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "PHX",
       "nom": "Phoenix",
       "lieu": "dom",
@@ -4366,7 +4400,7 @@
      },
      {
       "date": "2026-11-20",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "DEN",
       "nom": "Denver",
       "lieu": "ext",
@@ -4406,7 +4440,7 @@
      },
      {
       "date": "2026-11-13",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "UTA",
       "nom": "Utah",
       "lieu": "dom",
@@ -4476,7 +4510,7 @@
      },
      {
       "date": "2026-10-30",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "DAL",
       "nom": "Dallas",
       "lieu": "ext",
@@ -4658,7 +4692,7 @@
      },
      {
       "date": "2026-11-25",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "MIN",
       "nom": "Minnesota",
       "lieu": "dom",
@@ -4688,7 +4722,7 @@
      },
      {
       "date": "2026-11-20",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "NOP",
       "nom": "New Orleans",
       "lieu": "dom",
@@ -4718,7 +4752,7 @@
      },
      {
       "date": "2026-11-13",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "LAC",
       "nom": "LA Clippers",
       "lieu": "ext",
@@ -4758,7 +4792,7 @@
      },
      {
       "date": "2026-11-06",
-      "comp": "NBA",
+      "comp": "Coupe NBA",
       "adv": "MEM",
       "nom": "Memphis",
       "lieu": "ext",
@@ -4854,19 +4888,31 @@
       "Alperen Şengün",
       22.5,
       27,
-      "sengun"
+      "sengun",
+      23.5,
+      15,
+      21.3,
+      12
      ],
      [
       "Kevin Durant",
       21.6,
       30,
-      "durant"
+      "durant",
+      20.8,
+      16,
+      22.5,
+      14
      ],
      [
       "Amen Thompson",
       16.8,
       29,
-      "thompson"
+      "thompson",
+      15.5,
+      16,
+      18.3,
+      13
      ]
     ],
     "ext": [
@@ -4874,22 +4920,34 @@
       "Shai Gilgeous-Alexander",
       30.7,
       30,
-      "sga"
+      "sga",
+      30.8,
+      13,
+      30.6,
+      17
      ],
      [
       "Ajay Mitchell",
       17.2,
       25,
-      "amitchell"
+      "amitchell",
+      16.8,
+      12,
+      17.5,
+      13
      ],
      [
       "Jared McCain",
       16.0,
       31,
-      "mccain"
+      "mccain",
+      13.8,
+      13,
+      17.6,
+      18
      ]
     ],
-    "note": "Points par match, saison régulière NBA"
+    "note": "Points par match en saison régulière NBA (source ESPN, au 27 décembre)"
    },
    "h2h": {
     "note": "Houston a gagné le seul match de la saison entre les deux équipes (119-98).",
