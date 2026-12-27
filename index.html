@@ -350,13 +350,15 @@ function matchPage(id,tab,sub){
   }else if(tab==='stats'){
     const s=m.stats10,g=m.grille;
     const n=window.__lpaN||5, side=window.__lpaS||'dom', team=m[side];
-    const rows=m.derniers[side].slice(0,n);
+    const lf=window.__lpaL||'all';
+    const rows=m.derniers[side].filter(r=>lf==='all'||r.lieu===lf).slice(0,n);
     const sc=r=>{const [a,b]=r.score.split('-');return r.lieu==='ext'?b+'-'+a:a+'-'+b};
     const rec=['V','N','D'].map(k=>rows.filter(r=>r.res===k).length);
     body=`<div class="cols"><div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">Les derniers matchs</span><span class="seg"><button data-n="5" class="${n===5?'on':''}">5</button><button data-n="10" class="${n===10?'on':''}">10</button></span></div>
     <div class="teamsw">${['dom','ext'].map(k=>`<button data-s="${k}" class="${k===side?'on':''}">${logo(m[k].ab,'s')}${esc(m[k].court)}</button>`).join('')}</div>
+    <div class="chipsel" style="margin:10px 0 0">${[['all','Tous'],['dom','À domicile'],['ext',"À l'extérieur"]].map(([k,l])=>`<button class="${k===lf?'on':''}" data-l="${k}">${l}</button>`).join('')}</div>
     <div class="recap"><span class="rb V">${rec[0]}</span> victoires <span class="rb N">${rec[1]}</span> nuls <span class="rb D">${rec[2]}</span> défaites</div>
-    ${rows.map(r=>`<div class="lm"><small>${esc(fd(r.date,{day:'numeric',month:'short'}))}</small>${logo(r.adv,'s')}<span class="nm">${esc(r.nom)}<span class="ha">${r.lieu==='dom'?'DOM':'EXT'}</span></span><b>${esc(sc(r))}</b><span class="rb ${r.res}">${r.res}</span></div>`).join('')}</div>
+    ${lf!=='all'?`<p class="lab" style="margin:2px 0 4px">Les ${rows.length} derniers matchs ${lf==='dom'?'à domicile':"à l'extérieur"}</p>`:''}${rows.map(r=>`<div class="lm"><small>${esc(fd(r.date,{day:'numeric',month:'short'}))}</small>${logo(r.adv,'s')}<span class="nm">${esc(r.nom)}<span class="ha">${r.lieu==='dom'?'DOM':'EXT'}</span></span><b>${esc(sc(r))}</b><span class="rb ${r.res}">${r.res}</span></div>`).join('')}</div>
     <div class="card"><span class="bb" style="font-size:22px">Les meilleurs buteurs</span>${['dom','ext'].map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${m.buteurs[k].map((b,i)=>`<div class="pl">${avatar(b[3],b[0],COLS[m[k].ab])}<div><b>${i+1}. ${esc(b[0])}</b><small>${b[1]} buts en ${b[2]} matchs</small></div><span class="rt">${(b[1]/b[2]).toFixed(2).replace('.',',')}<small>but/match</small></span></div>`).join('')}</div>`).join('')}<p class="lab" style="margin:8px 0 0">${esc(m.buteurs.note)}</p></div>
     <div class="card"><span class="bb" style="font-size:22px">${esc(s.titre)}</span><div class="cmp" style="border-top:0">${logo(m.dom.ab,'s')}<span></span>${logo(m.ext.ab,'s')}</div>${s.lignes.map(l=>`<div class="cmp"><b>${l[1]}</b><div><div class="lab">${esc(l[0])}</div><div class="bar"><i style="flex:${l[1]||.001};background:${C1}"></i><i style="flex:${l[2]||.001};background:${C2}"></i></div></div><b>${l[2]}</b></div>`).join('')}</div>
     <div class="card"><span class="bb" style="font-size:22px">Le classement · ${esc(m.competition)}</span>${m.classement.map(r=>r.length<2?'<div class="lab" style="text-align:center">…</div>':`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span>${esc(r[2])}</span><b>${r[3]} pts</b></div>`).join('')}<a class="more" href="#/match/${esc(id)}/classement">Voir tout le classement →</a></div>
@@ -449,6 +451,7 @@ function route(){
   document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{location.hash=`#/match/${parts[1]}/${b.dataset.tab}`});
   document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{window.__lpaN=+b.dataset.n;const y=scrollY;route();scrollTo(0,y)});
   document.querySelectorAll('[data-cl]').forEach(b=>b.onclick=()=>{location.hash=`#/match/${parts[1]}/classement${b.dataset.cl==='gen'?'':'/'+b.dataset.cl}`});
+  document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{window.__lpaL=b.dataset.l;const y=scrollY;route();scrollTo(0,y)});
   document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{window.__lpaC=b.dataset.c;const y=scrollY;route();scrollTo(0,y)});
   document.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>{window.__lpaH=b.dataset.h;const y=scrollY;route();scrollTo(0,y)});
   document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{window.__lpaD=b.dataset.d;route()});
