@@ -816,14 +816,16 @@
       "20h30",
       "BOU",
       "Bournemouth",
-      "dom"
+      "dom",
+      "Premier League"
      ],
      [
       "2027-01-02",
       "16h00",
       "BRE",
       "Brentford",
-      "ext"
+      "ext",
+      "Premier League"
      ]
     ],
     "ext": [
@@ -832,14 +834,16 @@
       "20h30",
       "FUL",
       "Fulham",
-      "ext"
+      "ext",
+      "Premier League"
      ],
      [
       "2027-01-02",
       "16h00",
       "IPS",
       "Ipswich",
-      "dom"
+      "dom",
+      "Premier League"
      ]
     ]
    }

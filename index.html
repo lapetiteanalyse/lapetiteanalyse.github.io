@@ -174,7 +174,8 @@ a.more{display:block;text-align:center;color:var(--bl2);font-weight:700;padding:
 .sq{margin-top:12px}.sqh{display:flex;align-items:center;gap:8px;margin-bottom:4px}
 .nx{display:grid;grid-template-columns:44px 30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
 .nx .dt{text-align:center;background:#ffffff0d;border-radius:10px;padding:4px 0}.nx .dt b{display:block;font:20px/1 "Bebas Neue"}.nx .dt small{font-size:10px;color:var(--soft)}
-.nx .nm{font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nx>small{color:var(--soft);font-size:13px}
+.nx .nm{font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nx .cp{display:block;font-style:normal;font-size:11px;font-weight:700;color:var(--bl2);margin-top:2px}
+.nx>small{color:var(--soft);font-size:13px}
 footer{color:var(--soft);font-size:12px;text-align:center;padding:24px 0 10px}
 footer a{color:var(--soft)}
 </style>
@@ -295,7 +296,7 @@ function matchPage(id,tab){
   <div class="subtabs" role="tablist">${T.map(([k,l])=>`<button role="tab" aria-selected="${k===tab}" class="${k===tab?'on':''}" data-tab="${k}">${l}</button>`).join('')}</div>${body}`;
 }
 function next(m){
-  return `<div class="card"><span class="bb" style="font-size:22px">Les 2 prochains matchs</span>${['dom','ext'].map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${m.a_venir[k].map(r=>`<div class="nx"><div class="dt"><b>${esc(fd(r[0],{day:'numeric'}))}</b><small>${esc(fd(r[0],{month:'short'}))}</small></div>${logo(r[2],'s')}<span class="nm">${r[4]==='dom'?'contre':'à'} ${esc(r[3])}<span class="ha">${r[4]==='dom'?'DOM':'EXT'}</span></span><small>${esc(r[1])}</small></div>`).join('')}</div>`).join('')}</div>`;
+  return `<div class="card"><span class="bb" style="font-size:22px">Les 2 prochains matchs</span>${['dom','ext'].map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${m.a_venir[k].map(r=>`<div class="nx"><div class="dt"><b>${esc(fd(r[0],{day:'numeric'}))}</b><small>${esc(fd(r[0],{month:'short'}))}</small></div>${logo(r[2],'s')}<span class="nm">${r[4]==='dom'?'contre':'à'} ${esc(r[3])}<span class="ha">${r[4]==='dom'?'DOM':'EXT'}</span><em class="cp">${esc(r[5]||'')}</em></span><small>${esc(r[1])}</small></div>`).join('')}</div>`).join('')}</div>`;
 }
 function hist(){
   const rows=D.historique.slice().reverse();
