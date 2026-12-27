@@ -286,6 +286,10 @@ footer a{color:var(--soft)}
 .mc.locked .in>div:not(:nth-child(2)){filter:blur(2.5px)}
 .mc.locked{filter:grayscale(.9);opacity:.55;cursor:default}
 .cgrid>div:empty{display:none}
+.cpos{font:800 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:12px 0 2px}
+.ctag{display:inline-block;font-size:11px;font-weight:800;padding:2px 7px;border-radius:10px;margin:3px 4px 0 0}.ctag.g{background:#2fd27a33;color:#5fe39a}.ctag.b{background:#2f7bff33;color:#8fb6ff}.ctag.y{background:#f7e46333;color:#f7e463}.ctag.s{background:#ffffff14;color:#aab3cf}
+.cent{display:grid;grid-template-columns:44px auto 1fr;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.cent small{display:block;color:var(--soft);font-size:13px;margin-top:2px}.cent b{display:block}.cmin{font:24px 'Bebas Neue';color:#fff}
+.cscore{display:flex;justify-content:center;align-items:center;gap:18px;margin:10px 0}.cscore b{font-size:48px}
 .fhead{grid-column:1/-1;margin:18px 0 10px}.fhead .bb{font-size:30px}.fhead p{color:var(--soft);margin:2px 0 0;font-size:15px}
 .ftag{display:inline-block;background:#2f7bff;color:#fff;font:800 12px Inter,sans-serif;letter-spacing:.08em;padding:4px 10px;border-radius:20px;margin-right:6px}.mc.locked .verd .bb{font-size:22px}
 </style>
@@ -476,7 +480,20 @@ function matchPage(id,tab,sub){
     <div class="card fullrk narrow"><div class="rkrow" style="color:var(--soft);font-size:11px;font-weight:800"><span>#</span><span></span><span>CLUB</span><i>V</i><i>N</i><i>D</i><span style="text-align:right">PTS</span></div>
     ${rows.map(r=>`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(r[2])}</span><i>${r[3]}</i><i>${r[4]}</i><i>${r[5]}</i><b style="text-align:right">${r[6]}</b></div>`).join('')}</div>`;
   }else{
-    body=`<div class="card empty"><span class="bb">Compos à venir</span>${esc(m.compos)}</div>`;
+    const C=m.compos;
+    if(!C||typeof C==='string'){body=`<div class="card empty"><span class="bb">Compos à venir</span>${esc(C||'')}</div>`}
+    else{
+      const tg=(t,c)=>`<span class="ctag ${c}">${t}</span>`;
+      const tags=p=>[p.but?tg('But '+p.but+"'",'g'):'',p.passe?tg('Passe déc. '+p.passe+"'",'b'):'',p.jaune?tg('Jaune '+p.jaune+"'",'y'):'',p.sorti?tg('Sorti '+p.sorti+"'",'s'):''].join('');
+      const team=k=>{const T=C[k],col=COLS[m[k].ab]||'#334';
+        const grp=['Gardien','Défenseur','Milieu','Attaquant'].map(g=>{const L=T.xi.filter(p=>p.pos===g);return L.length?`<div class="cpos">${g}${L.length>1?'s':''}</div>`+L.map(p=>`<div class="pl">${avatar(p.slug||'x',p.nom,col)}<div><b>${esc(p.nom)}</b><small>${tags(p)}</small></div></div>`).join(''):''}).join('');
+        const ent=T.entrees.map(e=>`<div class="cent"><span class="cmin">${esc(String(e[0]))}'</span>${avatar(e[3]||'x',e[1],col)}<div><b>${esc(e[1])}</b><small>à la place de ${esc(e[2])}</small></div></div>`).join('');
+        return `<div class="card"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:22px">${esc(m[k].court)}</b><span class="lab" style="margin-left:auto">Titulaires</span></div>${grp}<div class="cpos" style="margin-top:14px">Entrées en jeu</div>${ent||'<p class="lab">Aucun changement.</p>'}</div>`};
+      const sc=C.buts.reduce((a,b)=>(a[b[1]]++,a),{dom:0,ext:0});
+      body=`<div class="card"><span class="bb" style="font-size:22px">Les buts</span><div class="cscore">${logo(m.dom.ab,'s')}<b class="bb">${sc.dom} - ${sc.ext}</b>${logo(m.ext.ab,'s')}</div>
+        ${C.buts.map(b=>`<div class="cent"><span class="cmin">${b[0]}'</span>${avatar(b[4]||'x',b[2],COLS[m[b[1]].ab]||'#334')}<div><b>${esc(b[2])}</b><small>${logo(m[b[1]].ab,'xs')} ${esc(m[b[1]].court)}${b[3]?' · passe de '+esc(b[3]):''}</small></div></div>`).join('')}</div>
+        <div class="hcols">${team('dom')}${team('ext')}</div><p class="hint">${esc(C.note)}</p>`;
+    }
   }
   return `<a class="back" href="#/" onclick="if(history.length>1){history.back();return false}">← Retour</a>${card(id,m).replace('class="mc"','class="mc" style="pointer-events:none"').replace('<a ','<div ').replace(/<\/a>$/,'</div>')}
   <div class="subtabs" role="tablist">${T.map(([k,l])=>`<button role="tab" aria-selected="${k===tab}" class="${k===tab?'on':''}" data-tab="${k}">${l}</button>`).join('')}</div>${body}`;

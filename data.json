@@ -587,7 +587,220 @@
      ]
     ]
    },
-   "compos": "Les compositions officielles arrivent environ 1 heure avant le coup d'envoi. Reviens vérifier ici.",
+   "compos": {
+    "officielles": true,
+    "note": "Compositions officielles du match (source : feuille de match officielle).",
+    "buts": [
+     [
+      71,
+      "ext",
+      "Kai Havertz",
+      "Martin Ødegaard",
+      "havertz"
+     ],
+     [
+      80,
+      "dom",
+      "Axel Disasi",
+      "Daichi Kamada",
+      ""
+     ]
+    ],
+    "dom": {
+     "xi": [
+      {
+       "nom": "Dean Henderson",
+       "pos": "Gardien",
+       "slug": ""
+      },
+      {
+       "nom": "Chris Richards",
+       "pos": "Défenseur",
+       "slug": "",
+       "jaune": 9
+      },
+      {
+       "nom": "Axel Disasi",
+       "pos": "Défenseur",
+       "slug": "",
+       "but": 80
+      },
+      {
+       "nom": "Jaydee Canvot",
+       "pos": "Défenseur",
+       "slug": "",
+       "sorti": 87
+      },
+      {
+       "nom": "Tyrick Mitchell",
+       "pos": "Défenseur",
+       "slug": "mitchell"
+      },
+      {
+       "nom": "Adam Wharton",
+       "pos": "Milieu",
+       "slug": ""
+      },
+      {
+       "nom": "Daichi Kamada",
+       "pos": "Milieu",
+       "slug": "kamada",
+       "passe": 80
+      },
+      {
+       "nom": "Anan Khalaili",
+       "pos": "Attaquant",
+       "slug": ""
+      },
+      {
+       "nom": "Dario Osorio",
+       "pos": "Attaquant",
+       "slug": "osorio",
+       "jaune": 48,
+       "sorti": 87
+      },
+      {
+       "nom": "Yeremy Pino",
+       "pos": "Attaquant",
+       "slug": "pino",
+       "sorti": "90+3"
+      },
+      {
+       "nom": "Eddie Nketiah",
+       "pos": "Attaquant",
+       "slug": "nketiah",
+       "sorti": 67
+      }
+     ],
+     "entrees": [
+      [
+       67,
+       "Jørgen Strand Larsen",
+       "Eddie Nketiah",
+       "strandlarsen"
+      ],
+      [
+       87,
+       "Zavier Gozo",
+       "Dario Osorio",
+       ""
+      ],
+      [
+       87,
+       "Jefferson Lerma",
+       "Jaydee Canvot",
+       ""
+      ],
+      [
+       "90+3",
+       "Evann Guessand",
+       "Yeremy Pino",
+       ""
+      ]
+     ]
+    },
+    "ext": {
+     "xi": [
+      {
+       "nom": "David Raya",
+       "pos": "Gardien",
+       "slug": ""
+      },
+      {
+       "nom": "Ben White",
+       "pos": "Défenseur",
+       "slug": "",
+       "jaune": 48,
+       "sorti": 56
+      },
+      {
+       "nom": "William Saliba",
+       "pos": "Défenseur",
+       "slug": ""
+      },
+      {
+       "nom": "Gabriel",
+       "pos": "Défenseur",
+       "slug": ""
+      },
+      {
+       "nom": "Riccardo Calafiori",
+       "pos": "Défenseur",
+       "slug": "",
+       "jaune": 50,
+       "sorti": 56
+      },
+      {
+       "nom": "Declan Rice",
+       "pos": "Milieu",
+       "slug": ""
+      },
+      {
+       "nom": "Mikel Merino",
+       "pos": "Milieu",
+       "slug": ""
+      },
+      {
+       "nom": "Martin Ødegaard",
+       "pos": "Milieu",
+       "slug": "odegaard",
+       "passe": 71
+      },
+      {
+       "nom": "Max Dowman",
+       "pos": "Attaquant",
+       "slug": "",
+       "jaune": 54,
+       "sorti": 57
+      },
+      {
+       "nom": "Christos Tzolis",
+       "pos": "Attaquant",
+       "slug": "",
+       "sorti": 70
+      },
+      {
+       "nom": "Kai Havertz",
+       "pos": "Attaquant",
+       "slug": "havertz",
+       "but": 71,
+       "sorti": 86
+      }
+     ],
+     "entrees": [
+      [
+       56,
+       "Jurriën Timber",
+       "Ben White",
+       ""
+      ],
+      [
+       56,
+       "Piero Hincapié",
+       "Riccardo Calafiori",
+       ""
+      ],
+      [
+       57,
+       "Noni Madueke",
+       "Max Dowman",
+       "madueke"
+      ],
+      [
+       70,
+       "Eberechi Eze",
+       "Christos Tzolis",
+       "eze"
+      ],
+      [
+       86,
+       "Viktor Gyökeres",
+       "Kai Havertz",
+       ""
+      ]
+     ]
+    }
+   },
    "derniers": {
     "dom": [
      {
