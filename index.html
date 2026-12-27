@@ -210,6 +210,10 @@ footer a{color:var(--soft)}
 .chipsel{display:flex;gap:6px;flex-wrap:wrap;margin:-6px 0 4px}
 .chipsel button{border:1px solid var(--line);background:#ffffff08;color:var(--soft);font:700 12px system-ui;padding:7px 12px;border-radius:99px;cursor:pointer}
 .chipsel button.on{background:#ffffff1f;color:var(--ink);border-color:#ffffff40}
+.vres{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:4px 10px 4px 4px;border-radius:99px;font:800 12px system-ui;letter-spacing:.3px;text-transform:uppercase;background:color-mix(in srgb,var(--vc) 45%,transparent);border:1px solid color-mix(in srgb,var(--vc) 85%,#fff 15%)}
+.vres .lg.xs{width:20px;height:20px;padding:2px}
+.vres.n{background:#ffffff14;border-color:#ffffff30;color:#dfe5f7;padding-left:10px}
+.vres .vic{font-size:14px}
 /* calendrier */
 .dstrip{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 8px;scroll-behavior:smooth}
 .dstrip::-webkit-scrollbar{display:none}
@@ -377,6 +381,7 @@ function matchPage(id,tab,sub){
     <div class="recap" style="margin:0">${esc(m.ext.court)} <span class="rb V">${t.ext}</span> nuls <span class="rb N">${t.n}</span> ${esc(m.dom.court)} <span class="rb D">${t.dom}</span></div></div>
     ${L.map(r=>{const d=new Date(r[0]+'T12:00');return `<div class="hx"><div class="hd"><b>${d.getDate()}</b><span>${esc(d.toLocaleDateString('fr-FR',{month:'short'}).replace('.',''))}</span><em>${d.getFullYear()}</em></div>
       <div class="hm"><div class="hl">${logo(r[2],'s')}<span>${esc(short(r[2]))}</span><b>${esc(r[3])}</b><span>${esc(short(r[4]))}</span>${logo(r[4],'s')}</div>
+      ${(()=>{const[x,y]=r[3].split('-').map(Number);if(x===y)return `<div class="vres n"><span class="vic">=</span>Match nul</div>`;const wab=x>y?r[2]:r[4],nm=short(wab),de=/^[aeiouyhâéèêAEIOUYH]/.test(nm)?"d'":'de ';return `<div class="vres" style="--vc:${COLS[wab]||'#2f7bff'}">${logo(wab,'xs')}Victoire ${de}${esc(nm)}</div>`})()}
       <div class="hc"><span class="cpt">${esc(r[1])}</span>${r[5]?'<small>'+esc(r[5])+'</small>':''}<small>chez ${esc(short(r[2]))}</small></div></div></div>`}).join('')}</div>
     <p class="hint">${esc(h.note)}</p>`;
   }else if(tab==='classement'){
