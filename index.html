@@ -188,6 +188,19 @@ a.more{display:block;text-align:center;color:var(--bl2);font-weight:700;padding:
 footer{color:var(--soft);font-size:12px;text-align:center;padding:24px 0 10px}
 footer a{color:var(--soft)}
 
+/* calendrier */
+.dstrip{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 8px;scroll-behavior:smooth}
+.dstrip::-webkit-scrollbar{display:none}
+.dstrip button{flex:none;min-width:70px;border:1px solid var(--line);background:#ffffff08;color:var(--soft);border-radius:16px;padding:8px 6px;cursor:pointer;text-align:center;font-family:inherit}
+.dstrip button b{display:block;font:30px/1 "Bebas Neue";color:var(--ink);margin:3px 0}
+.dstrip button small{display:block;font-size:11px;font-weight:600;text-transform:capitalize}
+.dstrip button.on{background:var(--bl);border-color:var(--bl);color:#fff}
+.res{margin:-4px 0 0;text-align:center;font-weight:800;font-size:13px;letter-spacing:.5px;text-transform:uppercase;padding:8px;border-radius:12px}
+.res.w{background:#2fd27a22;color:var(--ok)}.res.l{background:#ef4b5a22;color:var(--ko)}
+.pill.r{background:var(--ko)}
+.past{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;margin:12px 0}
+.past .sc{font-size:36px}
+.bonus{border-style:dashed;margin:12px 0}
 /* ordinateur */
 .narrow{max-width:760px;margin-left:auto;margin-right:auto}
 @media (min-width:900px){
@@ -201,7 +214,8 @@ footer a{color:var(--soft)}
  .cols>*{break-inside:avoid;page-break-inside:avoid;margin:0 0 20px;display:inline-block;width:100%}
  .split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
  .split .card{margin-top:12px}
- .hgrid,.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+ .hgrid,.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;align-items:start}
+ .dstrip{justify-content:center}
  .mc .in{padding:28px 30px 22px}
  .mc .lg.xl{width:110px;height:110px;padding:12px}
  .mc .nm{font-size:34px}
@@ -340,10 +354,22 @@ function hist(){
   <div class="hgrid">${rows.map(h=>`<div class="card hist">${h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`}${logo(h.logo,'s')}<div><div class="bb">${esc(h.avis)}</div><small>${esc(fd(h.date,{day:'numeric',month:'short'}))} · ${esc(h.ctx)}</small></div><span class="sc">${esc(h.score||'—')}</span></div>`).join('')}</div>`;
 }
 function cal(){
-  const ids=Object.keys(D.matchs).sort((a,b)=>D.matchs[a].date.localeCompare(D.matchs[b].date));
-  let out='<h2 class="t bb">Le <span class="grad">calendrier</span></h2>',last='';
-  ids.forEach(id=>{const m=D.matchs[id];if(m.date!==last){out+=(last?'</div>':'')+`<div class="cal-day">${esc(fd(m.date))}</div><div class="cgrid">`;last=m.date}out+=card(id,m)});if(last)out+='</div>';
-  return out+'<p class="empty" style="padding:10px">Les prochains avis s\'ajoutent ici chaque jour.</p>';
+  const iso=d=>d.toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});
+  const today=iso(new Date()), tom=iso(new Date(Date.now()+864e5));
+  const set=new Set([today,tom]);D.historique.forEach(h=>set.add(h.date));Object.values(D.matchs).forEach(m=>set.add(m.date));
+  const days=[...set].sort();
+  const sel=window.__lpaD&&set.has(window.__lpaD)?window.__lpaD:today;
+  const lab=d=>d===today?"Aujourd'hui":d===tom?'Demain':fd(d,{weekday:'short'}).replace('.','');
+  const strip=`<div class="dstrip" id="dstrip">${days.map(d=>`<button data-d="${d}" class="${d===sel?'on':''}"><small>${esc(lab(d))}</small><b>${esc(fd(d,{day:'numeric'}))}</b><small>${esc(fd(d,{month:'short'}))}</small></button>`).join('')}</div>`;
+  const ms=Object.entries(D.matchs).filter(([,m])=>m.date===sel);
+  const hs=D.historique.filter(h=>h.date===sel&&!ms.some(([,m])=>m.dom.ab===h.logo||m.ext.ab===h.logo));
+  let items=ms.map(([id,m])=>{const h=D.historique.find(x=>x.date===sel&&(x.logo===m.dom.ab||x.logo===m.ext.ab));
+    return card(id,m)+(h&&h.ok!==null?`<div class="res ${h.ok?'w':'l'}">${h.ok?'Avis validé':'Avis raté'} · ${esc(h.score||'')}</div>`:'')+`<a class="go" href="#/match/${esc(id)}">Voir l'analyse complète →</a>`});
+  items=items.concat(hs.map(h=>`<div class="card past">${logo(h.logo,'xl')}<div><div class="lab">${esc(h.ctx)}</div><div class="bb" style="font-size:28px;margin:4px 0">${esc(h.avis)}</div>${h.ok===null?'<span class="pill">En attente</span>':`<span class="pill ${h.ok?'g':'r'}">${h.ok?'Avis validé':'Avis raté'}</span>`}</div><span class="sc bb">${esc(h.score||'—')}</span></div>`));
+  if(sel>=today&&items.length<2)items.push(`<div class="card bonus"><span class="pill">${items.length?'2e match':'À venir'}</span><div class="bb" style="font-size:28px;margin:10px 0 4px">${sel<'2026-12-28'?"L'avis bonus arrive demain":"L'analyse arrive bientôt"}</div><p style="color:var(--soft);margin:0">Chaque jour, deux matchs analysés : l'avis du jour et l'avis bonus.</p></div>`);
+  return `<h2 class="t bb">Le <span class="grad">calendrier</span></h2>${strip}
+  <h3 class="sec bb">${sel===today?"Les matchs du jour":"Les matchs du "+esc(fd(sel,{weekday:'long',day:'numeric',month:'long'}))}</h3>
+  ${items.length?`<div class="cgrid">${items.map(x=>`<div>${x}</div>`).join('')}</div>`:'<p class="empty">Aucun match analysé ce jour-là.</p>'}`;
 }
 function scale(){
   return `<h2 class="t bb">La note en <span class="grad">flammes</span></h2><p style="color:var(--soft);margin:0">Chaque avis reçoit une note de 1 à 5 flammes, toujours sur les mêmes critères : probabilités, classement, forme, face-à-face, absents.</p>
@@ -363,6 +389,8 @@ function route(){
   $('#view').innerHTML=html;
   document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{location.hash=`#/match/${parts[1]}/${b.dataset.tab}`});
   document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{window.__lpaN=+b.dataset.n;const y=scrollY;route();scrollTo(0,y)});
+  document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{window.__lpaD=b.dataset.d;route()});
+  const ds=document.getElementById('dstrip');if(ds){const o=ds.querySelector('.on');if(o)ds.scrollLeft=o.offsetLeft-ds.clientWidth/2+o.clientWidth/2}
   document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{window.__lpaS=b.dataset.s;const y=scrollY;route();scrollTo(0,y)});
   if(!parts[2])window.scrollTo(0,0);
 }
