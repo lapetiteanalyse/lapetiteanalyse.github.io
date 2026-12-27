@@ -281,6 +281,7 @@ footer a{color:var(--soft)}
 .pch2 i{width:62%;max-width:18px;border-radius:5px 5px 0 0}.pch2 .dn i{border-radius:0 0 5px 5px}.pch2 em{font-style:normal;font-size:10px;font-weight:700;color:#cdd5ec;line-height:14px;white-space:nowrap}
 .pch2 .logo,.pch2 img{margin-top:4px}
 .pmini{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:2px}.pmini>div{border:1px solid #ffffff14;border-radius:12px;padding:8px 10px}.pmini small{display:block;font-size:11px;color:#9aa6c6;line-height:1.2}.pmini b{font-size:20px;font-family:inherit;display:block;margin-top:3px}.pmini b span{font-size:13px;color:#7f8aa8;font-weight:600}
+.mc.locked{filter:grayscale(.9);opacity:.55;cursor:default}.mc.locked .verd .bb{font-size:22px}
 </style>
 </head>
 <body>
@@ -318,7 +319,7 @@ function perfBonus(){
   return `<div class="card bonusp"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:24px">Les avis bonus</span><span class="pill" style="background:#c8f53c;color:#1a2300">Exclusif site</span></div>
   ${n?`<div class="kpis" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div class="kpi ok"><b>${Math.round(w/n*100)}%</b><small>réussite</small></div><div class="kpi"><b>${n}</b><small>avis bonus</small></div><div class="kpi"><b>${sp('foot')}</b><small>⚽ foot</small></div><div class="kpi"><b>${sp('basket')}</b><small>🏀 basket</small></div></div>
   <div class="dots">${B.map(h=>h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`).join('')}</div>${c?`<p class="lab" style="margin:10px 0 0">Série en cours : ${c} sur ${c}</p>`:''}`
-  :`<p style="color:var(--soft);margin:8px 0 0">Un deuxième match analysé chaque jour, uniquement sur le site. Ses résultats sont comptés à part, ici. <b style="color:var(--ink)">Premier avis bonus le 28 décembre.</b></p>`}</div>`;
+  :`<p style="color:var(--soft);margin:8px 0 0">Un deuxième match analysé chaque jour, uniquement sur le site. Ses résultats sont comptés à part, ici. <b style="color:var(--ink)">Premier avis bonus le 27 décembre.</b></p>`}</div>`;
 }
 function perf(){
   const done=D.historique.filter(h=>h.ok!==null),n=done.length,w=done.filter(h=>h.ok).length;
@@ -328,7 +329,16 @@ function perf(){
   <div class="kpis" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div class="kpi ok"><b>${n?Math.round(w/n*100):0}%</b><small>réussite</small></div><div class="kpi"><b>${n}</b><small>avis</small></div><div class="kpi"><b>${sp('foot')}</b><small>⚽ foot</small></div><div class="kpi"><b>${sp('basket')}</b><small>🏀 basket</small></div></div>
   <div class="dots">${D.historique.map(h=>h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`).join('')}</div></div>`;
 }
+function lockTxt(m){const pd=new Date(m.pub).toLocaleDateString('en-CA',{timeZone:'Europe/Paris'}),td=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});
+  const h=new Date(m.pub).toLocaleTimeString('fr-FR',{timeZone:'Europe/Paris',hour:'numeric'}).replace(' ','');
+  const tm=new Date(Date.now()+864e5).toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});
+  return 'Disponible '+(pd===td?"aujourd'hui":pd===tm?'demain':fd(pd,{weekday:'long',day:'numeric',month:'long'}))+' à '+h.replace(':00','h').replace(/^(\d+)$/,'$1h')}
 function card(id,m){
+  if(m.locked)return `<div class="mc locked" style="--c1:#33384a99;--c2:#33384a99">
+  <div class="in"><div>${logo(m.dom.ab,'xl')}<div class="nm">${esc(m.dom.court)}</div><div class="rk">${esc(m.dom.rang)}</div></div>
+  <div><div class="when">${esc(fd(m.date,{weekday:'short',day:'numeric',month:'short'}))}</div><div class="h">${esc(m.heure)}</div><div class="when">${esc(m.competition)}</div></div>
+  <div>${logo(m.ext.ab,'xl')}<div class="nm">${esc(m.ext.court)}</div><div class="rk">${esc(m.ext.rang)}</div></div></div>
+  <div class="verd"><div><div class="lab">${m.bonus?'AVIS BONUS · EXCLUSIF SITE':'MON AVIS'}</div><div class="bb">🔒 ${esc(lockTxt(m))}</div></div></div></div>`;
   return `<a class="mc" href="#/match/${esc(id)}" style="--c1:${COLS[m.dom.ab]||'#334'}99;--c2:${COLS[m.ext.ab]||'#334'}99">
   <div class="in"><div>${logo(m.dom.ab,'xl')}<div class="nm">${esc(m.dom.court)}</div><div class="rk">${esc(m.dom.rang)}</div></div>
   <div><div class="when">${esc(fd(m.date,{weekday:'short',day:'numeric',month:'short'}))}</div><div class="h">${esc(m.heure)}</div><div class="when">${esc(m.competition)}</div></div>
@@ -340,6 +350,8 @@ function home(){
   const items=dayItems(today,today);
   return `<h2 class="t bb">Les avis <span class="grad">du jour</span></h2><p style="color:var(--soft);margin:-4px 0 6px;text-transform:capitalize">${esc(fd(today))}</p>
   ${items.length?`<div class="cgrid">${items.map(x=>`<div>${x}</div>`).join('')}</div>`:'<p class="empty">Pas encore d\'avis aujourd\'hui.</p>'}
+  ${(()=>{const tm=new Date(Date.now()+864e5).toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});const L=Object.entries(D.matchs).filter(([,m])=>m.date===tm&&m.locked);
+    return L.length?`<h3 class="sec bb">Demain</h3><div class="cgrid">${L.map(([id,m])=>`<div>${card(id,m)}</div>`).join('')}</div>`:''})()}
   <h3 class="sec bb">La série</h3>${perf()}${perfBonus()}`;
 }
 function avatar(slug,name,col){
@@ -352,6 +364,7 @@ function ring(p,col,label){const r=34,c=2*Math.PI*r;return `<div class="ring"><s
 function balls(v){const full=Math.floor(v),half=v-full>=.25;let o='';for(let i=0;i<full;i++)o+='<i class="ball"></i>';if(half)o+='<i class="ball h"></i>';return o}
 function matchPage(id,tab,sub){
   const m=D.matchs[id];if(!m)return '<p class="empty">Match introuvable.</p>';
+  if(m.locked)return `<a class="back" href="#/">← Retour</a>${card(id,m)}<p class="empty">L'analyse complète sera en ligne ${esc(lockTxt(m).replace('Disponible ',''))}.</p>`;
   if(m.sport==='basket'&&tab!=='h2h')return basketPage(id,m,tab);
   tab=tab||'essentiel';
   const T=[['essentiel',"L'essentiel"],['stats','Stats'],['h2h','Face-à-face'],['compos','Compos']];
@@ -553,6 +566,7 @@ function dayItems(sel,today){
   const ms=Object.entries(D.matchs).filter(([,m])=>m.date===sel);
   const hs=D.historique.filter(h=>h.date===sel&&!ms.some(([,m])=>m.dom.ab===h.logo||m.ext.ab===h.logo));
   let items=ms.map(([id,m])=>{const h=D.historique.find(x=>x.date===sel&&(x.logo===m.dom.ab||x.logo===m.ext.ab));
+    if(m.locked)return card(id,m);
     return card(id,m)+(h&&h.ok!==null?`<div class="res ${h.ok?'w':'l'}">${h.ok?'Avis validé':'Avis raté'} · ${esc(h.score||'')}</div>`:'')+`<a class="go" href="#/match/${esc(id)}">Voir l'analyse complète →</a>`});
   items=items.concat(hs.map(h=>`<div class="card past">${logo(h.logo,'xl')}<div><div class="lab">${esc(h.ctx)}</div><div class="bb" style="font-size:28px;margin:4px 0">${esc(h.avis)}</div>${h.ok===null?'<span class="pill">En attente</span>':`<span class="pill ${h.ok?'g':'r'}">${h.ok?'Avis validé':'Avis raté'}</span>`}</div><span class="sc bb">${esc(h.score||'—')}</span></div>`));
   if(sel>=today&&items.length<2)items.push(`<div class="card bonus"><span class="pill">${items.length?'2e match':'À venir'}</span><div class="bb" style="font-size:28px;margin:10px 0 4px">${!items.length&&sel===today?"Les avis du jour arrivent à 10h":sel<'2026-12-28'?"L'avis bonus arrive demain":"L'analyse arrive bientôt"}</div><p style="color:var(--soft);margin:0">Chaque jour, deux matchs analysés : l'avis du jour et l'avis bonus.</p></div>`);
@@ -602,7 +616,7 @@ function route(){
   document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{window.__lpaS=b.dataset.s;const y=scrollY;route();scrollTo(0,y)});
   if(!parts[2])window.scrollTo(0,0);
 }
-fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const _n=new Date();d.matchs=Object.fromEntries(Object.entries(d.matchs).filter(([,m])=>!m.pub||new Date(m.pub)<=_n));D=d;$('#maj').textContent='Mis à jour le '+fd(d.maj,{day:'numeric',month:'long'});route()}).catch(()=>{$('#view').innerHTML='<p class="empty">Impossible de charger les données.</p>'});
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const _n=new Date();Object.values(d.matchs).forEach(m=>{m.locked=!!(m.pub&&new Date(m.pub)>_n)});D=d;$('#maj').textContent='Mis à jour le '+fd(d.maj,{day:'numeric',month:'long'});route()}).catch(()=>{$('#view').innerHTML='<p class="empty">Impossible de charger les données.</p>'});
 addEventListener('hashchange',route);
 })();
 </script>
