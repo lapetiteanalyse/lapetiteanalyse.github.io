@@ -2054,6 +2054,1347 @@
      ]
     }
    }
+  },
+  "fcp-nac-2026-12-28": {
+   "sport": "foot",
+   "competition": "Liga Portugal",
+   "date": "2026-12-28",
+   "heure": "21h45",
+   "lieu": "Estádio do Dragão",
+   "dom": {
+    "ab": "FCP",
+    "nom": "FC Porto",
+    "court": "Porto",
+    "rang": "1er",
+    "pts": 43,
+    "vnd": "14-1-0"
+   },
+   "ext": {
+    "ab": "NAC",
+    "nom": "Nacional",
+    "court": "Nacional",
+    "rang": "11e",
+    "pts": 17,
+    "vnd": "5-2-8"
+   },
+   "avis": "Victoire de Porto",
+   "flammes": 5,
+   "proba": {
+    "dom": 88.9,
+    "nul": 8.4,
+    "ext": 2.7
+   },
+   "cles": [
+    {
+     "titre": "7 sur 7",
+     "detail": "Porto a gagné ses 7 matchs à domicile en championnat"
+    },
+    {
+     "titre": "0 défaite",
+     "detail": "Porto invaincu en championnat : 14 victoires, 1 nul"
+    },
+    {
+     "titre": "5 sur 6",
+     "detail": "Porto a gagné 5 des 6 derniers face-à-face en championnat"
+    }
+   ],
+   "forme": {
+    "dom": [],
+    "ext": []
+   },
+   "grille": {
+    "titre": "Porto marque à chaque match",
+    "ab": "FCP"
+   },
+   "h2h": {
+    "note": "Porto a gagné 5 des 6 derniers face-à-face en championnat.",
+    "tous": [
+     [
+      "2026-02-15",
+      "Liga Portugal",
+      "NAC",
+      "0-1",
+      "FCP",
+      ""
+     ],
+     [
+      "2025-09-13",
+      "Liga Portugal",
+      "FCP",
+      "1-0",
+      "NAC",
+      ""
+     ],
+     [
+      "2025-05-17",
+      "Liga Portugal",
+      "FCP",
+      "3-0",
+      "NAC",
+      ""
+     ],
+     [
+      "2025-01-12",
+      "Liga Portugal",
+      "NAC",
+      "2-0",
+      "FCP",
+      ""
+     ],
+     [
+      "2021-04-18",
+      "Liga Portugal",
+      "NAC",
+      "0-1",
+      "FCP",
+      ""
+     ],
+     [
+      "2020-12-20",
+      "Liga Portugal",
+      "FCP",
+      "2-0",
+      "NAC",
+      ""
+     ]
+    ]
+   },
+   "classement_complet": [
+    [
+     1,
+     "FCP",
+     "Porto",
+     14,
+     1,
+     0,
+     43
+    ],
+    [
+     2,
+     "BEN",
+     "Benfica",
+     13,
+     1,
+     1,
+     40
+    ],
+    [
+     3,
+     "SCP",
+     "Sporting",
+     10,
+     3,
+     2,
+     33
+    ],
+    [
+     4,
+     "SCL",
+     "Santa Clara",
+     7,
+     6,
+     3,
+     27
+    ],
+    [
+     5,
+     "GIL",
+     "Gil Vicente",
+     7,
+     3,
+     5,
+     24
+    ],
+    [
+     6,
+     "SCB",
+     "Braga",
+     7,
+     3,
+     5,
+     24
+    ],
+    [
+     7,
+     "ARO",
+     "Arouca",
+     6,
+     5,
+     4,
+     23
+    ],
+    [
+     8,
+     "VIS",
+     "Académico Viseu",
+     6,
+     3,
+     6,
+     21
+    ],
+    [
+     9,
+     "ALV",
+     "Alverca",
+     5,
+     3,
+     7,
+     18
+    ],
+    [
+     10,
+     "FAM",
+     "Famalicão",
+     4,
+     5,
+     6,
+     17
+    ],
+    [
+     11,
+     "NAC",
+     "Nacional",
+     5,
+     2,
+     8,
+     17
+    ],
+    [
+     12,
+     "MOR",
+     "Moreirense",
+     4,
+     4,
+     7,
+     16
+    ],
+    [
+     13,
+     "ESA",
+     "Estrela Amadora",
+     3,
+     7,
+     6,
+     16
+    ],
+    [
+     14,
+     "VSC",
+     "Vitória Guimarães",
+     3,
+     6,
+     6,
+     15
+    ],
+    [
+     15,
+     "RIO",
+     "Rio Ave",
+     3,
+     3,
+     9,
+     12
+    ],
+    [
+     16,
+     "CPI",
+     "Casa Pia",
+     2,
+     5,
+     8,
+     11
+    ],
+    [
+     17,
+     "MAR",
+     "Marítimo",
+     2,
+     3,
+     9,
+     9
+    ],
+    [
+     18,
+     "EST",
+     "Estoril",
+     1,
+     3,
+     10,
+     6
+    ]
+   ],
+   "classement_dom": [
+    [
+     1,
+     "FCP",
+     "Porto",
+     7,
+     0,
+     0,
+     21,
+     null,
+     null
+    ],
+    [
+     2,
+     "BEN",
+     "Benfica",
+     6,
+     1,
+     0,
+     19,
+     null,
+     null
+    ],
+    [
+     2,
+     "SCP",
+     "Sporting",
+     6,
+     1,
+     1,
+     19,
+     null,
+     null
+    ],
+    [
+     4,
+     "SCB",
+     "Braga",
+     5,
+     0,
+     2,
+     15,
+     null,
+     null
+    ],
+    [
+     5,
+     "ARO",
+     "Arouca",
+     4,
+     2,
+     1,
+     14,
+     null,
+     null
+    ],
+    [
+     6,
+     "VSC",
+     "Vitória Guimarães",
+     3,
+     3,
+     2,
+     12,
+     null,
+     null
+    ],
+    [
+     7,
+     "SCL",
+     "Santa Clara",
+     2,
+     5,
+     2,
+     11,
+     null,
+     null
+    ],
+    [
+     7,
+     "GIL",
+     "Gil Vicente",
+     3,
+     2,
+     3,
+     11,
+     null,
+     null
+    ],
+    [
+     9,
+     "VIS",
+     "Académico Viseu",
+     3,
+     1,
+     3,
+     10,
+     null,
+     null
+    ],
+    [
+     9,
+     "NAC",
+     "Nacional",
+     3,
+     1,
+     4,
+     10,
+     null,
+     null
+    ],
+    [
+     11,
+     "ALV",
+     "Alverca",
+     2,
+     3,
+     3,
+     9,
+     null,
+     null
+    ],
+    [
+     11,
+     "ESA",
+     "Estrela Amadora",
+     2,
+     3,
+     3,
+     9,
+     null,
+     null
+    ],
+    [
+     13,
+     "FAM",
+     "Famalicão",
+     2,
+     2,
+     3,
+     8,
+     null,
+     null
+    ],
+    [
+     13,
+     "MOR",
+     "Moreirense",
+     2,
+     2,
+     3,
+     8,
+     null,
+     null
+    ],
+    [
+     15,
+     "EST",
+     "Estoril",
+     1,
+     3,
+     3,
+     6,
+     null,
+     null
+    ],
+    [
+     16,
+     "RIO",
+     "Rio Ave",
+     1,
+     2,
+     5,
+     5,
+     null,
+     null
+    ],
+    [
+     17,
+     "MAR",
+     "Marítimo",
+     1,
+     1,
+     5,
+     4,
+     null,
+     null
+    ],
+    [
+     18,
+     "CPI",
+     "Casa Pia",
+     0,
+     1,
+     6,
+     1,
+     null,
+     null
+    ]
+   ],
+   "classement_ext": [
+    [
+     1,
+     "FCP",
+     "Porto",
+     7,
+     1,
+     0,
+     22,
+     null,
+     null
+    ],
+    [
+     2,
+     "BEN",
+     "Benfica",
+     7,
+     0,
+     1,
+     21,
+     null,
+     null
+    ],
+    [
+     3,
+     "SCL",
+     "Santa Clara",
+     5,
+     1,
+     1,
+     16,
+     null,
+     null
+    ],
+    [
+     4,
+     "SCP",
+     "Sporting",
+     4,
+     2,
+     1,
+     14,
+     null,
+     null
+    ],
+    [
+     5,
+     "GIL",
+     "Gil Vicente",
+     4,
+     1,
+     2,
+     13,
+     null,
+     null
+    ],
+    [
+     6,
+     "VIS",
+     "Académico Viseu",
+     3,
+     2,
+     3,
+     11,
+     null,
+     null
+    ],
+    [
+     7,
+     "CPI",
+     "Casa Pia",
+     2,
+     4,
+     2,
+     10,
+     null,
+     null
+    ],
+    [
+     8,
+     "SCB",
+     "Braga",
+     2,
+     3,
+     3,
+     9,
+     null,
+     null
+    ],
+    [
+     8,
+     "ARO",
+     "Arouca",
+     2,
+     3,
+     3,
+     9,
+     null,
+     null
+    ],
+    [
+     8,
+     "ALV",
+     "Alverca",
+     3,
+     0,
+     4,
+     9,
+     null,
+     null
+    ],
+    [
+     8,
+     "FAM",
+     "Famalicão",
+     2,
+     3,
+     3,
+     9,
+     null,
+     null
+    ],
+    [
+     12,
+     "MOR",
+     "Moreirense",
+     2,
+     2,
+     4,
+     8,
+     null,
+     null
+    ],
+    [
+     13,
+     "NAC",
+     "Nacional",
+     2,
+     1,
+     4,
+     7,
+     null,
+     null
+    ],
+    [
+     13,
+     "ESA",
+     "Estrela Amadora",
+     1,
+     4,
+     3,
+     7,
+     null,
+     null
+    ],
+    [
+     13,
+     "RIO",
+     "Rio Ave",
+     2,
+     1,
+     4,
+     7,
+     null,
+     null
+    ],
+    [
+     16,
+     "MAR",
+     "Marítimo",
+     1,
+     2,
+     4,
+     5,
+     null,
+     null
+    ],
+    [
+     17,
+     "VSC",
+     "Vitória Guimarães",
+     0,
+     3,
+     4,
+     3,
+     null,
+     null
+    ],
+    [
+     18,
+     "EST",
+     "Estoril",
+     0,
+     0,
+     7,
+     0,
+     null,
+     null
+    ]
+   ],
+   "homme": {
+    "nom": "Borja Sainz",
+    "club": "FCP",
+    "photo": "",
+    "texte": "Meilleur buteur de Porto en championnat cette saison.",
+    "chiffres": [
+     [
+      "8 buts",
+      "en championnat"
+     ],
+     [
+      "15",
+      "matchs joués"
+     ]
+    ]
+   },
+   "compos": "Les compositions officielles arrivent environ 1 heure avant le coup d'envoi. Reviens vérifier ici.",
+   "derniers": {
+    "dom": [
+     {
+      "date": "2026-12-21",
+      "comp": "Liga Portugal",
+      "adv": "FAM",
+      "nom": "Famalicão",
+      "lieu": "ext",
+      "score": "3-4",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-13",
+      "comp": "Liga Portugal",
+      "adv": "ESA",
+      "nom": "Estrela Amadora",
+      "lieu": "dom",
+      "score": "3-2",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-05",
+      "comp": "Liga Portugal",
+      "adv": "SCL",
+      "nom": "Santa Clara",
+      "lieu": "ext",
+      "score": "2-2",
+      "res": "N",
+      "note": ""
+     },
+     {
+      "date": "2026-11-29",
+      "comp": "Liga Portugal",
+      "adv": "SCP",
+      "nom": "Sporting",
+      "lieu": "dom",
+      "score": "2-0",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-08",
+      "comp": "Liga Portugal",
+      "adv": "VSC",
+      "nom": "Vitória Guimarães",
+      "lieu": "ext",
+      "score": "1-2",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-31",
+      "comp": "Liga Portugal",
+      "adv": "EST",
+      "nom": "Estoril",
+      "lieu": "dom",
+      "score": "4-0",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-24",
+      "comp": "Liga Portugal",
+      "adv": "GIL",
+      "nom": "Gil Vicente",
+      "lieu": "ext",
+      "score": "0-1",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-10",
+      "comp": "Liga Portugal",
+      "adv": "MAR",
+      "nom": "Marítimo",
+      "lieu": "ext",
+      "score": "1-2",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-09-20",
+      "comp": "Liga Portugal",
+      "adv": "BEN",
+      "nom": "Benfica",
+      "lieu": "dom",
+      "score": "3-1",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-09-12",
+      "comp": "Liga Portugal",
+      "adv": "CPI",
+      "nom": "Casa Pia",
+      "lieu": "ext",
+      "score": "1-4",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-09-04",
+      "comp": "Liga Portugal",
+      "adv": "MOR",
+      "nom": "Moreirense",
+      "lieu": "dom",
+      "score": "2-1",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-08-29",
+      "comp": "Liga Portugal",
+      "adv": "VIS",
+      "nom": "Académico Viseu",
+      "lieu": "ext",
+      "score": "0-3",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-08-23",
+      "comp": "Liga Portugal",
+      "adv": "ARO",
+      "nom": "Arouca",
+      "lieu": "dom",
+      "score": "2-0",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-08-15",
+      "comp": "Liga Portugal",
+      "adv": "RIO",
+      "nom": "Rio Ave",
+      "lieu": "ext",
+      "score": "0-2",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-08-09",
+      "comp": "Liga Portugal",
+      "adv": "ALV",
+      "nom": "Alverca",
+      "lieu": "dom",
+      "score": "2-0",
+      "res": "V",
+      "note": ""
+     }
+    ],
+    "ext": [
+     {
+      "date": "2026-12-20",
+      "comp": "Liga Portugal",
+      "adv": "MOR",
+      "nom": "Moreirense",
+      "lieu": "dom",
+      "score": "1-1",
+      "res": "N",
+      "note": ""
+     },
+     {
+      "date": "2026-12-13",
+      "comp": "Liga Portugal",
+      "adv": "CPI",
+      "nom": "Casa Pia",
+      "lieu": "ext",
+      "score": "0-1",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-06",
+      "comp": "Liga Portugal",
+      "adv": "BEN",
+      "nom": "Benfica",
+      "lieu": "dom",
+      "score": "0-4",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-27",
+      "comp": "Liga Portugal",
+      "adv": "MAR",
+      "nom": "Marítimo",
+      "lieu": "ext",
+      "score": "1-2",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-07",
+      "comp": "Liga Portugal",
+      "adv": "VIS",
+      "nom": "Académico Viseu",
+      "lieu": "dom",
+      "score": "1-0",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-01",
+      "comp": "Liga Portugal",
+      "adv": "ARO",
+      "nom": "Arouca",
+      "lieu": "ext",
+      "score": "1-0",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-25",
+      "comp": "Liga Portugal",
+      "adv": "SCB",
+      "nom": "Braga",
+      "lieu": "dom",
+      "score": "1-0",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-11",
+      "comp": "Liga Portugal",
+      "adv": "RIO",
+      "nom": "Rio Ave",
+      "lieu": "ext",
+      "score": "3-2",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-09-19",
+      "comp": "Liga Portugal",
+      "adv": "FAM",
+      "nom": "Famalicão",
+      "lieu": "dom",
+      "score": "0-4",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-09-05",
+      "comp": "Liga Portugal",
+      "adv": "SCP",
+      "nom": "Sporting",
+      "lieu": "ext",
+      "score": "2-0",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-08-16",
+      "comp": "Liga Portugal",
+      "adv": "EST",
+      "nom": "Estoril",
+      "lieu": "dom",
+      "score": "2-0",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-08-10",
+      "comp": "Liga Portugal",
+      "adv": "SCL",
+      "nom": "Santa Clara",
+      "lieu": "ext",
+      "score": "2-2",
+      "res": "N",
+      "note": ""
+     }
+    ]
+   },
+   "buteurs": {
+    "dom": [
+     [
+      "Borja Sainz",
+      8,
+      15,
+      "sainz"
+     ],
+     [
+      "Gabri Veiga",
+      7,
+      15,
+      "veiga"
+     ],
+     [
+      "Victor Froholdt",
+      5,
+      14,
+      "froholdt"
+     ]
+    ],
+    "ext": [],
+    "note": "Liga Portugal cette saison"
+   },
+   "questions": {
+    "methode": "Estimations calculées à partir des matchs de championnat de la saison : attaque de Porto à domicile, défense de Nacional, comparées à la moyenne du championnat.",
+    "marquer": {
+     "dom": 95,
+     "ext": 34
+    },
+    "btts": {
+     "estim": 32,
+     "hist_dom": [
+      8,
+      15
+     ],
+     "hist_ext": [
+      4,
+      12
+     ]
+    },
+    "total": {
+     "estim": 3.5,
+     "repartition": [
+      [
+       "0-1",
+       14
+      ],
+      [
+       "2",
+       19
+      ],
+      [
+       "3",
+       22
+      ],
+      [
+       "4+",
+       46
+      ]
+     ],
+     "moy_dom": 3.3,
+     "moy_ext": 2.5,
+     "plus3_dom": [
+      10,
+      15
+     ],
+     "plus3_ext": [
+      5,
+      12
+     ]
+    },
+    "equipe": {
+     "dom": 3.1,
+     "ext": 0.4,
+     "dom_detail": "à domicile : marque 2,6 · encaisse 0,6 par match",
+     "ext_detail": "marque 1,0 · encaisse 1,7 par match"
+    }
+   },
+   "a_venir": {
+    "dom": [
+     [
+      "2027-01-05",
+      "21h15",
+      "BEN",
+      "Benfica",
+      "dom",
+      "Coupe de la Ligue"
+     ],
+     [
+      "2027-01-09",
+      "à définir",
+      "SCB",
+      "Braga",
+      "ext",
+      "Liga Portugal"
+     ]
+    ],
+    "ext": [
+     [
+      "2027-01-10",
+      "à définir",
+      "GIL",
+      "Gil Vicente",
+      "dom",
+      "Liga Portugal"
+     ],
+     [
+      "2027-01-16",
+      "à définir",
+      "SCL",
+      "Santa Clara",
+      "dom",
+      "Liga Portugal"
+     ]
+    ]
+   },
+   "classement": [
+    [
+     1,
+     "FCP",
+     "Porto",
+     43
+    ],
+    [
+     2,
+     "BEN",
+     "Benfica",
+     40
+    ],
+    [
+     3,
+     "SCP",
+     "Sporting",
+     33
+    ]
+   ]
+  },
+  "bos-cle-2026-12-28": {
+   "sport": "basket",
+   "competition": "NBA",
+   "bonus": true,
+   "date": "2026-12-28",
+   "heure": "Nuit · 2h",
+   "heure_note": "dans la nuit de lundi à mardi",
+   "lieu": "TD Garden",
+   "dom": {
+    "ab": "BOS",
+    "nom": "Boston Celtics",
+    "court": "Boston",
+    "rang": "1er Est",
+    "vnd": "23-8"
+   },
+   "ext": {
+    "ab": "CLE",
+    "nom": "Cleveland Cavaliers",
+    "court": "Cleveland",
+    "rang": "8e Est",
+    "vnd": "14-17"
+   },
+   "avis": "Victoire de Boston",
+   "flammes": 4,
+   "proba": {
+    "dom": 79,
+    "ext": 21
+   },
+   "basket": {
+    "pts": {
+     "dom": [
+      113.8,
+      104.5
+     ],
+     "ext": [
+      115.0,
+      117.0
+     ]
+    },
+    "lieu": {
+     "dom": [
+      116.9,
+      104.9
+     ],
+     "ext": [
+      111.9,
+      116.0
+     ]
+    },
+    "attendu": {
+     "dom": 116,
+     "ext": 108,
+     "total": 225
+    },
+    "leaders": [
+     [
+      "Jayson Tatum",
+      "BOS",
+      27.7,
+      "tatum"
+     ],
+     [
+      "Donovan Mitchell",
+      "CLE",
+      25.1,
+      "mitchell"
+     ]
+    ],
+    "absents": {
+     "dom": [
+      [
+       "Amari Williams",
+       "Dents",
+       "Incertain"
+      ]
+     ],
+     "ext": [
+      [
+       "Jaylon Tyson",
+       "Cheville",
+       "Absent"
+      ],
+      [
+       "Nae'Qwan Tomlin",
+       "Dos",
+       "Absent"
+      ]
+     ]
+    },
+    "derniers": {
+     "dom": [
+      [
+       "2026-12-25",
+       "MIA",
+       "Miami",
+       "dom",
+       "131-85",
+       "V"
+      ],
+      [
+       "2026-12-24",
+       "POR",
+       "Portland",
+       "dom",
+       "107-104",
+       "V"
+      ]
+     ],
+     "ext": [
+      [
+       "2026-12-24",
+       "WAS",
+       "Washington",
+       "ext",
+       "112-125",
+       "V"
+      ]
+     ]
+    },
+    "methode": "Points attendus : moyenne entre l'attaque de chaque équipe (à domicile pour Boston, à l'extérieur pour Cleveland) et la défense adverse. Probabilité issue d'un modèle statistique public."
+   },
+   "classement_complet": [
+    [
+     1,
+     "BOS",
+     "Boston",
+     23,
+     8
+    ],
+    [
+     2,
+     "PHI",
+     "Philadelphie",
+     20,
+     11
+    ],
+    [
+     3,
+     "MIA",
+     "Miami",
+     20,
+     11
+    ],
+    [
+     4,
+     "ATL",
+     "Atlanta",
+     18,
+     12
+    ],
+    [
+     5,
+     "DET",
+     "Detroit",
+     18,
+     13
+    ],
+    [
+     6,
+     "ORL",
+     "Orlando",
+     16,
+     14
+    ],
+    [
+     7,
+     "NYK",
+     "New York",
+     15,
+     16
+    ],
+    [
+     8,
+     "CLE",
+     "Cleveland",
+     14,
+     17
+    ],
+    [
+     9,
+     "IND",
+     "Indiana",
+     14,
+     17
+    ],
+    [
+     10,
+     "CHI",
+     "Chicago",
+     13,
+     18
+    ],
+    [
+     11,
+     "CHA",
+     "Charlotte",
+     12,
+     18
+    ],
+    [
+     12,
+     "TOR",
+     "Toronto",
+     12,
+     19
+    ],
+    [
+     13,
+     "BKN",
+     "Brooklyn",
+     12,
+     19
+    ],
+    [
+     14,
+     "WAS",
+     "Washington",
+     12,
+     20
+    ],
+    [
+     15,
+     "MIL",
+     "Milwaukee",
+     5,
+     27
+    ]
+   ],
+   "homme": {
+    "nom": "Jayson Tatum",
+    "club": "BOS",
+    "photo": "",
+    "texte": "Meilleur marqueur de Boston cette saison.",
+    "chiffres": [
+     [
+      "27,7",
+      "points par match"
+     ]
+    ]
+   },
+   "compos": "Les cinq de départ sont annoncés environ 30 minutes avant le coup d'envoi."
   }
  },
  "historique_bonus": []
