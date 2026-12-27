@@ -332,7 +332,8 @@ function perf(){
   <div class="kpis" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div class="kpi ok"><b>${n?Math.round(w/n*100):0}%</b><small>réussite</small></div><div class="kpi"><b>${n}</b><small>avis</small></div><div class="kpi"><b>${sp('foot')}</b><small>⚽ foot</small></div><div class="kpi"><b>${sp('basket')}</b><small>🏀 basket</small></div></div>
   <div class="dots">${D.historique.map(h=>h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`).join('')}</div></div>`;
 }
-function lockTxt(m){const pd=new Date(m.pub).toLocaleDateString('en-CA',{timeZone:'Europe/Paris'}),td=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});
+function lockTxt(m){if(m.pub==='video')return "L'avis sort d'abord en vidéo";
+  const pd=new Date(m.pub).toLocaleDateString('en-CA',{timeZone:'Europe/Paris'}),td=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});
   const h=new Date(m.pub).toLocaleTimeString('fr-FR',{timeZone:'Europe/Paris',hour:'numeric'}).replace(' ','');
   const tm=new Date(Date.now()+864e5).toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});
   return 'Disponible '+(pd===td?"aujourd'hui":pd===tm?'demain':fd(pd,{weekday:'long',day:'numeric',month:'long'}))+' à '+h.replace(':00','h').replace(/^(\d+)$/,'$1h')}
@@ -620,7 +621,7 @@ function route(){
   document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{window.__lpaS=b.dataset.s;const y=scrollY;route();scrollTo(0,y)});
   if(!parts[2])window.scrollTo(0,0);
 }
-fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const _n=new Date();Object.values(d.matchs).forEach(m=>{m.locked=!!(m.pub&&new Date(m.pub)>_n)});D=d;$('#maj').textContent='Mis à jour le '+fd(d.maj,{day:'numeric',month:'long'});route()}).catch(()=>{$('#view').innerHTML='<p class="empty">Impossible de charger les données.</p>'});
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{const _n=new Date();Object.values(d.matchs).forEach(m=>{m.locked=!!(m.pub&&(m.pub==='video'||new Date(m.pub)>_n))});D=d;$('#maj').textContent='Mis à jour le '+fd(d.maj,{day:'numeric',month:'long'});route()}).catch(()=>{$('#view').innerHTML='<p class="empty">Impossible de charger les données.</p>'});
 addEventListener('hashchange',route);
 })();
 </script>
