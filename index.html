@@ -372,9 +372,9 @@ function matchPage(id,tab,sub){
     const rows=n===99?all:all.slice(0,n);
     const sc=r=>{const [a,b]=r.score.split('-');return r.lieu==='ext'?b+'-'+a:a+'-'+b};
     const rec=['V','N','D'].map(k=>rows.filter(r=>r.res===k).length);
-    body=`<div class="cols"><div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">Les derniers matchs</span></div>
+    body=`<div class="cols"><div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">Les derniers matchs</span><span class="seg"><button data-n="5" class="${n===5?'on':''}">5</button><button data-n="10" class="${n===10?'on':''}">10</button><button data-n="99" class="${n===99?'on':''}">Saison</button></span></div>
     <div class="teamsw">${['dom','ext'].map(k=>`<button data-s="${k}" class="${k===side?'on':''}">${logo(m[k].ab,'s')}${esc(m[k].court)}</button>`).join('')}</div>
-    <div class="fbar">${fsel('lpaL',lf,[['all','Tous les lieux'],['dom','À domicile'],['ext',"À l'extérieur"]])}${fsel('lpaDC',dc,[['all','Toutes compétitions'],...dcomps.map(c=>[c,c])])}${fsel('lpaN',n,[[5,'5 derniers'],[10,'10 derniers'],[99,'Toute la saison']])}</div>
+    <div class="fbar">${fsel('lpaL',lf,[['all','Tous les lieux'],['dom','À domicile'],['ext',"À l'extérieur"]])}${fsel('lpaDC',dc,[['all','Toutes compétitions'],...dcomps.map(c=>[c,c])])}</div>
     <div class="recap"><span class="rb V">${rec[0]}</span> victoires <span class="rb N">${rec[1]}</span> nuls <span class="rb D">${rec[2]}</span> défaites</div>
     <p class="lab" style="margin:2px 0 4px">${n===99?'Les '+rows.length+' matchs de la saison':'Les '+rows.length+' derniers matchs'}${lf==='dom'?' à domicile':lf==='ext'?" à l'extérieur":''}${dc!=='all'?' · '+esc(dc):''}</p>${rows.map(r=>`<div class="lm"><small>${esc(fd(r.date,{day:'numeric',month:'short'}))}</small>${logo(r.adv,'s')}<span class="nm">${esc(r.nom)}<span class="ha">${r.lieu==='dom'?'DOM':'EXT'}</span><em class="cpl">${esc(r.comp||'')}${r.note?' · '+esc(r.note):''}</em></span><b>${esc(sc(r))}</b><span class="rb ${r.res}">${r.res}</span></div>`).join('')}</div>
     ${(()=>{const bl=window.__lpaBL||'ctx',ba=window.__lpaBA||'dispo',BL=m.buteurs_lieu;
