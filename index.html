@@ -188,6 +188,14 @@ a.more{display:block;text-align:center;color:var(--bl2);font-weight:700;padding:
 footer{color:var(--soft);font-size:12px;text-align:center;padding:24px 0 10px}
 footer a{color:var(--soft)}
 
+/* domicile / exterieur */
+.ha2{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.ha2 b{display:block;font-size:15px}.ha2 small{color:var(--soft);font-size:12px}
+.rkb{font:34px/1 "Bebas Neue";min-width:58px;text-align:center;padding:8px 6px;border-radius:12px;background:#ffffff10}
+.rkb small{font-size:16px}.rkb.top{background:#2fd27a26;color:var(--ok)}.rkb.bot{background:#ef4b5a26;color:var(--ko)}
+.mini2{display:grid;grid-template-columns:1fr 1fr;gap:6px}.mini2 .more{font-size:13px}
+/* historique */
+.hhead{display:flex;justify-content:space-between;align-items:center;margin:18px 2px 2px}.hhead .bb{font-size:26px}
 /* calendrier */
 .dstrip{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 8px;scroll-behavior:smooth}
 .dstrip::-webkit-scrollbar{display:none}
@@ -214,6 +222,7 @@ footer a{color:var(--soft)}
  .cols>*{break-inside:avoid;page-break-inside:avoid;margin:0 0 20px;display:inline-block;width:100%}
  .split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
  .split .card{margin-top:12px}
+ .hcols{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
  .hgrid,.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;align-items:start}
  .dstrip{justify-content:center}
  .mc .in{padding:28px 30px 22px}
@@ -287,7 +296,7 @@ function avatar(slug,name,col){
 function qcard(n,q,inner){return `<div class="card q"><div class="qh"><span class="qn">${n}</span><span class="bb">${q}</span></div>${inner}</div>`}
 function ring(p,col,label){const r=34,c=2*Math.PI*r;return `<div class="ring"><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="${r}" stroke="#ffffff14" stroke-width="9" fill="none"/><circle cx="42" cy="42" r="${r}" stroke="${col}" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="${c*p/100} ${c}" transform="rotate(-90 42 42)"/></svg><b>${p}%</b><small>${label}</small></div>`}
 function balls(v){const full=Math.floor(v),half=v-full>=.25;let o='';for(let i=0;i<full;i++)o+='<i class="ball"></i>';if(half)o+='<i class="ball h"></i>';return o}
-function matchPage(id,tab){
+function matchPage(id,tab,sub){
   const m=D.matchs[id];if(!m)return '<p class="empty">Match introuvable.</p>';
   tab=tab||'essentiel';
   const T=[['essentiel',"L'essentiel"],['stats','Stats'],['h2h','Face-à-face'],['compos','Compos']];
@@ -323,6 +332,10 @@ function matchPage(id,tab){
     <div class="card"><span class="bb" style="font-size:22px">Les meilleurs buteurs</span>${['dom','ext'].map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${m.buteurs[k].map((b,i)=>`<div class="pl">${avatar(b[3],b[0],COLS[m[k].ab])}<div><b>${i+1}. ${esc(b[0])}</b><small>${b[1]} buts en ${b[2]} matchs</small></div><span class="rt">${(b[1]/b[2]).toFixed(2).replace('.',',')}<small>but/match</small></span></div>`).join('')}</div>`).join('')}<p class="lab" style="margin:8px 0 0">${esc(m.buteurs.note)}</p></div>
     <div class="card"><span class="bb" style="font-size:22px">${esc(s.titre)}</span><div class="cmp" style="border-top:0">${logo(m.dom.ab,'s')}<span></span>${logo(m.ext.ab,'s')}</div>${s.lignes.map(l=>`<div class="cmp"><b>${l[1]}</b><div><div class="lab">${esc(l[0])}</div><div class="bar"><i style="flex:${l[1]||.001};background:${C1}"></i><i style="flex:${l[2]||.001};background:${C2}"></i></div></div><b>${l[2]}</b></div>`).join('')}</div>
     <div class="card"><span class="bb" style="font-size:22px">Le classement · ${esc(m.competition)}</span>${m.classement.map(r=>r.length<2?'<div class="lab" style="text-align:center">…</div>':`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span>${esc(r[2])}</span><b>${r[3]} pts</b></div>`).join('')}<a class="more" href="#/match/${esc(id)}/classement">Voir tout le classement →</a></div>
+    ${m.classement_dom?(()=>{const d=m.classement_dom.find(r=>r[1]===m.dom.ab),e=m.classement_ext.find(r=>r[1]===m.ext.ab);
+      const blk=(t,r,k,lab)=>`<div class="ha2">${logo(t.ab,'s')}<div><b>${esc(t.court)} ${lab}</b><small>${r[3]} V · ${r[4]} N · ${r[5]} D · ${r[7]} buts marqués, ${r[8]} encaissés</small></div><span class="rkb ${r[0]<=4?'top':r[0]>=17?'bot':''}">${r[0]}<small>e</small></span></div>`;
+      return `<div class="card"><span class="bb" style="font-size:22px">Domicile et extérieur</span><p class="lab" style="margin:4px 0 6px">Le classement qui compte pour ce match</p>${blk(m.dom,d,'dom','à domicile')}${blk(m.ext,e,'ext',"à l'extérieur")}
+      <div class="mini2"><a class="more" href="#/match/${esc(id)}/classement/dom">Classement à domicile →</a><a class="more" href="#/match/${esc(id)}/classement/ext">Classement à l'extérieur →</a></div></div>`})():''}
     <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">${esc(g.titre)}</span><span class="bb" style="font-size:30px;color:var(--ok)">${esc(g.resume)}</span></div><div class="grid10">${g.valeurs.map(v=>`<span class="${v?'':'z'}">${v}</span>`).join('')}</div><p class="lab" style="margin:8px 0 0">Buts marqués, du plus ancien au plus récent</p></div>
     ${next(m)}</div>`;
   }else if(tab==='h2h'){
@@ -336,9 +349,12 @@ function matchPage(id,tab){
       ${L.map(r=>`<div class="h2hrow">${logo(r[2],'s')}<span style="font-size:13px;font-weight:600">${esc(r[2]===m.dom.ab?m.dom.court:m.ext.court)}</span><b>${esc(r[3])}</b><span style="font-size:13px;font-weight:600">${esc(r[4]===m.dom.ab?m.dom.court:m.ext.court)}</span>${logo(r[4],'s')}<div class="meta">${esc(fd(r[0],{day:'numeric',month:'long',year:'numeric'}))}${r[5]?' · '+esc(r[5]):''}</div></div>`).join('')}</div>`}).join('')}</div>
     <p class="hint">${esc(h.note)}</p>`;
   }else if(tab==='classement'){
+    const v=sub==='dom'||sub==='ext'?sub:'gen';
+    const rows=v==='dom'?m.classement_dom:v==='ext'?m.classement_ext:m.classement_complet;
     return `<a class="back" href="#/match/${esc(id)}/stats">← Retour au match</a><h2 class="t bb">Classement · <span class="grad">${esc(m.competition)}</span></h2>
+    <div class="subtabs narrow">${[['gen','Général'],['dom','Domicile'],['ext','Extérieur']].map(([k,l])=>`<button class="${k===v?'on':''}" data-cl="${k}">${l}</button>`).join('')}</div>
     <div class="card fullrk narrow"><div class="rkrow" style="color:var(--soft);font-size:11px;font-weight:800"><span>#</span><span></span><span>CLUB</span><i>V</i><i>N</i><i>D</i><span style="text-align:right">PTS</span></div>
-    ${m.classement_complet.map(r=>`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(r[2])}</span><i>${r[3]}</i><i>${r[4]}</i><i>${r[5]}</i><b style="text-align:right">${r[6]}</b></div>`).join('')}</div>`;
+    ${rows.map(r=>`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(r[2])}</span><i>${r[3]}</i><i>${r[4]}</i><i>${r[5]}</i><b style="text-align:right">${r[6]}</b></div>`).join('')}</div>`;
   }else{
     body=`<div class="card empty"><span class="bb">Compos à venir</span>${esc(m.compos)}</div>`;
   }
@@ -350,8 +366,11 @@ function next(m){
 }
 function hist(){
   const rows=D.historique.slice().reverse();
+  const col=(k,t,ic)=>{const L=rows.filter(h=>h.sport===k),done=L.filter(h=>h.ok!==null),w=done.filter(h=>h.ok).length;
+    return `<section class="hcol"><div class="hhead"><span class="bb">${ic} ${t}</span><span class="pill ${done.length&&w===done.length?'g':''}">${w} sur ${done.length}</span></div>
+    ${L.length?L.map(h=>`<div class="card hist">${h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`}${logo(h.logo,'s')}<div><div class="bb">${esc(h.avis)}</div><small>${esc(fd(h.date,{day:'numeric',month:'short'}))} · ${esc(h.ctx)}</small></div><span class="sc">${esc(h.score||'—')}</span></div>`).join(''):'<p class="empty">Aucun avis pour l\'instant.</p>'}</section>`};
   return `<h2 class="t bb">L'historique <span class="grad">complet</span></h2><p style="color:var(--soft);margin:0 0 8px">Chaque avis reste en ligne, réussi ou raté. Rien n'est supprimé.</p>${perf()}
-  <div class="hgrid">${rows.map(h=>`<div class="card hist">${h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`}${logo(h.logo,'s')}<div><div class="bb">${esc(h.avis)}</div><small>${esc(fd(h.date,{day:'numeric',month:'short'}))} · ${esc(h.ctx)}</small></div><span class="sc">${esc(h.score||'—')}</span></div>`).join('')}</div>`;
+  <div class="hcols">${col('foot','Foot','⚽')}${col('basket','Basket','🏀')}</div>`;
 }
 function cal(){
   const iso=d=>d.toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});
@@ -381,7 +400,7 @@ function route(){
   const r=parts[0]||'';
   document.querySelectorAll('[data-r]').forEach(a=>a.classList.toggle('on',a.dataset.r===(r==='match'?'':r)));
   let html;
-  if(r==='match')html=matchPage(parts[1],parts[2]);
+  if(r==='match')html=matchPage(parts[1],parts[2],parts[3]);
   else if(r==='historique')html=hist();
   else if(r==='calendrier')html=cal();
   else if(r==='flammes')html=scale();
@@ -389,6 +408,7 @@ function route(){
   $('#view').innerHTML=html;
   document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{location.hash=`#/match/${parts[1]}/${b.dataset.tab}`});
   document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{window.__lpaN=+b.dataset.n;const y=scrollY;route();scrollTo(0,y)});
+  document.querySelectorAll('[data-cl]').forEach(b=>b.onclick=()=>{location.hash=`#/match/${parts[1]}/classement${b.dataset.cl==='gen'?'':'/'+b.dataset.cl}`});
   document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{window.__lpaD=b.dataset.d;route()});
   const ds=document.getElementById('dstrip');if(ds){const o=ds.querySelector('.on');if(o)ds.scrollLeft=o.offsetLeft-ds.clientWidth/2+o.clientWidth/2}
   document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{window.__lpaS=b.dataset.s;const y=scrollY;route();scrollTo(0,y)});
