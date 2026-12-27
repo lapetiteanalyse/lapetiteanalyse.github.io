@@ -580,168 +580,498 @@
    },
    "compos": "Les compositions officielles arrivent environ 1 heure avant le coup d'envoi. Reviens vérifier ici.",
    "derniers": {
-    "ext": [
-     {
-      "date": "2026-12-20",
-      "adv": "MUN",
-      "nom": "Man United",
-      "lieu": "dom",
-      "score": "3-2",
-      "res": "V"
-     },
-     {
-      "date": "2026-12-13",
-      "adv": "BOU",
-      "nom": "Bournemouth",
-      "lieu": "dom",
-      "score": "4-1",
-      "res": "V"
-     },
-     {
-      "date": "2026-12-06",
-      "adv": "TOT",
-      "nom": "Tottenham",
-      "lieu": "ext",
-      "score": "1-1",
-      "res": "N"
-     },
-     {
-      "date": "2026-12-02",
-      "adv": "BRE",
-      "nom": "Brentford",
-      "lieu": "ext",
-      "score": "1-1",
-      "res": "N"
-     },
-     {
-      "date": "2026-11-29",
-      "adv": "MCI",
-      "nom": "Man City",
-      "lieu": "dom",
-      "score": "2-2",
-      "res": "N"
-     },
-     {
-      "date": "2026-11-21",
-      "adv": "NEW",
-      "nom": "Newcastle",
-      "lieu": "ext",
-      "score": "2-2",
-      "res": "N"
-     },
-     {
-      "date": "2026-11-07",
-      "adv": "HUL",
-      "nom": "Hull",
-      "lieu": "dom",
-      "score": "1-0",
-      "res": "V"
-     },
-     {
-      "date": "2026-11-01",
-      "adv": "LFC",
-      "nom": "Liverpool",
-      "lieu": "ext",
-      "score": "0-1",
-      "res": "V"
-     },
-     {
-      "date": "2026-10-24",
-      "adv": "EVE",
-      "nom": "Everton",
-      "lieu": "dom",
-      "score": "2-0",
-      "res": "V"
-     },
-     {
-      "date": "2026-10-18",
-      "adv": "NFO",
-      "nom": "Nottingham Forest",
-      "lieu": "ext",
-      "score": "0-1",
-      "res": "V"
-     }
-    ],
     "dom": [
      {
       "date": "2026-12-20",
+      "comp": "Premier League",
       "adv": "SUN",
       "nom": "Sunderland",
       "lieu": "ext",
       "score": "2-2",
-      "res": "N"
+      "res": "N",
+      "note": ""
+     },
+     {
+      "date": "2026-12-16",
+      "comp": "Coupe de la Ligue",
+      "adv": "SUN",
+      "nom": "Sunderland",
+      "lieu": "dom",
+      "score": "1-0",
+      "res": "V",
+      "note": "Quart de finale"
      },
      {
       "date": "2026-12-13",
+      "comp": "Premier League",
       "adv": "MUN",
       "nom": "Man United",
       "lieu": "dom",
       "score": "2-1",
-      "res": "V"
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-10",
+      "comp": "Ligue Europa",
+      "adv": "JAG",
+      "nom": "Jagiellonia",
+      "lieu": "ext",
+      "score": "2-2",
+      "res": "N",
+      "note": ""
      },
      {
       "date": "2026-12-05",
+      "comp": "Premier League",
       "adv": "AVL",
       "nom": "Aston Villa",
       "lieu": "ext",
       "score": "3-3",
-      "res": "N"
+      "res": "N",
+      "note": ""
      },
      {
       "date": "2026-12-02",
+      "comp": "Premier League",
       "adv": "CFC",
       "nom": "Chelsea",
       "lieu": "ext",
       "score": "2-1",
-      "res": "D"
+      "res": "D",
+      "note": ""
      },
      {
       "date": "2026-11-29",
+      "comp": "Premier League",
       "adv": "HUL",
       "nom": "Hull",
       "lieu": "dom",
       "score": "2-3",
-      "res": "D"
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-26",
+      "comp": "Ligue Europa",
+      "adv": "RSO",
+      "nom": "Real Sociedad",
+      "lieu": "dom",
+      "score": "2-1",
+      "res": "V",
+      "note": ""
      },
      {
       "date": "2026-11-21",
+      "comp": "Premier League",
       "adv": "COV",
       "nom": "Coventry",
       "lieu": "ext",
       "score": "3-2",
-      "res": "D"
+      "res": "D",
+      "note": ""
      },
      {
       "date": "2026-11-08",
+      "comp": "Premier League",
       "adv": "LFC",
       "nom": "Liverpool",
       "lieu": "dom",
       "score": "1-3",
-      "res": "D"
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-05",
+      "comp": "Ligue Europa",
+      "adv": "HOF",
+      "nom": "Hoffenheim",
+      "lieu": "dom",
+      "score": "1-1",
+      "res": "N",
+      "note": ""
      },
      {
       "date": "2026-10-31",
+      "comp": "Premier League",
       "adv": "TOT",
       "nom": "Tottenham",
       "lieu": "ext",
       "score": "2-0",
-      "res": "D"
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-28",
+      "comp": "Coupe de la Ligue",
+      "adv": "FUL",
+      "nom": "Fulham",
+      "lieu": "ext",
+      "score": "0-1",
+      "res": "V",
+      "note": "8e de finale"
      },
      {
       "date": "2026-10-25",
+      "comp": "Premier League",
       "adv": "NEW",
       "nom": "Newcastle",
       "lieu": "dom",
       "score": "0-2",
-      "res": "D"
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-22",
+      "comp": "Ligue Europa",
+      "adv": "BJK",
+      "nom": "Beşiktaş",
+      "lieu": "ext",
+      "score": "2-2",
+      "res": "N",
+      "note": ""
      },
      {
       "date": "2026-10-18",
+      "comp": "Premier League",
       "adv": "BRI",
       "nom": "Brighton",
       "lieu": "ext",
       "score": "5-0",
-      "res": "D"
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-15",
+      "comp": "Ligue Europa",
+      "adv": "OL",
+      "nom": "Lyon",
+      "lieu": "ext",
+      "score": "3-2",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-11",
+      "comp": "Premier League",
+      "adv": "NFO",
+      "nom": "Nottingham Forest",
+      "lieu": "dom",
+      "score": "3-1",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-09-20",
+      "comp": "Premier League",
+      "adv": "LEE",
+      "nom": "Leeds",
+      "lieu": "ext",
+      "score": "0-0",
+      "res": "N",
+      "note": ""
+     },
+     {
+      "date": "2026-09-17",
+      "comp": "Ligue Europa",
+      "adv": "LPO",
+      "nom": "Lech Poznań",
+      "lieu": "dom",
+      "score": "4-0",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-09-12",
+      "comp": "Premier League",
+      "adv": "IPS",
+      "nom": "Ipswich",
+      "lieu": "dom",
+      "score": "2-3",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-09-08",
+      "comp": "Coupe de la Ligue",
+      "adv": "MID",
+      "nom": "Middlesbrough",
+      "lieu": "dom",
+      "score": "3-0",
+      "res": "V",
+      "note": "3e tour"
+     },
+     {
+      "date": "2026-09-05",
+      "comp": "Premier League",
+      "adv": "FUL",
+      "nom": "Fulham",
+      "lieu": "ext",
+      "score": "2-3",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-08-28",
+      "comp": "Premier League",
+      "adv": "MCI",
+      "nom": "Man City",
+      "lieu": "dom",
+      "score": "1-4",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-08-22",
+      "comp": "Premier League",
+      "adv": "EVE",
+      "nom": "Everton",
+      "lieu": "ext",
+      "score": "2-0",
+      "res": "D",
+      "note": ""
+     }
+    ],
+    "ext": [
+     {
+      "date": "2026-12-20",
+      "comp": "Premier League",
+      "adv": "MUN",
+      "nom": "Man United",
+      "lieu": "dom",
+      "score": "3-2",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-13",
+      "comp": "Premier League",
+      "adv": "BOU",
+      "nom": "Bournemouth",
+      "lieu": "dom",
+      "score": "4-1",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-09",
+      "comp": "Ligue des champions",
+      "adv": "RMA",
+      "nom": "Real Madrid",
+      "lieu": "dom",
+      "score": "2-4",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-06",
+      "comp": "Premier League",
+      "adv": "TOT",
+      "nom": "Tottenham",
+      "lieu": "ext",
+      "score": "1-1",
+      "res": "N",
+      "note": ""
+     },
+     {
+      "date": "2026-12-02",
+      "comp": "Premier League",
+      "adv": "BRE",
+      "nom": "Brentford",
+      "lieu": "ext",
+      "score": "1-1",
+      "res": "N",
+      "note": ""
+     },
+     {
+      "date": "2026-11-29",
+      "comp": "Premier League",
+      "adv": "MCI",
+      "nom": "Man City",
+      "lieu": "dom",
+      "score": "2-2",
+      "res": "N",
+      "note": ""
+     },
+     {
+      "date": "2026-11-24",
+      "comp": "Ligue des champions",
+      "adv": "BVB",
+      "nom": "Dortmund",
+      "lieu": "dom",
+      "score": "1-1",
+      "res": "N",
+      "note": ""
+     },
+     {
+      "date": "2026-11-21",
+      "comp": "Premier League",
+      "adv": "NEW",
+      "nom": "Newcastle",
+      "lieu": "ext",
+      "score": "2-2",
+      "res": "N",
+      "note": ""
+     },
+     {
+      "date": "2026-11-07",
+      "comp": "Premier League",
+      "adv": "HUL",
+      "nom": "Hull",
+      "lieu": "dom",
+      "score": "1-0",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-04",
+      "comp": "Ligue des champions",
+      "adv": "SLA",
+      "nom": "Slavia Prague",
+      "lieu": "ext",
+      "score": "1-2",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-01",
+      "comp": "Premier League",
+      "adv": "LFC",
+      "nom": "Liverpool",
+      "lieu": "ext",
+      "score": "0-1",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-27",
+      "comp": "Coupe de la Ligue",
+      "adv": "FLE",
+      "nom": "Fleetwood",
+      "lieu": "ext",
+      "score": "1-1",
+      "res": "N",
+      "note": "Éliminé aux tirs au but"
+     },
+     {
+      "date": "2026-10-24",
+      "comp": "Premier League",
+      "adv": "EVE",
+      "nom": "Everton",
+      "lieu": "dom",
+      "score": "2-0",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-21",
+      "comp": "Ligue des champions",
+      "adv": "FCB",
+      "nom": "Bayern Munich",
+      "lieu": "ext",
+      "score": "2-2",
+      "res": "N",
+      "note": ""
+     },
+     {
+      "date": "2026-10-18",
+      "comp": "Premier League",
+      "adv": "NFO",
+      "nom": "Nottingham Forest",
+      "lieu": "ext",
+      "score": "0-1",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-13",
+      "comp": "Ligue des champions",
+      "adv": "LIL",
+      "nom": "Lille",
+      "lieu": "dom",
+      "score": "3-0",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-10",
+      "comp": "Premier League",
+      "adv": "LEE",
+      "nom": "Leeds",
+      "lieu": "dom",
+      "score": "2-1",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-09-19",
+      "comp": "Premier League",
+      "adv": "BRI",
+      "nom": "Brighton",
+      "lieu": "ext",
+      "score": "3-0",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-09-15",
+      "comp": "Coupe de la Ligue",
+      "adv": "IPS",
+      "nom": "Ipswich",
+      "lieu": "ext",
+      "score": "2-4",
+      "res": "V",
+      "note": "3e tour"
+     },
+     {
+      "date": "2026-09-12",
+      "comp": "Premier League",
+      "adv": "SUN",
+      "nom": "Sunderland",
+      "lieu": "ext",
+      "score": "0-2",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-09-09",
+      "comp": "Ligue des champions",
+      "adv": "NAP",
+      "nom": "Napoli",
+      "lieu": "ext",
+      "score": "0-1",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-09-06",
+      "comp": "Premier League",
+      "adv": "CFC",
+      "nom": "Chelsea",
+      "lieu": "dom",
+      "score": "2-1",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-08-31",
+      "comp": "Premier League",
+      "adv": "AVL",
+      "nom": "Aston Villa",
+      "lieu": "ext",
+      "score": "0-1",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-08-21",
+      "comp": "Premier League",
+      "adv": "COV",
+      "nom": "Coventry",
+      "lieu": "dom",
+      "score": "3-0",
+      "res": "V",
+      "note": ""
      }
     ]
    },
