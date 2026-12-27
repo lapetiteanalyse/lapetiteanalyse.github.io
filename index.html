@@ -220,6 +220,12 @@ footer a{color:var(--soft)}
 .bsh{display:flex;flex-direction:column;gap:2px}.bsh .bb{font-size:20px}.bsh .lab{font-size:11px}
 .bmini{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:8px;text-align:center}
 .bmini span{font-size:10px;color:var(--soft);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bmini b{display:block;font:26px/1 "Bebas Neue";color:var(--ink);border-bottom:3px solid var(--c);padding-bottom:3px;margin-bottom:3px}
+.fbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 6px}
+.fsel{position:relative;flex:1 1 auto;min-width:0}
+.fsel select{appearance:none;-webkit-appearance:none;width:100%;border:1px solid var(--line);background:#ffffff0d;color:var(--ink);font:700 13px system-ui;padding:10px 30px 10px 12px;border-radius:12px;cursor:pointer;text-overflow:ellipsis}
+.fsel::after{content:"";position:absolute;right:12px;top:50%;width:7px;height:7px;border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.fsel.act select{background:#2f7bff2e;border-color:#2f7bffaa}
+.fsel select option{background:#0d1430;color:#f2f5ff}
 /* calendrier */
 .dstrip{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 8px;scroll-behavior:smooth}
 .dstrip::-webkit-scrollbar{display:none}
@@ -327,6 +333,7 @@ function avatar(slug,name,col){
   const ini=name.split(' ').map(w=>w[0]).slice(0,2).join('');
   return `<span class="av" style="--c:${col}"><img src="img/${esc(slug)}.png" alt="" onerror="this.remove()"><em>${esc(ini)}</em></span>`;
 }
+function fsel(key,val,opts){return `<label class="fsel ${val!=='all'&&val!==5?'act':''}"><select data-f="${key}">${opts.map(([k,l])=>`<option value="${esc(k)}" ${String(k)===String(val)?'selected':''}>${esc(l)}</option>`).join('')}</select></label>`}
 function qcard(n,q,inner){return `<div class="card q"><div class="qh"><span class="qn">${n}</span><span class="bb">${q}</span></div>${inner}</div>`}
 function ring(p,col,label){const r=34,c=2*Math.PI*r;return `<div class="ring"><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="${r}" stroke="#ffffff14" stroke-width="9" fill="none"/><circle cx="42" cy="42" r="${r}" stroke="${col}" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="${c*p/100} ${c}" transform="rotate(-90 42 42)"/></svg><b>${p}%</b><small>${label}</small></div>`}
 function balls(v){const full=Math.floor(v),half=v-full>=.25;let o='';for(let i=0;i<full;i++)o+='<i class="ball"></i>';if(half)o+='<i class="ball h"></i>';return o}
@@ -362,10 +369,9 @@ function matchPage(id,tab,sub){
     const rows=n===99?all:all.slice(0,n);
     const sc=r=>{const [a,b]=r.score.split('-');return r.lieu==='ext'?b+'-'+a:a+'-'+b};
     const rec=['V','N','D'].map(k=>rows.filter(r=>r.res===k).length);
-    body=`<div class="cols"><div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">Les derniers matchs</span><span class="seg"><button data-n="5" class="${n===5?'on':''}">5</button><button data-n="10" class="${n===10?'on':''}">10</button><button data-n="99" class="${n===99?'on':''}">Tous</button></span></div>
+    body=`<div class="cols"><div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">Les derniers matchs</span></div>
     <div class="teamsw">${['dom','ext'].map(k=>`<button data-s="${k}" class="${k===side?'on':''}">${logo(m[k].ab,'s')}${esc(m[k].court)}</button>`).join('')}</div>
-    <div class="chipsel" style="margin:10px 0 0">${[['all','Tous'],['dom','À domicile'],['ext',"À l'extérieur"]].map(([k,l])=>`<button class="${k===lf?'on':''}" data-l="${k}">${l}</button>`).join('')}</div>
-    <div class="chipsel" style="margin:6px 0 0">${[['all','Toutes compétitions'],...dcomps.map(c=>[c,c])].map(([k,l])=>`<button class="${k===dc?'on':''}" data-dc="${esc(k)}">${esc(l)}</button>`).join('')}</div>
+    <div class="fbar">${fsel('lpaL',lf,[['all','Tous les lieux'],['dom','À domicile'],['ext',"À l'extérieur"]])}${fsel('lpaDC',dc,[['all','Toutes compétitions'],...dcomps.map(c=>[c,c])])}${fsel('lpaN',n,[[5,'5 derniers'],[10,'10 derniers'],[99,'Toute la saison']])}</div>
     <div class="recap"><span class="rb V">${rec[0]}</span> victoires <span class="rb N">${rec[1]}</span> nuls <span class="rb D">${rec[2]}</span> défaites</div>
     <p class="lab" style="margin:2px 0 4px">${n===99?'Les '+rows.length+' matchs de la saison':'Les '+rows.length+' derniers matchs'}${lf==='dom'?' à domicile':lf==='ext'?" à l'extérieur":''}${dc!=='all'?' · '+esc(dc):''}</p>${rows.map(r=>`<div class="lm"><small>${esc(fd(r.date,{day:'numeric',month:'short'}))}</small>${logo(r.adv,'s')}<span class="nm">${esc(r.nom)}<span class="ha">${r.lieu==='dom'?'DOM':'EXT'}</span><em class="cpl">${esc(r.comp||'')}${r.note?' · '+esc(r.note):''}</em></span><b>${esc(sc(r))}</b><span class="rb ${r.res}">${r.res}</span></div>`).join('')}</div>
     <div class="card"><span class="bb" style="font-size:22px">Les meilleurs buteurs</span>${['dom','ext'].map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${m.buteurs[k].map((b,i)=>`<div class="pl">${avatar(b[3],b[0],COLS[m[k].ab])}<div><b>${i+1}. ${esc(b[0])}</b><small>${b[1]} buts en ${b[2]} matchs</small></div><span class="rt">${(b[1]/b[2]).toFixed(2).replace('.',',')}<small>but/match</small></span></div>`).join('')}</div>`).join('')}<p class="lab" style="margin:8px 0 0">${esc(m.buteurs.note)}</p></div>
@@ -391,10 +397,10 @@ function matchPage(id,tab,sub){
     const T=tl(base),TD=tl(base.filter(r=>r[2]===m.dom.ab)),TE=tl(base.filter(r=>r[2]===m.ext.ab));
     const since=base.length?base[base.length-1][0].slice(0,4):'—';
     const sub=(t,lab)=>`<div class="bsub"><div class="bsh"><span class="bb">${lab}</span><span class="lab">${t.m} match${t.m>1?'s':''} · buts ${t.gd}-${t.ge}</span></div><div class="bmini"><span style="--c:${C1}"><b>${t.dom}</b>${esc(m.dom.court)}</span><span style="--c:#5b6585"><b>${t.n}</b>nuls</span><span style="--c:${C2}"><b>${t.ext}</b>${esc(m.ext.court)}</span></div>${bar(t)}</div>`;
-    body=`<div class="chipsel" style="margin:4px 0 0">${[['all','Toutes compétitions'],...comps.map(c=>[c,c])].map(([k,l])=>`<button class="${k===cf?'on':''}" data-c="${esc(k)}">${esc(l)}</button>`).join('')}</div>
+    body=`<div class="fbar" style="margin:14px 0 0">${fsel('lpaH',f,[['all','Tous les lieux'],['dom','Chez '+m.dom.court],['ext','Chez '+m.ext.court]])}${fsel('lpaC',cf,[['all','Toutes compétitions'],...comps.map(c=>[c,c])])}</div>
     <div class="card"><span class="bb" style="font-size:22px">Bilan total · ${cf==='all'?'toutes compétitions':esc(cf)}</span><p class="lab" style="margin:4px 0 0">${T.m} matchs depuis ${since}</p>${tri(T)}${bar(T)}
     <div class="bsplit">${sub(TD,'Chez '+esc(m.dom.court))}${sub(TE,'Chez '+esc(m.ext.court))}</div></div>
-    <div class="subtabs">${[['all','Toutes'],['dom','Chez '+m.dom.court],['ext','Chez '+m.ext.court]].map(([k,l])=>`<button class="${k===f?'on':''}" data-h="${k}">${esc(l)}</button>`).join('')}</div>
+
     <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><span class="bb" style="font-size:22px">${L.length} confrontation${L.length>1?'s':''} depuis ${L.length?esc(L[L.length-1][0].slice(0,4)):'—'}</span>
     <div class="recap" style="margin:0">${esc(m.ext.court)} <span class="rb V">${t.ext}</span> nuls <span class="rb N">${t.n}</span> ${esc(m.dom.court)} <span class="rb D">${t.dom}</span></div></div>
     ${L.map(r=>{const d=new Date(r[0]+'T12:00');return `<div class="hx"><div class="hd"><b>${d.getDate()}</b><span>${esc(d.toLocaleDateString('fr-FR',{month:'short'}).replace('.',''))}</span><em>${d.getFullYear()}</em></div>
@@ -467,6 +473,7 @@ function route(){
   document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{location.hash=`#/match/${parts[1]}/${b.dataset.tab}`});
   document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{window.__lpaN=+b.dataset.n;const y=scrollY;route();scrollTo(0,y)});
   document.querySelectorAll('[data-cl]').forEach(b=>b.onclick=()=>{location.hash=`#/match/${parts[1]}/classement${b.dataset.cl==='gen'?'':'/'+b.dataset.cl}`});
+  document.querySelectorAll('select[data-f]').forEach(el=>el.onchange=()=>{const v=el.value;window['__'+el.dataset.f]=el.dataset.f==='lpaN'?+v:v;const y=scrollY;route();scrollTo(0,y)});
   document.querySelectorAll('[data-dc]').forEach(b=>b.onclick=()=>{window.__lpaDC=b.dataset.dc;const y=scrollY;route();scrollTo(0,y)});
   document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{window.__lpaL=b.dataset.l;const y=scrollY;route();scrollTo(0,y)});
   document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{window.__lpaC=b.dataset.c;const y=scrollY;route();scrollTo(0,y)});
