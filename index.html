@@ -140,6 +140,41 @@ a.more{display:block;text-align:center;color:var(--bl2);font-weight:700;padding:
 .bil small{color:var(--soft);font-size:12px}
 .fullrk .rkrow{grid-template-columns:26px 30px minmax(0,1fr) 22px 22px 22px 46px;gap:6px}
 .fullrk .rkrow i{font:17px "Bebas Neue";font-style:normal;color:var(--soft);text-align:center}
+.subtabs button{padding:10px 4px;font-size:13px}
+.sec{font-size:28px;margin:22px 2px 4px}
+.q .qh{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.q .qh .bb{font-size:24px}
+.qn{width:30px;height:30px;border-radius:50%;background:var(--bl);display:grid;place-items:center;font:800 14px system-ui;flex:none}
+.win{display:flex;align-items:center;gap:12px}.win b{font-size:30px;display:block}.win small{color:var(--ok);font-weight:700}
+.av{position:relative;width:52px;height:52px;border-radius:50%;flex:none;overflow:hidden;background:radial-gradient(circle at 50% 35%,var(--c),#0b1230);border:2px solid #ffffff22;display:grid;place-items:center}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;z-index:1}
+.av em{font:20px "Bebas Neue";font-style:normal;color:#fff}
+.pl{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.pl:first-child{border-top:0}
+.pl b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl small{color:var(--soft);font-size:12px;display:flex;align-items:center;gap:6px}
+.lg.xs{width:18px;height:18px;padding:2px}
+.rt{font:26px "Bebas Neue";color:var(--bl2);text-align:right;line-height:1}.rt small{display:block;font:600 10px system-ui;color:var(--soft)}
+.rings{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center}
+.ring{position:relative}.ring svg{width:84px;height:84px;display:block;margin:0 auto}
+.ring b{position:absolute;top:28px;left:0;right:0;font:24px "Bebas Neue"}
+.ring small{display:block;color:var(--soft);font-size:11px;margin-top:4px}
+.hint{color:var(--soft);font-size:13px;margin:10px 0 0}.hint b{color:var(--ink)}
+.big{display:flex;align-items:baseline;gap:10px}.big b{font-size:64px;color:var(--bl2)}.big span{color:var(--soft);font-weight:600}
+.dist{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-items:end;height:130px;margin-top:6px;text-align:center}
+.dist i{display:block;margin:0 auto 4px;width:70%;background:linear-gradient(180deg,var(--bl2),var(--bl));border-radius:8px 8px 3px 3px}
+.dist b{font:20px "Bebas Neue";display:block}.dist small{color:var(--soft);font-size:11px}
+.pe{display:grid;grid-template-columns:30px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.pe:first-of-type{border-top:0}.pe b{display:block}.pe small{color:var(--soft);font-size:12px}
+.balls{display:flex;gap:3px}
+.ball{width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#cfd6ea);box-shadow:inset -2px -2px 0 #0002}
+.ball.h{background:linear-gradient(90deg,#e8ecf8 50%,#ffffff22 50%)}
+.recap{display:flex;align-items:center;gap:6px;flex-wrap:wrap;color:var(--soft);font-size:13px;margin:8px 0 4px}
+.recap .rb{width:24px;height:24px;font-size:12px}
+.sq{margin-top:12px}.sqh{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.nx{display:grid;grid-template-columns:44px 30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.nx .dt{text-align:center;background:#ffffff0d;border-radius:10px;padding:4px 0}.nx .dt b{display:block;font:20px/1 "Bebas Neue"}.nx .dt small{font-size:10px;color:var(--soft)}
+.nx .nm{font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nx>small{color:var(--soft);font-size:13px}
 footer{color:var(--soft);font-size:12px;text-align:center;padding:24px 0 10px}
 footer a{color:var(--soft)}
 </style>
@@ -193,49 +228,74 @@ function home(){
   ${perf()}
   <div class="card"><div class="bb" style="font-size:24px">L'avis bonus</div><p style="color:var(--soft);margin:6px 0 0">Un deuxième match analysé chaque jour, uniquement ici. <b style="color:var(--ink)">Lancement le 28 décembre.</b></p></div>`;
 }
+function avatar(slug,name,col){
+  const ini=name.split(' ').map(w=>w[0]).slice(0,2).join('');
+  return `<span class="av" style="--c:${col}"><img src="img/${esc(slug)}.png" alt="" onerror="this.remove()"><em>${esc(ini)}</em></span>`;
+}
+function qcard(n,q,inner){return `<div class="card q"><div class="qh"><span class="qn">${n}</span><span class="bb">${q}</span></div>${inner}</div>`}
+function ring(p,col,label){const r=34,c=2*Math.PI*r;return `<div class="ring"><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="${r}" stroke="#ffffff14" stroke-width="9" fill="none"/><circle cx="42" cy="42" r="${r}" stroke="${col}" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="${c*p/100} ${c}" transform="rotate(-90 42 42)"/></svg><b>${p}%</b><small>${label}</small></div>`}
+function balls(v){const full=Math.floor(v),half=v-full>=.25;let o='';for(let i=0;i<full;i++)o+='<i class="ball"></i>';if(half)o+='<i class="ball h"></i>';return o}
 function matchPage(id,tab){
   const m=D.matchs[id];if(!m)return '<p class="empty">Match introuvable.</p>';
-  tab=tab||'details';
-  const T=[['details','Détails'],['stats','Stats'],['compos','Compos']];
+  tab=tab||'essentiel';
+  const T=[['essentiel',"L'essentiel"],['stats','Stats'],['h2h','Face-à-face'],['compos','Compos']];
+  const C1=COLS[m.dom.ab],C2=COLS[m.ext.ab];
   let body='';
-  if(tab==='details'){
-    const p=m.proba;
+  if(tab==='essentiel'){
+    const p=m.proba,Q=m.questions;
+    const fav=p.ext>p.dom?m.ext:m.dom;
     body=`<div class="card"><span class="pill">Mon avis</span><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px"><span class="bb" style="font-size:32px">${esc(m.avis)}</span>${flames(m.flammes)}</div>
     <p class="lab" style="margin:6px 0 0;color:${FCOL[m.flammes-1]}">${m.flammes} flammes sur 5 · ${FLAB[m.flammes-1][0]}</p></div>
-    <div class="card"><span class="bb" style="font-size:22px">Le match en chiffres</span>${m.cles.map(k=>`<div class="key"><b>${esc(k.titre)}</b><span>${esc(k.detail)}</span></div>`).join('')}</div>
-    <div class="card"><span class="bb" style="font-size:22px">Les probabilités</span><div class="prob"><i style="width:${p.dom}%;background:${COLS[m.dom.ab]}">${Math.round(p.dom)}%</i><i style="width:${p.nul}%;background:#5b6585">${Math.round(p.nul)}%</i><i style="width:${p.ext}%;background:${COLS[m.ext.ab]}">${Math.round(p.ext)}%</i></div><div class="plab"><span>${esc(m.dom.court)}</span><span>Nul</span><span>${esc(m.ext.court)}</span></div></div>
-    <div class="card"><span class="bb" style="font-size:22px">La forme · 5 derniers matchs</span>${[['dom',m.dom],['ext',m.ext]].map(([k,t])=>`<div class="frow">${logo(t.ab,'s')}${m.forme[k].map(r=>`<div class="fr ${r[0]}"><b>${esc(r[1])}</b><small>${esc(r[2])}</small></div>`).join('')}</div>`).join('')}
-    <p class="lab" style="margin:4px 0 0">Du plus récent au plus ancien · V victoire · N nul · D défaite</p></div>
-    <div class="card"><span class="bb" style="font-size:22px">L'homme à suivre</span><div class="hero"><div><div class="lab">${esc(D.matchs[id][m.homme.club===m.dom.ab?'dom':'ext'].nom)}</div><div class="bb" style="font-size:36px;margin-top:4px">${esc(m.homme.nom)}</div><p style="color:#d5dcf0;margin:8px 0 0">${esc(m.homme.texte)}</p><div class="chips">${m.homme.chiffres.map(c=>`<span><b>${esc(c[0])}</b>${esc(c[1])}</span>`).join('')}</div></div>${m.homme.photo?`<img src="${esc(m.homme.photo)}" alt="${esc(m.homme.nom)}">`:`<div style="display:grid;place-items:center">${logo(m.homme.club,'xl')}</div>`}</div></div>`;
+    <h3 class="sec bb">Le match en 5 questions</h3>
+    ${qcard(1,'Qui va gagner ?',`<div class="win">${logo(fav.ab)}<div><b class="bb">${esc(fav.nom)}</b><small>favori à ${Math.round(Math.max(p.dom,p.ext))} %</small></div></div>
+      <div class="prob"><i style="width:${p.dom}%;background:${C1}">${Math.round(p.dom)}%</i><i style="width:${p.nul}%;background:#5b6585">${Math.round(p.nul)}%</i><i style="width:${p.ext}%;background:${C2}">${Math.round(p.ext)}%</i></div><div class="plab"><span>${esc(m.dom.court)}</span><span>Nul</span><span>${esc(m.ext.court)}</span></div>`)}
+    ${qcard(2,'Qui va marquer ?',`<div class="who">${['ext','dom'].map(k=>m.buteurs[k].slice(0,2).map(b=>`<div class="pl">${avatar(b[3],b[0],COLS[m[k].ab])}<div><b>${esc(b[0])}</b><small>${logo(m[k].ab,'xs')} ${b[1]} buts en ${b[2]} matchs</small></div><span class="rt">${(b[1]/b[2]).toFixed(2).replace('.',',')}<small>but/match</small></span></div>`).join('')).join('')}</div>`)}
+    ${qcard(3,'Les deux équipes vont marquer ?',`<div class="rings">${ring(Q.marquer.dom,C1,esc(m.dom.court)+' marque')}${ring(Q.btts.estim,'#2fd27a','les deux marquent')}${ring(Q.marquer.ext,C2,esc(m.ext.court)+' marque')}</div>
+      <p class="hint">Sur leurs 10 derniers matchs, les deux équipes ont marqué <b>${Q.btts.hist_dom[0]} fois sur 10</b> pour ${esc(m.dom.court)} et <b>${Q.btts.hist_ext[0]} fois sur 10</b> pour ${esc(m.ext.court)}.</p>`)}
+    ${qcard(4,'Combien de buts en tout ?',`<div class="big"><b class="bb">${String(Q.total.estim).replace('.',',')}</b><span>buts attendus</span></div>
+      <div class="dist">${Q.total.repartition.map(r=>`<div><i style="height:${r[1]*2}px"></i><b>${r[1]}%</b><small>${r[0]} but${r[0]==='0-1'?'':'s'}</small></div>`).join('')}</div>
+      <p class="hint">${esc(m.dom.court)} : ${String(Q.total.moy_dom).replace('.',',')} buts par match en moyenne (3 buts ou plus ${Q.total.plus3_dom[0]} fois sur 10). ${esc(m.ext.court)} : ${String(Q.total.moy_ext).replace('.',',')} (${Q.total.plus3_ext[0]} fois sur 10).</p>`)}
+    ${qcard(5,'Combien de buts par équipe ?',['dom','ext'].map(k=>`<div class="pe">${logo(m[k].ab,'s')}<div><b>${esc(m[k].court)}</b><small>${esc(Q.equipe[k+'_detail'])}</small></div><span class="balls">${balls(Q.equipe[k])}</span><b class="bb" style="font-size:30px">${String(Q.equipe[k]).replace('.',',')}</b></div>`).join(''))}
+    <p class="hint" style="margin:4px 4px 16px">${esc(Q.methode)}</p>
+    <div class="card"><span class="bb" style="font-size:22px">L'homme à suivre</span><div class="hero"><div><div class="lab">${esc(m[m.homme.club===m.dom.ab?'dom':'ext'].nom)}</div><div class="bb" style="font-size:36px;margin-top:4px">${esc(m.homme.nom)}</div><p style="color:#d5dcf0;margin:8px 0 0">${esc(m.homme.texte)}</p><div class="chips">${m.homme.chiffres.map(c=>`<span><b>${esc(c[0])}</b>${esc(c[1])}</span>`).join('')}</div></div>${m.homme.photo?`<img src="${esc(m.homme.photo)}" alt="${esc(m.homme.nom)}">`:''}</div></div>
+    ${next(m)}`;
   }else if(tab==='stats'){
-    const s=m.stats10,g=m.grille,h=m.h2h;
+    const s=m.stats10,g=m.grille;
     const n=window.__lpaN||5, side=window.__lpaS||'dom', team=m[side];
     const rows=m.derniers[side].slice(0,n);
     const sc=r=>{const [a,b]=r.score.split('-');return r.lieu==='ext'?b+'-'+a:a+'-'+b};
-    const rec=['V','N','D'].map(k=>m.derniers[side].slice(0,n).filter(r=>r.res===k).length);
+    const rec=['V','N','D'].map(k=>rows.filter(r=>r.res===k).length);
     body=`<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">Les derniers matchs</span><span class="seg"><button data-n="5" class="${n===5?'on':''}">5</button><button data-n="10" class="${n===10?'on':''}">10</button></span></div>
     <div class="teamsw">${['dom','ext'].map(k=>`<button data-s="${k}" class="${k===side?'on':''}">${logo(m[k].ab,'s')}${esc(m[k].court)}</button>`).join('')}</div>
-    <p class="lab" style="margin:6px 0">${esc(team.nom)} · ${rec[0]} V · ${rec[1]} N · ${rec[2]} D</p>
+    <div class="recap"><span class="rb V">${rec[0]}</span> victoires <span class="rb N">${rec[1]}</span> nuls <span class="rb D">${rec[2]}</span> défaites</div>
     ${rows.map(r=>`<div class="lm"><small>${esc(fd(r.date,{day:'numeric',month:'short'}))}</small>${logo(r.adv,'s')}<span class="nm">${esc(r.nom)}<span class="ha">${r.lieu==='dom'?'DOM':'EXT'}</span></span><b>${esc(sc(r))}</b><span class="rb ${r.res}">${r.res}</span></div>`).join('')}</div>
-    <div class="card"><span class="bb" style="font-size:22px">Les meilleurs buteurs</span><div class="scor">${['dom','ext'].map(k=>`<div class="col"><div style="display:flex;align-items:center;gap:8px;margin-bottom:4px">${logo(m[k].ab,'s')}<b style="font:18px 'Bebas Neue'">${esc(m[k].court)}</b></div>${m.buteurs[k].map((p,i)=>`<div class="r"><i>${i+1}</i><span>${esc(p[0])}<small style="display:block;color:var(--soft);font-weight:500;font-size:12px">${p[1]} buts en ${p[2]} matchs · ${(p[1]/p[2]).toFixed(2).replace('.',',')} par match</small></span><b>${p[1]}</b></div>`).join('')}</div>`).join('')}</div><p class="lab" style="margin:8px 0 0">${esc(m.buteurs.note)}</p></div>
-    <div class="card"><span class="bb" style="font-size:22px">${esc(s.titre)}</span><div class="cmp" style="border-top:0">${logo(m.dom.ab,'s')}<span></span>${logo(m.ext.ab,'s')}</div>${s.lignes.map(l=>`<div class="cmp"><b>${l[1]}</b><div><div class="lab">${esc(l[0])}</div><div class="bar"><i style="flex:${l[1]||.001};background:${COLS[m.dom.ab]}"></i><i style="flex:${l[2]||.001};background:${COLS[m.ext.ab]}"></i></div></div><b>${l[2]}</b></div>`).join('')}</div>
+    <div class="card"><span class="bb" style="font-size:22px">Les meilleurs buteurs</span>${['dom','ext'].map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${m.buteurs[k].map((b,i)=>`<div class="pl">${avatar(b[3],b[0],COLS[m[k].ab])}<div><b>${i+1}. ${esc(b[0])}</b><small>${b[1]} buts en ${b[2]} matchs</small></div><span class="rt">${(b[1]/b[2]).toFixed(2).replace('.',',')}<small>but/match</small></span></div>`).join('')}</div>`).join('')}<p class="lab" style="margin:8px 0 0">${esc(m.buteurs.note)}</p></div>
+    <div class="card"><span class="bb" style="font-size:22px">${esc(s.titre)}</span><div class="cmp" style="border-top:0">${logo(m.dom.ab,'s')}<span></span>${logo(m.ext.ab,'s')}</div>${s.lignes.map(l=>`<div class="cmp"><b>${l[1]}</b><div><div class="lab">${esc(l[0])}</div><div class="bar"><i style="flex:${l[1]||.001};background:${C1}"></i><i style="flex:${l[2]||.001};background:${C2}"></i></div></div><b>${l[2]}</b></div>`).join('')}</div>
     <div class="card"><span class="bb" style="font-size:22px">Le classement · ${esc(m.competition)}</span>${m.classement.map(r=>r.length<2?'<div class="lab" style="text-align:center">…</div>':`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span>${esc(r[2])}</span><b>${r[3]} pts</b></div>`).join('')}<a class="more" href="#/match/${esc(id)}/classement">Voir tout le classement →</a></div>
-    <div class="card"><span class="bb" style="font-size:22px">Les confrontations</span>${h.lignes.map(l=>`<div class="cmp">${logo(m.dom.ab,'s')}<div><div class="lab">${esc(l[0])}</div><b>${esc(l[1])}</b></div>${logo(m.ext.ab,'s')}</div>`).join('')}<p style="color:var(--soft);margin:8px 0 0;font-size:13px">${esc(h.note)}</p><a class="more" href="#/match/${esc(id)}/h2h">Voir toutes les confrontations →</a></div>
-    <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">${esc(g.titre)}</span><span class="bb" style="font-size:30px;color:var(--ok)">${esc(g.resume)}</span></div><div class="grid10">${g.valeurs.map(v=>`<span class="${v?'':'z'}">${v}</span>`).join('')}</div><p class="lab" style="margin:8px 0 0">Buts marqués, du plus ancien au plus récent</p></div>`;
+    <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">${esc(g.titre)}</span><span class="bb" style="font-size:30px;color:var(--ok)">${esc(g.resume)}</span></div><div class="grid10">${g.valeurs.map(v=>`<span class="${v?'':'z'}">${v}</span>`).join('')}</div><p class="lab" style="margin:8px 0 0">Buts marqués, du plus ancien au plus récent</p></div>
+    ${next(m)}`;
+  }else if(tab==='h2h'){
+    const h=m.h2h,b=h.bilan_pl;
+    const comps={};h.tous.forEach(r=>{(comps[r[1]]=comps[r[1]]||[]).push(r)});
+    const tally=L=>{let w={dom:0,ext:0,n:0};L.forEach(r=>{const[x,y]=r[3].split('-').map(Number);if(x===y)w.n++;else{const win=x>y?r[2]:r[4];w[win===m.dom.ab?'dom':'ext']++}});return w};
+    body=`<div class="card"><span class="bb" style="font-size:22px">Premier League · bilan total</span><p class="lab" style="margin:4px 0 0">${b.matchs} matchs depuis 1992</p><div class="bil"><div>${logo(m.dom.ab,'s')}<b>${b.dom}</b><small>victoires ${esc(m.dom.court)}</small></div><div><b style="margin-top:30px">${b.nul}</b><small>nuls</small></div><div>${logo(m.ext.ab,'s')}<b>${b.ext}</b><small>victoires ${esc(m.ext.court)}</small></div></div>
+    <div class="prob" style="margin-top:12px"><i style="width:${b.dom/b.matchs*100}%;background:${C1}"></i><i style="width:${b.nul/b.matchs*100}%;background:#5b6585"></i><i style="width:${b.ext/b.matchs*100}%;background:${C2}"></i></div></div>
+    ${Object.entries(comps).map(([c,L])=>{const t=tally(L);return `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:22px">${esc(c)}</span><span class="lab">${L.length} match${L.length>1?'s':''} récent${L.length>1?'s':''}</span></div>
+      <div class="recap">${esc(m.ext.court)} <span class="rb V">${t.ext}</span> · nuls <span class="rb N">${t.n}</span> · ${esc(m.dom.court)} <span class="rb D">${t.dom}</span></div>
+      ${L.map(r=>`<div class="h2hrow">${logo(r[2],'s')}<span style="font-size:13px;font-weight:600">${esc(r[2]===m.dom.ab?m.dom.court:m.ext.court)}</span><b>${esc(r[3])}</b><span style="font-size:13px;font-weight:600">${esc(r[4]===m.dom.ab?m.dom.court:m.ext.court)}</span>${logo(r[4],'s')}<div class="meta">${esc(fd(r[0],{day:'numeric',month:'long',year:'numeric'}))}${r[5]?' · '+esc(r[5]):''}</div></div>`).join('')}</div>`}).join('')}
+    <p class="hint">${esc(h.note)}</p>`;
   }else if(tab==='classement'){
     return `<a class="back" href="#/match/${esc(id)}/stats">← Retour au match</a><h2 class="t bb">Classement · <span class="grad">${esc(m.competition)}</span></h2>
     <div class="card fullrk"><div class="rkrow" style="color:var(--soft);font-size:11px;font-weight:800"><span>#</span><span></span><span>CLUB</span><i>V</i><i>N</i><i>D</i><span style="text-align:right">PTS</span></div>
     ${m.classement_complet.map(r=>`<div class="rkrow ${(r[1]===m.dom.ab||r[1]===m.ext.ab)?'hl':''}"><span class="n">${r[0]}</span>${logo(r[1],'s')}<span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(r[2])}</span><i>${r[3]}</i><i>${r[4]}</i><i>${r[5]}</i><b style="text-align:right">${r[6]}</b></div>`).join('')}</div>`;
-  }else if(tab==='h2h'){
-    const h=m.h2h,b=h.bilan_pl;
-    return `<a class="back" href="#/match/${esc(id)}/stats">← Retour au match</a><h2 class="t bb">Les <span class="grad">confrontations</span></h2>
-    <div class="card"><span class="bb" style="font-size:22px">En Premier League · ${b.matchs} matchs</span><div class="bil"><div>${logo(m.dom.ab,'s')}<b>${b.dom}</b><small>victoires ${esc(m.dom.court)}</small></div><div><b style="margin-top:30px">${b.nul}</b><small>nuls</small></div><div>${logo(m.ext.ab,'s')}<b>${b.ext}</b><small>victoires ${esc(m.ext.court)}</small></div></div></div>
-    <div class="card"><span class="bb" style="font-size:22px">Les 10 derniers face-à-face</span>${h.tous.map(r=>`<div class="h2hrow">${logo(r[2],'s')}<span style="font-size:13px;font-weight:600">${esc(r[2]===m.dom.ab?m.dom.court:m.ext.court)}</span><b>${esc(r[3])}</b><span style="font-size:13px;font-weight:600">${esc(r[4]===m.dom.ab?m.dom.court:m.ext.court)}</span>${logo(r[4],'s')}<div class="meta">${esc(fd(r[0],{day:'numeric',month:'long',year:'numeric'}))} · ${esc(r[1])}${r[5]?' · '+esc(r[5]):''}</div></div>`).join('')}<p style="color:var(--soft);margin:8px 0 0;font-size:13px">${esc(h.note)}</p></div>`;
   }else{
     body=`<div class="card empty"><span class="bb">Compos à venir</span>${esc(m.compos)}</div>`;
   }
   return `${card(id,m).replace('class="mc"','class="mc" style="pointer-events:none"').replace('<a ','<div ').replace(/<\/a>$/,'</div>')}
   <div class="subtabs" role="tablist">${T.map(([k,l])=>`<button role="tab" aria-selected="${k===tab}" class="${k===tab?'on':''}" data-tab="${k}">${l}</button>`).join('')}</div>${body}`;
+}
+function next(m){
+  return `<div class="card"><span class="bb" style="font-size:22px">Les 2 prochains matchs</span>${['dom','ext'].map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${m.a_venir[k].map(r=>`<div class="nx"><div class="dt"><b>${esc(fd(r[0],{day:'numeric'}))}</b><small>${esc(fd(r[0],{month:'short'}))}</small></div>${logo(r[2],'s')}<span class="nm">${r[4]==='dom'?'contre':'à'} ${esc(r[3])}<span class="ha">${r[4]==='dom'?'DOM':'EXT'}</span></span><small>${esc(r[1])}</small></div>`).join('')}</div>`).join('')}</div>`;
 }
 function hist(){
   const rows=D.historique.slice().reverse();
