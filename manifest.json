@@ -1,1 +1,1 @@
-{"name":"La Petite Analyse","short_name":"Petite Analyse","start_url":"./","display":"standalone","background_color":"#060a18","theme_color":"#060a18","icons":[{"src":"img/favicon.png","sizes":"128x128","type":"image/png"}]}
+{"name":"La Petite Analyse","short_name":"Petite Analyse","start_url":"./","display":"standalone","background_color":"#060a18","theme_color":"#060a18","icons":[{"src":"img/favicon.png","sizes":"512x512","type":"image/png"},{"src":"img/apple-touch-icon.png","sizes":"180x180","type":"image/png"}]}
