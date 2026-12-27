@@ -328,7 +328,7 @@ function perf(){
   const done=D.historique.filter(h=>h.ok!==null),n=done.length,w=done.filter(h=>h.ok).length;
   let c=0;for(let i=n-1;i>=0&&done[i].ok;i--)c++;
   const sp=k=>{const t=done.filter(h=>h.sport===k);return t.length?t.filter(h=>h.ok).length+'/'+t.length:'—'};
-  return `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:24px">Nos perfs</span><span class="pill g">Série ${c} sur ${c}</span></div>
+  return `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="bb" style="font-size:24px">Nos perfs</span><span class="pill g">${c>=3?`Série de ${c}`:`${w} sur ${n}`}</span></div>
   <div class="kpis" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div class="kpi ok"><b>${n?Math.round(w/n*100):0}%</b><small>réussite</small></div><div class="kpi"><b>${n}</b><small>avis</small></div><div class="kpi"><b>${sp('foot')}</b><small>⚽ foot</small></div><div class="kpi"><b>${sp('basket')}</b><small>🏀 basket</small></div></div>
   <div class="dots">${D.historique.map(h=>h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`).join('')}</div></div>`;
 }
