@@ -3218,21 +3218,14 @@
    "date": "2026-12-28",
    "pub": "video",
    "feuille": 1,
-   "nf": 3,
+   "nf": 2,
    "bonus": false
   },
   "feuille-2026-12-28-2": {
    "date": "2026-12-28",
    "pub": "video",
    "feuille": 2,
-   "nf": 3,
-   "bonus": false
-  },
-  "feuille-2026-12-28-3": {
-   "date": "2026-12-28",
-   "pub": "video",
-   "feuille": 3,
-   "nf": 3,
+   "nf": 2,
    "bonus": false
   },
   "bonus-2026-12-28": {
