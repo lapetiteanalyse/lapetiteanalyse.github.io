@@ -369,7 +369,7 @@ function home(){
 }
 function avatar(slug,name,col){
   const ini=name.split(' ').map(w=>w[0]).slice(0,2).join('');
-  return `<span class="av" style="--c:${col}"><img src="img/${esc(slug)}.png" alt="" onerror="this.remove()"><em>${esc(ini)}</em></span>`;
+  return `<span class="av" style="--c:${col}"><img src="img/${esc(slug)}.png" alt="" onload="this.nextElementSibling.style.display='none'" onerror="this.remove()"><em>${esc(ini)}</em></span>`;
 }
 function fsel(key,val,opts,def){if(def===undefined)def=opts[0][0];return `<label class="fsel ${String(val)!==String(def)?'act':''}"><select data-f="${key}">${opts.map(([k,l])=>`<option value="${esc(k)}" ${String(k)===String(val)?'selected':''}>${esc(l)}</option>`).join('')}</select></label>`}
 function qcard(n,q,inner){return `<div class="card q"><div class="qh"><span class="qn">${n}</span><span class="bb">${q}</span></div>${inner}</div>`}
