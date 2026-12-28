@@ -4182,7 +4182,7 @@
     "note": "Points par match en saison régulière NBA (source ESPN, au 27 décembre)"
    },
    "h2h": {
-    "note": "Depuis la saison 2012-2013 : 70 matchs, 37 victoires de Boston et 33 de Cleveland, playoffs compris. En saison régulière, Boston mène 29-20 et a gagné les 3 derniers face-à-face.",
+    "note": "Depuis la saison 2012-2013 : 70 matchs, 37 victoires de Boston et 33 de Cleveland, playoffs compris. En saison régulière (NBA Cup comprise), Boston mène 29-20 et a gagné les 3 derniers face-à-face.",
     "tous": [
      [
       "2026-03-08",
@@ -4234,11 +4234,11 @@
      ],
      [
       "2024-11-19",
-      "NBA",
+      "NBA Cup",
       "BOS",
       "120-117",
       "CLE",
-      ""
+      "Phase de groupes"
      ],
      [
       "2024-05-15",
