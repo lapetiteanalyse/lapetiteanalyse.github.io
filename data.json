@@ -3215,18 +3215,2185 @@
    "compos": "Les cinq de départ sont annoncés environ 30 minutes avant le coup d'envoi."
   },
   "feuille-2026-12-28-1": {
+   "sport": "basket",
+   "competition": "NBA",
    "date": "2026-12-28",
-   "pub": "video",
+   "heure": "Nuit · 2h",
+   "heure_note": "dans la nuit de lundi à mardi",
+   "lieu": "TD Garden",
+   "dom": {
+    "ab": "BOS",
+    "nom": "Boston Celtics",
+    "court": "Boston",
+    "rang": "1er Est",
+    "vnd": "23-8"
+   },
+   "ext": {
+    "ab": "CLE",
+    "nom": "Cleveland Cavaliers",
+    "court": "Cleveland",
+    "rang": "8e Est",
+    "vnd": "15-17"
+   },
+   "avis": "Victoire de Boston",
+   "flammes": 4,
+   "proba": {
+    "dom": 78.6,
+    "ext": 21.4
+   },
+   "basket": {
+    "pts": {
+     "dom": [
+      113.8,
+      104.5
+     ],
+     "ext": [
+      115.2,
+      116.6
+     ]
+    },
+    "lieu": {
+     "dom": [
+      118.7,
+      105.6
+     ],
+     "ext": [
+      114.0,
+      118.2
+     ]
+    },
+    "attendu": {
+     "dom": 118,
+     "ext": 110,
+     "total": 228
+    },
+    "leaders": [
+     [
+      "Jayson Tatum",
+      "BOS",
+      27.8,
+      "tatum"
+     ],
+     [
+      "Donovan Mitchell",
+      "CLE",
+      25.0,
+      "dmitchell"
+     ]
+    ],
+    "absents": {
+     "dom": [
+      [
+       "Amari Williams",
+       "Dents",
+       "Incertain"
+      ]
+     ],
+     "ext": [
+      [
+       "Jaylon Tyson",
+       "Cheville",
+       "Absent"
+      ],
+      [
+       "Nae'Qwan Tomlin",
+       "Dos",
+       "Absent"
+      ]
+     ]
+    },
+    "derniers": {
+     "dom": [
+      [
+       "2026-12-25",
+       "MIA",
+       "Miami",
+       "dom",
+       "131-85",
+       "V"
+      ],
+      [
+       "2026-12-24",
+       "POR",
+       "Portland",
+       "dom",
+       "107-104",
+       "V"
+      ]
+     ],
+     "ext": [
+      [
+       "2026-12-24",
+       "WAS",
+       "Washington",
+       "ext",
+       "112-125",
+       "V"
+      ]
+     ]
+    },
+    "methode": "Points attendus : moyenne entre l'attaque de chaque équipe (à domicile pour Boston, à l'extérieur pour Cleveland) et la défense adverse. Probabilité issue d'un modèle statistique public.",
+    "rec_lieu": {
+     "dom": [
+      13,
+      2
+     ],
+     "ext": [
+      5,
+      9
+     ]
+    }
+   },
+   "classement_complet": [
+    [
+     1,
+     "BOS",
+     "Boston",
+     23,
+     8
+    ],
+    [
+     2,
+     "PHI",
+     "Philadelphie",
+     21,
+     11
+    ],
+    [
+     3,
+     "MIA",
+     "Miami",
+     20,
+     12
+    ],
+    [
+     4,
+     "DET",
+     "Detroit",
+     19,
+     13
+    ],
+    [
+     5,
+     "ATL",
+     "Atlanta",
+     18,
+     13
+    ],
+    [
+     6,
+     "ORL",
+     "Orlando",
+     17,
+     14
+    ],
+    [
+     7,
+     "NYK",
+     "New York",
+     16,
+     16
+    ],
+    [
+     8,
+     "CLE",
+     "Cleveland",
+     15,
+     17
+    ],
+    [
+     9,
+     "IND",
+     "Indiana",
+     14,
+     18
+    ],
+    [
+     10,
+     "CHI",
+     "Chicago",
+     13,
+     18
+    ],
+    [
+     11,
+     "CHA",
+     "Charlotte",
+     13,
+     18
+    ],
+    [
+     12,
+     "TOR",
+     "Toronto",
+     12,
+     19
+    ],
+    [
+     13,
+     "BKN",
+     "Brooklyn",
+     12,
+     20
+    ],
+    [
+     14,
+     "WAS",
+     "Washington",
+     12,
+     21
+    ],
+    [
+     15,
+     "MIL",
+     "Milwaukee",
+     5,
+     28
+    ]
+   ],
+   "homme": {
+    "nom": "Jayson Tatum",
+    "club": "BOS",
+    "photo": "img/tatum.png",
+    "texte": "Meilleur marqueur de Boston cette saison.",
+    "chiffres": [
+     [
+      "27,8",
+      "points par match"
+     ],
+     [
+      "28",
+      "matchs joués"
+     ]
+    ]
+   },
+   "compos": "Les cinq de départ sont annoncés environ 30 minutes avant le coup d'envoi.",
+   "derniers": {
+    "dom": [
+     {
+      "date": "2026-12-25",
+      "comp": "NBA",
+      "adv": "MIA",
+      "nom": "Miami",
+      "lieu": "dom",
+      "score": "131-85",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-23",
+      "comp": "NBA",
+      "adv": "POR",
+      "nom": "Portland",
+      "lieu": "dom",
+      "score": "107-104",
+      "res": "V",
+      "note": "Prolongation"
+     },
+     {
+      "date": "2026-12-20",
+      "comp": "NBA",
+      "adv": "DET",
+      "nom": "Detroit",
+      "lieu": "dom",
+      "score": "118-115",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-18",
+      "comp": "NBA",
+      "adv": "UTA",
+      "nom": "Utah",
+      "lieu": "dom",
+      "score": "144-129",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-16",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "dom",
+      "score": "119-114",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-14",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "dom",
+      "score": "134-103",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-13",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "ext",
+      "score": "105-115",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-11",
+      "comp": "Coupe NBA · finale",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "neu",
+      "score": "94-84",
+      "res": "V",
+      "note": "Titre remporté · Indianapolis"
+     },
+     {
+      "date": "2026-12-08",
+      "comp": "Coupe NBA · demie",
+      "adv": "ATL",
+      "nom": "Atlanta",
+      "lieu": "ext",
+      "score": "97-111",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-05",
+      "comp": "Coupe NBA · quart",
+      "adv": "DET",
+      "nom": "Detroit",
+      "lieu": "ext",
+      "score": "103-117",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-02",
+      "comp": "NBA",
+      "adv": "CHA",
+      "nom": "Charlotte",
+      "lieu": "dom",
+      "score": "105-99",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-30",
+      "comp": "NBA",
+      "adv": "DAL",
+      "nom": "Dallas",
+      "lieu": "ext",
+      "score": "101-125",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-29",
+      "comp": "NBA",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "ext",
+      "score": "126-105",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-27",
+      "comp": "Coupe NBA",
+      "adv": "ATL",
+      "nom": "Atlanta",
+      "lieu": "dom",
+      "score": "86-87",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-24",
+      "comp": "Coupe NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "ext",
+      "score": "116-131",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-22",
+      "comp": "NBA",
+      "adv": "GSW",
+      "nom": "Golden State",
+      "lieu": "ext",
+      "score": "88-87",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-21",
+      "comp": "NBA",
+      "adv": "SAC",
+      "nom": "Sacramento",
+      "lieu": "ext",
+      "score": "97-96",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-18",
+      "comp": "NBA",
+      "adv": "DEN",
+      "nom": "Denver",
+      "lieu": "ext",
+      "score": "105-101",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-16",
+      "comp": "NBA",
+      "adv": "ORL",
+      "nom": "Orlando",
+      "lieu": "dom",
+      "score": "105-115",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-15",
+      "comp": "NBA",
+      "adv": "DAL",
+      "nom": "Dallas",
+      "lieu": "dom",
+      "score": "131-94",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-11",
+      "comp": "NBA",
+      "adv": "TOR",
+      "nom": "Toronto",
+      "lieu": "ext",
+      "score": "93-98",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-10",
+      "comp": "NBA",
+      "adv": "PHI",
+      "nom": "Philadelphie",
+      "lieu": "ext",
+      "score": "101-123",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-08",
+      "comp": "NBA",
+      "adv": "MIL",
+      "nom": "Milwaukee",
+      "lieu": "ext",
+      "score": "97-117",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-06",
+      "comp": "Coupe NBA",
+      "adv": "CHA",
+      "nom": "Charlotte",
+      "lieu": "ext",
+      "score": "80-119",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-04",
+      "comp": "NBA",
+      "adv": "MIL",
+      "nom": "Milwaukee",
+      "lieu": "dom",
+      "score": "109-102",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-02",
+      "comp": "NBA",
+      "adv": "HOU",
+      "nom": "Houston",
+      "lieu": "ext",
+      "score": "109-93",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-01",
+      "comp": "NBA",
+      "adv": "ORL",
+      "nom": "Orlando",
+      "lieu": "ext",
+      "score": "97-108",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-30",
+      "comp": "Coupe NBA",
+      "adv": "CHI",
+      "nom": "Chicago",
+      "lieu": "dom",
+      "score": "125-111",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-27",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "dom",
+      "score": "125-124",
+      "res": "V",
+      "note": "Prolongation"
+     },
+     {
+      "date": "2026-10-26",
+      "comp": "NBA",
+      "adv": "CHI",
+      "nom": "Chicago",
+      "lieu": "dom",
+      "score": "134-99",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-23",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "dom",
+      "score": "107-103",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-20",
+      "comp": "NBA",
+      "adv": "DET",
+      "nom": "Detroit",
+      "lieu": "ext",
+      "score": "121-113",
+      "res": "D",
+      "note": ""
+     }
+    ],
+    "ext": [
+     {
+      "date": "2026-12-27",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "dom",
+      "score": "123-104",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-23",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "ext",
+      "score": "112-125",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-21",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "dom",
+      "score": "107-100",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-20",
+      "comp": "NBA",
+      "adv": "UTA",
+      "nom": "Utah",
+      "lieu": "dom",
+      "score": "119-115",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-18",
+      "comp": "NBA",
+      "adv": "DET",
+      "nom": "Detroit",
+      "lieu": "ext",
+      "score": "118-109",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-16",
+      "comp": "NBA",
+      "adv": "ORL",
+      "nom": "Orlando",
+      "lieu": "ext",
+      "score": "112-130",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-15",
+      "comp": "NBA",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "dom",
+      "score": "113-117",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-12",
+      "comp": "NBA",
+      "adv": "GSW",
+      "nom": "Golden State",
+      "lieu": "dom",
+      "score": "106-116",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-10",
+      "comp": "NBA",
+      "adv": "MIA",
+      "nom": "Miami",
+      "lieu": "ext",
+      "score": "139-89",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-06",
+      "comp": "NBA",
+      "adv": "ORL",
+      "nom": "Orlando",
+      "lieu": "dom",
+      "score": "105-118",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-03",
+      "comp": "NBA",
+      "adv": "CHI",
+      "nom": "Chicago",
+      "lieu": "ext",
+      "score": "104-116",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-01",
+      "comp": "NBA",
+      "adv": "IND",
+      "nom": "Indiana",
+      "lieu": "dom",
+      "score": "107-124",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-29",
+      "comp": "NBA",
+      "adv": "MIA",
+      "nom": "Miami",
+      "lieu": "dom",
+      "score": "119-124",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-25",
+      "comp": "Coupe NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "ext",
+      "score": "121-102",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-23",
+      "comp": "NBA",
+      "adv": "CHI",
+      "nom": "Chicago",
+      "lieu": "ext",
+      "score": "122-108",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-20",
+      "comp": "Coupe NBA",
+      "adv": "IND",
+      "nom": "Indiana",
+      "lieu": "dom",
+      "score": "128-119",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-18",
+      "comp": "NBA",
+      "adv": "MEM",
+      "nom": "Memphis",
+      "lieu": "dom",
+      "score": "121-124",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-16",
+      "comp": "NBA",
+      "adv": "CHI",
+      "nom": "Chicago",
+      "lieu": "dom",
+      "score": "126-115",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-14",
+      "comp": "NBA",
+      "adv": "DAL",
+      "nom": "Dallas",
+      "lieu": "dom",
+      "score": "127-117",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-13",
+      "comp": "Coupe NBA",
+      "adv": "MIA",
+      "nom": "Miami",
+      "lieu": "ext",
+      "score": "133-121",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-11",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "ext",
+      "score": "107-115",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-09",
+      "comp": "NBA",
+      "adv": "CHA",
+      "nom": "Charlotte",
+      "lieu": "ext",
+      "score": "124-112",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-07",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "dom",
+      "score": "97-109",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-06",
+      "comp": "Coupe NBA",
+      "adv": "PHI",
+      "nom": "Philadelphie",
+      "lieu": "dom",
+      "score": "119-95",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-04",
+      "comp": "NBA",
+      "adv": "OKC",
+      "nom": "Oklahoma City",
+      "lieu": "ext",
+      "score": "124-116",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-02",
+      "comp": "NBA",
+      "adv": "OKC",
+      "nom": "Oklahoma City",
+      "lieu": "dom",
+      "score": "112-117",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-31",
+      "comp": "NBA",
+      "adv": "MIL",
+      "nom": "Milwaukee",
+      "lieu": "ext",
+      "score": "111-136",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-29",
+      "comp": "NBA",
+      "adv": "ATL",
+      "nom": "Atlanta",
+      "lieu": "ext",
+      "score": "114-111",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-28",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "dom",
+      "score": "121-111",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-26",
+      "comp": "NBA",
+      "adv": "MIN",
+      "nom": "Minnesota",
+      "lieu": "dom",
+      "score": "127-125",
+      "res": "V",
+      "note": "Prolongation"
+     },
+     {
+      "date": "2026-10-24",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "dom",
+      "score": "125-121",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-22",
+      "comp": "NBA",
+      "adv": "PHI",
+      "nom": "Philadelphie",
+      "lieu": "ext",
+      "score": "114-106",
+      "res": "D",
+      "note": ""
+     }
+    ]
+   },
+   "buteurs": {
+    "dom": [
+     [
+      "Jayson Tatum",
+      27.8,
+      28,
+      "tatum",
+      29.2,
+      13,
+      26.5,
+      15
+     ],
+     [
+      "Paul George",
+      18.5,
+      25,
+      "george",
+      17.3,
+      14,
+      20.0,
+      11
+     ],
+     [
+      "Derrick White",
+      13.9,
+      29,
+      "white",
+      14.8,
+      14,
+      13.0,
+      15
+     ]
+    ],
+    "ext": [
+     [
+      "Donovan Mitchell",
+      25.0,
+      30,
+      "dmitchell",
+      26.8,
+      16,
+      22.9,
+      14
+     ],
+     [
+      "James Harden",
+      19.2,
+      29,
+      "harden",
+      18.0,
+      15,
+      20.6,
+      14
+     ],
+     [
+      "Evan Mobley",
+      16.4,
+      20,
+      "mobley",
+      18.4,
+      10,
+      14.3,
+      10
+     ]
+    ],
+    "note": "Points par match en saison régulière NBA (source ESPN, au 27 décembre)"
+   },
+   "h2h": {
+    "note": "Boston a gagné 7 des 10 derniers face-à-face en saison régulière, dont les 3 derniers.",
+    "tous": [
+     [
+      "2026-03-08",
+      "NBA",
+      "CLE",
+      "98-109",
+      "BOS",
+      ""
+     ],
+     [
+      "2025-11-30",
+      "NBA",
+      "CLE",
+      "115-117",
+      "BOS",
+      ""
+     ],
+     [
+      "2025-10-29",
+      "NBA",
+      "BOS",
+      "125-105",
+      "CLE",
+      ""
+     ],
+     [
+      "2025-02-04",
+      "NBA",
+      "CLE",
+      "105-112",
+      "BOS",
+      ""
+     ]
+    ]
+   },
+   "conf": "Est",
    "feuille": 1,
    "nf": 2,
    "bonus": false
   },
   "feuille-2026-12-28-2": {
+   "sport": "basket",
+   "competition": "NBA",
    "date": "2026-12-28",
-   "pub": "video",
+   "heure": "Nuit · 1h30",
+   "heure_note": "dans la nuit de lundi à mardi",
+   "lieu": "Scotiabank Arena",
+   "dom": {
+    "ab": "TOR",
+    "nom": "Toronto Raptors",
+    "court": "Toronto",
+    "rang": "12e Est",
+    "vnd": "12-19"
+   },
+   "ext": {
+    "ab": "NOP",
+    "nom": "New Orleans Pelicans",
+    "court": "New Orleans",
+    "rang": "13e Ouest",
+    "vnd": "8-25"
+   },
+   "avis": "Victoire de Toronto",
+   "flammes": 3,
+   "basket": {
+    "pts": {
+     "dom": [
+      110.4,
+      111.8
+     ],
+     "ext": [
+      112.3,
+      118.5
+     ]
+    },
+    "lieu": {
+     "dom": [
+      111.2,
+      107.3
+     ],
+     "ext": [
+      113.4,
+      120.6
+     ]
+    },
+    "rec_lieu": {
+     "dom": [
+      7,
+      8
+     ],
+     "ext": [
+      4,
+      10
+     ]
+    },
+    "attendu": {
+     "dom": 116,
+     "ext": 110,
+     "total": 226
+    },
+    "leaders": [
+     [
+      "Scottie Barnes",
+      "TOR",
+      28.1,
+      "barnes"
+     ],
+     [
+      "Zion Williamson",
+      "NOP",
+      22.7,
+      "zion"
+     ]
+    ],
+    "absents": {
+     "dom": [
+      [
+       "Kawhi Leonard",
+       "",
+       "Absent"
+      ],
+      [
+       "Trayce Jackson-Davis",
+       "",
+       "Absent"
+      ],
+      [
+       "Collin Murray-Boyles",
+       "",
+       "Incertain"
+      ]
+     ],
+     "ext": [
+      [
+       "Bennedict Mathurin",
+       "",
+       "Absent"
+      ],
+      [
+       "Karlo Matković",
+       "",
+       "Absent"
+      ]
+     ]
+    },
+    "methode": "Points attendus : moyenne entre l'attaque de chaque équipe (à domicile pour Toronto, à l'extérieur pour New Orleans) et la défense adverse.",
+    "derniers": {
+     "dom": [],
+     "ext": []
+    }
+   },
+   "buteurs": {
+    "dom": [
+     [
+      "Scottie Barnes",
+      28.1,
+      20,
+      "barnes",
+      31.7,
+      10,
+      24.4,
+      10
+     ],
+     [
+      "RJ Barrett",
+      19.7,
+      22,
+      "barrett",
+      17.3,
+      10,
+      21.7,
+      12
+     ],
+     [
+      "Immanuel Quickley",
+      17.8,
+      28,
+      "quickley",
+      17.3,
+      14,
+      18.3,
+      14
+     ]
+    ],
+    "ext": [
+     [
+      "Zion Williamson",
+      22.7,
+      29,
+      "zion",
+      21.1,
+      18,
+      25.3,
+      11
+     ],
+     [
+      "Jalen Green",
+      14.0,
+      30,
+      "green",
+      13.3,
+      17,
+      14.8,
+      13
+     ]
+    ],
+    "note": "Points par match en saison régulière NBA (source ESPN, au 27 décembre)"
+   },
+   "h2h": {
+    "note": "Premier duel de la saison entre les deux équipes.",
+    "tous": []
+   },
+   "classements": [
+    [
+     "Est",
+     [
+      [
+       1,
+       "BOS",
+       "Boston",
+       23,
+       8
+      ],
+      [
+       2,
+       "PHI",
+       "Philadelphie",
+       21,
+       11
+      ],
+      [
+       3,
+       "MIA",
+       "Miami",
+       20,
+       12
+      ],
+      [
+       4,
+       "DET",
+       "Detroit",
+       19,
+       13
+      ],
+      [
+       5,
+       "ATL",
+       "Atlanta",
+       18,
+       13
+      ],
+      [
+       6,
+       "ORL",
+       "Orlando",
+       17,
+       14
+      ],
+      [
+       7,
+       "NYK",
+       "New York",
+       16,
+       16
+      ],
+      [
+       8,
+       "CLE",
+       "Cleveland",
+       15,
+       17
+      ],
+      [
+       9,
+       "IND",
+       "Indiana",
+       14,
+       18
+      ],
+      [
+       10,
+       "CHI",
+       "Chicago",
+       13,
+       18
+      ],
+      [
+       11,
+       "CHA",
+       "Charlotte",
+       13,
+       18
+      ],
+      [
+       12,
+       "TOR",
+       "Toronto",
+       12,
+       19
+      ],
+      [
+       13,
+       "BKN",
+       "Brooklyn",
+       12,
+       20
+      ],
+      [
+       14,
+       "WAS",
+       "Washington",
+       12,
+       21
+      ],
+      [
+       15,
+       "MIL",
+       "Milwaukee",
+       5,
+       28
+      ]
+     ]
+    ],
+    [
+     "Ouest",
+     [
+      [
+       1,
+       "SAS",
+       "San Antonio",
+       28,
+       6
+      ],
+      [
+       2,
+       "LAL",
+       "LA Lakers",
+       24,
+       8
+      ],
+      [
+       3,
+       "HOU",
+       "Houston",
+       22,
+       9
+      ],
+      [
+       4,
+       "MEM",
+       "Memphis",
+       22,
+       12
+      ],
+      [
+       5,
+       "MIN",
+       "Minnesota",
+       21,
+       12
+      ],
+      [
+       6,
+       "DAL",
+       "Dallas",
+       19,
+       11
+      ],
+      [
+       7,
+       "DEN",
+       "Denver",
+       18,
+       12
+      ],
+      [
+       8,
+       "OKC",
+       "Oklahoma City",
+       18,
+       14
+      ],
+      [
+       9,
+       "POR",
+       "Portland",
+       17,
+       15
+      ],
+      [
+       10,
+       "GSW",
+       "Golden State",
+       16,
+       16
+      ],
+      [
+       11,
+       "PHX",
+       "Phoenix",
+       15,
+       16
+      ],
+      [
+       12,
+       "UTA",
+       "Utah",
+       9,
+       24
+      ],
+      [
+       13,
+       "NOP",
+       "New Orleans",
+       8,
+       25
+      ],
+      [
+       14,
+       "LAC",
+       "LA Clippers",
+       6,
+       25
+      ],
+      [
+       15,
+       "SAC",
+       "Sacramento",
+       4,
+       26
+      ]
+     ]
+    ]
+   ],
+   "classement_complet": [
+    [
+     1,
+     "BOS",
+     "Boston",
+     23,
+     8
+    ],
+    [
+     2,
+     "PHI",
+     "Philadelphie",
+     21,
+     11
+    ],
+    [
+     3,
+     "MIA",
+     "Miami",
+     20,
+     12
+    ],
+    [
+     4,
+     "DET",
+     "Detroit",
+     19,
+     13
+    ],
+    [
+     5,
+     "ATL",
+     "Atlanta",
+     18,
+     13
+    ],
+    [
+     6,
+     "ORL",
+     "Orlando",
+     17,
+     14
+    ],
+    [
+     7,
+     "NYK",
+     "New York",
+     16,
+     16
+    ],
+    [
+     8,
+     "CLE",
+     "Cleveland",
+     15,
+     17
+    ],
+    [
+     9,
+     "IND",
+     "Indiana",
+     14,
+     18
+    ],
+    [
+     10,
+     "CHI",
+     "Chicago",
+     13,
+     18
+    ],
+    [
+     11,
+     "CHA",
+     "Charlotte",
+     13,
+     18
+    ],
+    [
+     12,
+     "TOR",
+     "Toronto",
+     12,
+     19
+    ],
+    [
+     13,
+     "BKN",
+     "Brooklyn",
+     12,
+     20
+    ],
+    [
+     14,
+     "WAS",
+     "Washington",
+     12,
+     21
+    ],
+    [
+     15,
+     "MIL",
+     "Milwaukee",
+     5,
+     28
+    ]
+   ],
+   "conf": "Est",
+   "homme": {
+    "nom": "Scottie Barnes",
+    "club": "TOR",
+    "photo": "img/barnes.png",
+    "texte": "Meilleur marqueur de Toronto, encore plus fort à domicile cette saison.",
+    "chiffres": [
+     [
+      "31,7",
+      "points par match à domicile"
+     ],
+     [
+      "10",
+      "matchs à domicile"
+     ]
+    ]
+   },
+   "compos": "Les cinq de départ sont annoncés environ 30 minutes avant le coup d'envoi.",
+   "derniers": {
+    "dom": [
+     {
+      "date": "2026-12-26",
+      "comp": "NBA",
+      "adv": "ORL",
+      "nom": "Orlando",
+      "lieu": "ext",
+      "score": "94-84",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-23",
+      "comp": "NBA",
+      "adv": "MEM",
+      "nom": "Memphis",
+      "lieu": "ext",
+      "score": "141-104",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-22",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "ext",
+      "score": "109-102",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-20",
+      "comp": "NBA",
+      "adv": "HOU",
+      "nom": "Houston",
+      "lieu": "dom",
+      "score": "108-106",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-18",
+      "comp": "NBA",
+      "adv": "GSW",
+      "nom": "Golden State",
+      "lieu": "dom",
+      "score": "115-112",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-16",
+      "comp": "NBA",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "dom",
+      "score": "93-106",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-14",
+      "comp": "NBA",
+      "adv": "CHA",
+      "nom": "Charlotte",
+      "lieu": "ext",
+      "score": "110-99",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-13",
+      "comp": "NBA",
+      "adv": "OKC",
+      "nom": "Oklahoma City",
+      "lieu": "ext",
+      "score": "116-110",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-10",
+      "comp": "NBA",
+      "adv": "MIL",
+      "nom": "Milwaukee",
+      "lieu": "ext",
+      "score": "119-130",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-07",
+      "comp": "NBA",
+      "adv": "CHA",
+      "nom": "Charlotte",
+      "lieu": "dom",
+      "score": "117-111",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-02",
+      "comp": "NBA",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "ext",
+      "score": "120-109",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-01",
+      "comp": "NBA",
+      "adv": "HOU",
+      "nom": "Houston",
+      "lieu": "ext",
+      "score": "119-114",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-29",
+      "comp": "NBA",
+      "adv": "DEN",
+      "nom": "Denver",
+      "lieu": "dom",
+      "score": "118-105",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-27",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "dom",
+      "score": "124-100",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-23",
+      "comp": "NBA",
+      "adv": "MIL",
+      "nom": "Milwaukee",
+      "lieu": "dom",
+      "score": "111-116",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-20",
+      "comp": "NBA",
+      "adv": "DET",
+      "nom": "Detroit",
+      "lieu": "ext",
+      "score": "102-105",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-18",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "dom",
+      "score": "99-103",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-17",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "dom",
+      "score": "102-111",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-15",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "dom",
+      "score": "108-112",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-12",
+      "comp": "NBA",
+      "adv": "PHI",
+      "nom": "Philadelphie",
+      "lieu": "ext",
+      "score": "123-112",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-11",
+      "comp": "NBA",
+      "adv": "BOS",
+      "nom": "Boston",
+      "lieu": "dom",
+      "score": "93-98",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-09",
+      "comp": "NBA",
+      "adv": "MEM",
+      "nom": "Memphis",
+      "lieu": "dom",
+      "score": "102-118",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-06",
+      "comp": "NBA",
+      "adv": "MIL",
+      "nom": "Milwaukee",
+      "lieu": "ext",
+      "score": "107-121",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-04",
+      "comp": "NBA",
+      "adv": "DEN",
+      "nom": "Denver",
+      "lieu": "ext",
+      "score": "128-109",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-02",
+      "comp": "NBA",
+      "adv": "LAC",
+      "nom": "LA Clippers",
+      "lieu": "ext",
+      "score": "118-125",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-01",
+      "comp": "NBA",
+      "adv": "LAL",
+      "nom": "LA Lakers",
+      "lieu": "ext",
+      "score": "131-125",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-30",
+      "comp": "NBA",
+      "adv": "ORL",
+      "nom": "Orlando",
+      "lieu": "dom",
+      "score": "114-121",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-28",
+      "comp": "NBA",
+      "adv": "ORL",
+      "nom": "Orlando",
+      "lieu": "dom",
+      "score": "129-99",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-25",
+      "comp": "NBA",
+      "adv": "MIN",
+      "nom": "Minnesota",
+      "lieu": "ext",
+      "score": "117-94",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-23",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "ext",
+      "score": "102-112",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-21",
+      "comp": "NBA",
+      "adv": "CHI",
+      "nom": "Chicago",
+      "lieu": "dom",
+      "score": "135-92",
+      "res": "V",
+      "note": ""
+     }
+    ],
+    "ext": [
+     {
+      "date": "2026-12-26",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "ext",
+      "score": "113-110",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-23",
+      "comp": "NBA",
+      "adv": "OKC",
+      "nom": "Oklahoma City",
+      "lieu": "dom",
+      "score": "98-108",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-21",
+      "comp": "NBA",
+      "adv": "MEM",
+      "nom": "Memphis",
+      "lieu": "dom",
+      "score": "90-102",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-20",
+      "comp": "NBA",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "dom",
+      "score": "96-109",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-18",
+      "comp": "NBA",
+      "adv": "SAC",
+      "nom": "Sacramento",
+      "lieu": "dom",
+      "score": "112-123",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-16",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "dom",
+      "score": "113-114",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-14",
+      "comp": "NBA",
+      "adv": "LAL",
+      "nom": "LA Lakers",
+      "lieu": "ext",
+      "score": "111-103",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-13",
+      "comp": "NBA",
+      "adv": "SAC",
+      "nom": "Sacramento",
+      "lieu": "ext",
+      "score": "110-122",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-10",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "ext",
+      "score": "121-116",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-07",
+      "comp": "NBA",
+      "adv": "GSW",
+      "nom": "Golden State",
+      "lieu": "dom",
+      "score": "119-120",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-02",
+      "comp": "NBA",
+      "adv": "LAL",
+      "nom": "LA Lakers",
+      "lieu": "dom",
+      "score": "123-129",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-30",
+      "comp": "NBA",
+      "adv": "SAC",
+      "nom": "Sacramento",
+      "lieu": "ext",
+      "score": "105-113",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-29",
+      "comp": "NBA",
+      "adv": "POR",
+      "nom": "Portland",
+      "lieu": "ext",
+      "score": "112-109",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-27",
+      "comp": "NBA",
+      "adv": "LAC",
+      "nom": "LA Clippers",
+      "lieu": "ext",
+      "score": "104-105",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-23",
+      "comp": "NBA",
+      "adv": "PHX",
+      "nom": "Phoenix",
+      "lieu": "dom",
+      "score": "119-123",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-21",
+      "comp": "NBA",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "ext",
+      "score": "114-91",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-20",
+      "comp": "NBA",
+      "adv": "OKC",
+      "nom": "Oklahoma City",
+      "lieu": "ext",
+      "score": "126-120",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-18",
+      "comp": "NBA",
+      "adv": "DET",
+      "nom": "Detroit",
+      "lieu": "dom",
+      "score": "109-122",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-16",
+      "comp": "NBA",
+      "adv": "GSW",
+      "nom": "Golden State",
+      "lieu": "dom",
+      "score": "115-94",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-14",
+      "comp": "NBA",
+      "adv": "DEN",
+      "nom": "Denver",
+      "lieu": "dom",
+      "score": "108-116",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-13",
+      "comp": "NBA",
+      "adv": "MEM",
+      "nom": "Memphis",
+      "lieu": "dom",
+      "score": "111-142",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-11",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "dom",
+      "score": "111-145",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-09",
+      "comp": "NBA",
+      "adv": "GSW",
+      "nom": "Golden State",
+      "lieu": "ext",
+      "score": "138-87",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-08",
+      "comp": "NBA",
+      "adv": "LAC",
+      "nom": "LA Clippers",
+      "lieu": "ext",
+      "score": "139-123",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-06",
+      "comp": "NBA",
+      "adv": "MIN",
+      "nom": "Minnesota",
+      "lieu": "dom",
+      "score": "109-115",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-04",
+      "comp": "NBA",
+      "adv": "UTA",
+      "nom": "Utah",
+      "lieu": "dom",
+      "score": "120-113",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-02",
+      "comp": "NBA",
+      "adv": "MEM",
+      "nom": "Memphis",
+      "lieu": "ext",
+      "score": "134-135",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-31",
+      "comp": "NBA",
+      "adv": "ATL",
+      "nom": "Atlanta",
+      "lieu": "dom",
+      "score": "121-99",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-29",
+      "comp": "NBA",
+      "adv": "SAC",
+      "nom": "Sacramento",
+      "lieu": "dom",
+      "score": "132-120",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-28",
+      "comp": "NBA",
+      "adv": "DEN",
+      "nom": "Denver",
+      "lieu": "dom",
+      "score": "91-104",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-24",
+      "comp": "NBA",
+      "adv": "DEN",
+      "nom": "Denver",
+      "lieu": "ext",
+      "score": "141-135",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-23",
+      "comp": "NBA",
+      "adv": "UTA",
+      "nom": "Utah",
+      "lieu": "ext",
+      "score": "120-119",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-21",
+      "comp": "NBA",
+      "adv": "IND",
+      "nom": "Indiana",
+      "lieu": "dom",
+      "score": "120-123",
+      "res": "D",
+      "note": ""
+     }
+    ]
+   },
    "feuille": 2,
    "nf": 2,
-   "bonus": false
+   "bonus": false,
+   "proba": {
+    "dom": 62.8,
+    "ext": 37.2
+   }
   },
   "bonus-2026-12-28": {
    "date": "2026-12-28",
