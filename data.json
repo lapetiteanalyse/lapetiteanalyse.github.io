@@ -6905,13 +6905,13 @@
      [
       "Darius Acuff Jr.",
       "SAC",
-      24.6,
+      25.0,
       "acuff"
      ],
      [
       "Tyrese Maxey",
       "PHI",
-      24.2,
+      24.7,
       "maxey"
      ]
     ],
@@ -8852,14 +8852,14 @@
     "nom": "Tyrese Maxey",
     "club": "PHI",
     "photo": "img/maxey.png",
-    "texte": "Meilleur marqueur de Philadelphie, présent sur les 30 matchs de la saison.",
+    "texte": "Meilleur marqueur de Philadelphie cette saison, 23,4 points par match à l'extérieur.",
     "chiffres": [
      [
-      "24,2",
+      "24,7",
       "points par match"
      ],
      [
-      "30",
+      "31",
       "matchs joués"
      ]
     ]
