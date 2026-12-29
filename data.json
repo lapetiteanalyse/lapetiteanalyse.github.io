@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "aujourdhui": "cry-ars-2026-12-27",
  "historique": [
   {
@@ -73,6 +73,24 @@
    "ctx": "Chez Crystal Palace · Premier League",
    "score": "1-1",
    "ok": false
+  },
+  {
+   "date": "2026-12-28",
+   "sport": "basket",
+   "avis": "Victoire de Boston",
+   "logo": "BOS",
+   "ctx": "Contre Cleveland · NBA",
+   "score": "134-120",
+   "ok": true
+  },
+  {
+   "date": "2026-12-28",
+   "sport": "basket",
+   "avis": "Victoire de Toronto",
+   "logo": "TOR",
+   "ctx": "Contre New Orleans · NBA",
+   "score": "108-95",
+   "ok": true
   }
  ],
  "matchs": {
@@ -6855,6 +6873,15 @@
    "ctx": "Contre Oklahoma City · NBA",
    "score": "102-119",
    "ok": false
+  },
+  {
+   "date": "2026-12-28",
+   "sport": "foot",
+   "avis": "Victoire de Porto et au moins 2 buts",
+   "logo": "POR",
+   "ctx": "Contre Nacional · Liga Portugal",
+   "score": "3-1",
+   "ok": true
   }
  ]
 }
