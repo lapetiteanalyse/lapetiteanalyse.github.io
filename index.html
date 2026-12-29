@@ -454,17 +454,19 @@ function matchPage(id,tab,sub){
     const h=m.h2h,b=h.bilan_pl;
     const f=window.__lpaH||'all';
     const cf=window.__lpaC||'all', comps=[...new Set(h.tous.map(r=>r[1]))];
-    const L=h.tous.filter(r=>(f==='all'||(f==='dom'?r[2]===m.dom.ab:r[2]===m.ext.ab))&&(cf==='all'||r[1]===cf));
+    const yf=String(window.__lpaY||'all'), years=[...new Set(h.tous.map(r=>r[0].slice(0,4)))].sort().reverse();
+    const yok=r=>yf==='all'||(yf[0]==='='?r[0].slice(0,4)===yf.slice(1):r[0].slice(0,4)>=yf);
+    const L=h.tous.filter(r=>(f==='all'||(f==='dom'?r[2]===m.dom.ab:r[2]===m.ext.ab))&&(cf==='all'||r[1]===cf)&&yok(r));
     let t={dom:0,ext:0,n:0};L.forEach(r=>{const[x,y]=r[3].split('-').map(Number);if(x===y)t.n++;else{const win=x>y?r[2]:r[4];t[win===m.dom.ab?'dom':'ext']++}});
     const short=ab=>ab===m.dom.ab?m.dom.court:m.ext.court;
-    const base=h.tous.filter(r=>cf==='all'||r[1]===cf);
+    const base=h.tous.filter(r=>(cf==='all'||r[1]===cf)&&yok(r));
     const tl=L2=>{const t={dom:0,ext:0,n:0,gd:0,ge:0};L2.forEach(r=>{const[x,y]=r[3].split('-').map(Number);const dg=r[2]===m.dom.ab?x:y,eg=r[2]===m.dom.ab?y:x;t.gd+=dg;t.ge+=eg;if(x===y)t.n++;else t[(x>y?r[2]:r[4])===m.dom.ab?'dom':'ext']++});t.m=L2.length;return t};
     const bar=t=>t.m?`<div class="prob" style="margin-top:10px;height:12px"><i style="width:${t.dom/t.m*100}%;background:${C1}"></i><i style="width:${t.n/t.m*100}%;background:#5b6585"></i><i style="width:${t.ext/t.m*100}%;background:${C2}"></i></div>`:'';
     const tri=t=>`<div class="bil"${m.sport==='basket'?' style="grid-template-columns:1fr 1fr"':''}><div>${logo(m.dom.ab,'s')}<b>${t.dom}</b><small>victoires ${esc(m.dom.court)}</small></div>${m.sport==='basket'?'':`<div><b style="margin-top:30px">${t.n}</b><small>nuls</small></div>`}<div>${logo(m.ext.ab,'s')}<b>${t.ext}</b><small>victoires ${esc(m.ext.court)}</small></div></div>`;
     const T=tl(base),TD=tl(base.filter(r=>r[2]===m.dom.ab)),TE=tl(base.filter(r=>r[2]===m.ext.ab));
     const since=base.length?base[base.length-1][0].slice(0,4):'—';
     const sub=(t,lab)=>`<div class="bsub"><div class="bsh"><span class="bb">${lab}</span><span class="lab">${t.m} match${t.m>1?'s':''} · ${m.sport==='basket'?'points':'buts'} ${t.gd}-${t.ge}</span></div><div class="bmini"><span style="--c:${C1}"><b>${t.dom}</b>${esc(m.dom.court)}</span>${m.sport==='basket'?'':`<span style="--c:#5b6585"><b>${t.n}</b>nuls</span>`}<span style="--c:${C2}"><b>${t.ext}</b>${esc(m.ext.court)}</span></div>${bar(t)}</div>`;
-    body=`<div class="fbar" style="margin:14px 0 0">${fsel('lpaH',f,[['all','Tous les lieux'],['dom','Chez '+m.dom.court],['ext','Chez '+m.ext.court]])}${fsel('lpaC',cf,[['all','Toutes compétitions'],...comps.map(c=>[c,c])])}</div>
+    body=`<div class="fbar" style="margin:14px 0 0">${fsel('lpaH',f,[['all','Tous les lieux'],['dom','Chez '+m.dom.court],['ext','Chez '+m.ext.court]])}${fsel('lpaC',cf,[['all','Toutes compétitions'],...comps.map(c=>[c,c])])}${fsel('lpaY',yf,[['all','Toutes les années'],...years.slice(0,-1).map(y=>[y,'Depuis '+y]),...years.map(y=>['='+y,'En '+y+' seulement'])])}</div>
     <div class="card"><span class="bb" style="font-size:22px">Bilan total · ${cf==='all'?'toutes compétitions':esc(cf)}</span><p class="lab" style="margin:4px 0 0">${T.m} matchs depuis ${since}</p>${tri(T)}${bar(T)}
     <div class="bsplit">${sub(TD,'Chez '+esc(m.dom.court))}${sub(TE,'Chez '+esc(m.ext.court))}</div></div>
 
