@@ -292,6 +292,7 @@ footer a{color:var(--soft)}
 .cscore{display:flex;justify-content:center;align-items:center;gap:18px;margin:10px 0}.cscore b{font-size:48px}
 .fhead{grid-column:1/-1;margin:18px 0 10px}.fhead .bb{font-size:30px}.fhead p{color:var(--soft);margin:2px 0 0;font-size:15px}
 .ftag{display:inline-block;background:#2f7bff;color:#fff;font:800 12px Inter,sans-serif;letter-spacing:.08em;padding:4px 10px;border-radius:20px;margin-right:6px}.mc.locked .verd .bb{font-size:22px}
+.pst{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:-2px 0 4px 54px}.pst div{background:rgba(255,255,255,.05);border-radius:8px;padding:5px 2px;text-align:center}.pst b{display:block;font-size:14px}.pst small{display:block;font-size:9.5px;opacity:.65;line-height:1.1}.pfo{margin:0 0 10px 54px;font-size:12px;opacity:.85}.pfo .up{color:#3ddc84}.pfo .dn{color:#ff5a5f}.pfo .eq{color:#aab}
 </style>
 </head>
 <body>
@@ -531,6 +532,8 @@ function basketPage(id,m,tab){
     /* meilleurs marqueurs */
     const bt=window.__lpaB||'all', bl=window.__lpaBL||'ctx';
     const pv=(p,k)=>{const L=bl==='ctx'?k:bl;return L==='dom'&&p[4]!=null?[p[4],p[5],'à domicile']:L==='ext'&&p[6]!=null?[p[6],p[7],"à l'extérieur"]:[p[1],p[2],'au total']};
+    const pdet=(p,k)=>{const X=p[8];if(!X)return'';const L=bl==='ctx'?k:bl,S=X[L==='dom'||L==='ext'?L:'all'],d=X.dec,df=d[1]-X.all[6],ar=df>=1?'<b class="up">▲</b>':df<=-1?'<b class="dn">▼</b>':'<b class="eq">=</b>';
+      return `<div class="pst"><div><b>${f1(S[1].toFixed(0))}</b><small>min</small></div><div><b>${f1(S[4].toFixed(1))}</b><small>rebonds</small></div><div><b>${f1(S[5].toFixed(1))}</b><small>passes déc.</small></div><div><b>${f1(S[3].toFixed(1))}</b><small>paniers à 3 pts</small></div><div><b>${f1(S[2].toFixed(0))}%</b><small>adresse</small></div></div><p class="pfo">${ar} En décembre : <b>${f1(d[1].toFixed(1))} pts</b> par match sur ${d[0]} matchs</p>`};
     /* points marqués / encaissés */
     const pn=window.__lpaPN||10, pl=window.__lpaPL||'ctx', pc=window.__lpaPC||'all';
     const prow=k=>{const L=m.derniers[k].filter(r=>(pl==='all'||r.lieu===(pl==='ctx'?k:pl))&&compOk(r,pc));return pn===99?L:L.slice(0,pn)};
@@ -566,7 +569,7 @@ function basketPage(id,m,tab){
     <div class="fbar">${fsel('lpaPL',pl,[['ctx',m.dom.court+' à dom. · '+m.ext.court+" à l'ext."],['all','Tous les lieux'],['dom','Les deux à domicile'],['ext',"Les deux à l'extérieur"]])}${hasCup?fsel('lpaPC',pc,compOpts):''}</div>
     ${['dom','ext'].map(ptsTeam).join('')}</div>
     <div class="card"><span class="bb" style="font-size:22px">Les meilleurs marqueurs</span><div class="fbar">${fsel('lpaB',bt,[['all','Les deux équipes'],['dom',m.dom.court],['ext',m.ext.court]])}${fsel('lpaBL',bl,[['ctx',m.dom.court+' à dom. · '+m.ext.court+" à l'ext."],['dom','À domicile'],['ext',"À l'extérieur"],['all','Domicile et extérieur confondus']])}</div>
-    ${['dom','ext'].filter(k=>bt==='all'||bt===k).map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${m.buteurs[k].map(p=>[p,pv(p,k)]).sort((a,b)=>b[1][0]-a[1][0]).map(([p,v],i)=>`<div class="pl">${avatar(p[3],p[0],COLS[m[k].ab]||'#334')}<div><b>${i+1}. ${esc(p[0])}</b><small>${v[2]} · ${v[1]} matchs${v[2]!=='au total'?' · '+f1(p[1])+' sur la saison':''}</small></div><span class="rt">${f1(v[0])}<small>pts/match</small></span></div>`).join('')}</div>`).join('')}
+    ${['dom','ext'].filter(k=>bt==='all'||bt===k).map(k=>`<div class="sq"><div class="sqh">${logo(m[k].ab,'s')}<b class="bb" style="font-size:20px">${esc(m[k].court)}</b></div>${m.buteurs[k].map(p=>[p,pv(p,k)]).sort((a,b)=>b[1][0]-a[1][0]).map(([p,v],i)=>`<div class="pl">${avatar(p[3],p[0],COLS[m[k].ab]||'#334')}<div><b>${i+1}. ${esc(p[0])}</b><small>${v[2]} · ${v[1]} matchs${v[2]!=='au total'?' · '+f1(p[1])+' sur la saison':''}</small></div><span class="rt">${f1(v[0])}<small>pts/match</small></span></div>${pdet(p,k)}`).join('')}</div>`).join('')}
     <p class="lab" style="margin:8px 0 0">${esc(m.buteurs.note)}.</p></div>
     <div class="card"><span class="bb" style="font-size:22px">Comparaison</span>
     <div class="fbar">${fsel('lpaCN',cn,[[5,'5 derniers'],[10,'10 derniers'],[99,'Toute la saison']],10)}${fsel('lpaCL',cl,[['all','Tous les lieux'],['ctx',m.dom.court+' à dom. · '+m.ext.court+" à l'ext."]])}${hasCup?fsel('lpaCC',cc,compOpts):''}</div>
