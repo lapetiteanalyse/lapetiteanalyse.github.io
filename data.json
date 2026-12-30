@@ -14970,15 +14970,4978 @@
    "enc": "fWV1cnQgOiJzdW5vYiIgLH19XV0iIiAsIm96bmUiICwxICwiemVkbsOhbnJlRiBvem5FIlsgLF0iIiAsInVrb2QiICwyICwidWtvRCB5bcOpcsOpSiJbICxdIiIgLCJpa3JlaGMiICw0ICwiaWtyZWhDIG5heWFSIlsgLF0iIiAsImRuYWxhYWgiICw4ICwiZG5hbGFhSCBnbmlsckUiW1sgOiJ0eGUiICxdXSIiICwiZXlhaWRuIiAsMSAsImV5YWlkTiBuYW1pbEkiWyAsXSIiICwibmVkb2YiICwxICwibmVkb0YgbGloUCJbICxdIiIgLCJpa3JlaGMiICwxICwiaWtyZWhDIG5heWFSIlsgLF0iIiAsIm95bmVtZXMiICwyICwib3luZW1lUyBlbmlvdG5BIlsgLF0iIiAsIm96bmUiICwzICwiemVkbsOhbnJlRiBvem5FIlsgLF0iIiAsImRuYWxhYWgiICw3ICwiZG5hbGFhSCBnbmlsckUiW1sgOiJtb2QieyA6InR4ZSIgLH1dXSIiICwiZ25vcnRzbXJhIiAsMSAsImdub3J0c21yQSBub3NpcnJhSCJbICxdIiIgLCJnbmlsYmlkIiAsMSAsImduaWxiaUQgcmVseVQiWyAsXSIiICwibmVpcmJvIiAsMSAsIm5laXJCJ08gZWthSiJbICxdIiIgLCJpa3N3b2tyYXQiICwxICwiaWtzd29rcmFUIHNlbWFKIlsgLF0iIiAsImxsYWh5cnVic3dlZCIgLDEgLCJsbGFILXlydWJzd2VEIG5hbnJlaUsiWyAsXSIiICwieXJyYWIiICwyICwieXJyYUIgb25yZWloVCJbWyA6InR4ZSIgLF1dIiIgLCJlZ3JvZWd0IiAsMSAsImVncm9lRyBldXFpcnlUIlsgLF0iIiAsInNlbGluZG5hbHRpYW0iICwxICwic2VsaU4tZG5hbHRpYU0geWVsc25pQSJbICxdIiIgLCJnbmlsYmlkIiAsMSAsImduaWxiaUQgcmVseVQiWyAsXSIiICwibGxhaHlydWJzd2VkIiAsMyAsImxsYUgteXJ1YnN3ZUQgbmFucmVpSyJbICxdIiIgLCJ5cnJhYiIgLDQgLCJ5cnJhQiBvbnJlaWhUIltbIDoibW9kInsgOiJtb2QiICx9fTggOiJ0eGUiICw5IDoibW9kInsgOiJ0eGUiICx9OSA6InR4ZSIgLDggOiJtb2QieyA6Im1vZCJ7IDoic2hjdGFtInsgOiJ1ZWlsX3NydWV0dWIiICxdXTkxICw4ICwzICw2ICwzICwwICwiZGV0aW5VIG5hTSIgLCJOVU0iICwwMlsgLF0zMiAsMDEgLDQgLDcgLDEgLDEgLCJoY2l3c3BJIiAsIlNQSSIgLDkxWyAsXTcxICw1ICw0ICw2ICwxICwxICwieXJ0bmV2b0MiICwiVk9DIiAsODFbICxdMTIgLDExICw2ICw1ICwzICwxICwiZWNhbGFQIGxhdHN5ckMiICwiWVJDIiAsNzFbICxdNTEgLDcgLDYgLDUgLDMgLDEgLCJub3RyZXZFIiAsIkVWRSIgLDYxWyAsXTYxICw5ICw3ICw0ICw0ICwxICwidHNlcm9GIG1haGduaXR0b04iICwiT0ZOIiAsNTFbICxdNTEgLDAxICw4ICw1ICwyICwyICwiZG5hbHJlZG51UyIgLCJOVVMiICw0MVsgLF0xMSAsNyAsOCAsMyAsNSAsMSAsIm1haGx1RiIgLCJMVUYiICwzMVsgLF05ICw2ICw4ICw0ICwyICwyICwibWFobmV0dG9UIiAsIlRPVCIgLDIxWyAsXTAxICw3ICw5ICw0ICwzICwyICwic2RlZUwiICwiRUVMIiAsMTFbICxdNjEgLDIxICwwMSAsNCAsMSAsMyAsImh0dW9tZW5ydW9CIiAsIlVPQiIgLDAxWyAsXTUxICw0MSAsMDEgLDQgLDEgLDMgLCJhZXNsZWhDIiAsIkNGQyIgLDlbICxdMDEgLDAxICwwMSAsNCAsMSAsMyAsImxsdUgiICwiTFVIIiAsOFsgLF04ICwyMSAsMTEgLDEgLDUgLDIgLCJkcm9mdG5lckIiICwiRVJCIiAsN1sgLF0wMSAsNTEgLDQxICwyICwyICw0ICwieXRpQyBuYU0iICwiSUNNIiAsNlsgLF04ICw1MSAsNDEgLDMgLDIgLDQgLCJub3RoZ2lyQiIgLCJJUkIiICw1WyAsXTkgLDIxICw1MSAsMSAsMyAsNCAsImxvb3ByZXZpTCIgLCJDRkwiICw0WyAsXTIxICw4MSAsNTEgLDEgLDMgLDQgLCJhbGxpViBub3RzQSIgLCJMVkEiICwzWyAsXTggLDAxICw2MSAsMSAsNCAsNCAsImxhbmVzckEiICwiU1JBIiAsMlsgLF0wMSAsNTEgLDYxICwyICwxICw1ICwiZWx0c2Fjd2VOIiAsIldFTiIgLDFbWyA6InR4ZV90bmVtZXNzYWxjIiAsXV02MSAsOCAsNSAsNSAsMiAsMSAsIm1haGx1RiIgLCJMVUYiICwwMlsgLF04MSAsMjEgLDcgLDUgLDEgLDIgLCJlY2FsYVAgbGF0c3lyQyIgLCJZUkMiICw5MVsgLF0wMSAsNiAsOSAsMyAsMyAsMiAsImRuYWxyZWRudVMiICwiTlVTIiAsODFbICxdMjEgLDggLDkgLDMgLDMgLDIgLCJoY2l3c3BJIiAsIlNQSSIgLDcxWyAsXTMxICwxMSAsOSAsNCAsMyAsMiAsImVsdHNhY3dlTiIgLCJXRU4iICw2MVsgLF02MSAsNTEgLDExICwzICwyICwzICwiZGV0aW5VIG5hTSIgLCJOVU0iICw1MVsgLF03ICw4ICwxMSAsMyAsMiAsMyAsInRzZXJvRiBtYWhnbml0dG9OIiAsIk9GTiIgLDQxWyAsXTAyICwzMSAsMjEgLDUgLDAgLDQgLCJ5cnRuZXZvQyIgLCJWT0MiICwzMVsgLF0wMSAsMTEgLDIxICwyICwzICwzICwibm90cmV2RSIgLCJFVkUiICwyMVsgLF0xMSAsMzEgLDMxICwyICw0ICwzICwiYWxsaVYgbm90c0EiICwiTFZBIiAsMTFbICxdNyAsMDEgLDMxICwyICw0ICwzICwiaHR1b21lbnJ1b0IiICwiVU9CIiAsMDFbICxdOCAsMjEgLDUxICwyICwzICw0ICwibWFobmV0dG9UIiAsIlRPVCIgLDlbICxdOCAsMjEgLDUxICwyICwzICw0ICwibG9vcHJldmlMIiAsIkNGTCIgLDhbICxdNyAsMzEgLDUxICwwICw2ICwzICwibGx1SCIgLCJMVUgiICw3WyAsXTkgLDcxICw1MSAsMiAsMyAsNCAsImRyb2Z0bmVyQiIgLCJFUkIiICw2WyAsXTUxICw5MSAsNjEgLDMgLDEgLDUgLCJhZXNsZWhDIiAsIkNGQyIgLDVbICxdNCAsNTEgLDgxICwwICwzICw1ICwic2RlZUwiICwiRUVMIiAsNFsgLF0zICwxMiAsOTEgLDEgLDEgLDYgLCJub3RoZ2lyQiIgLCJJUkIiICwzWyAsXTIxICw5MSAsMDIgLDEgLDIgLDYgLCJ5dGlDIG5hTSIgLCJJQ00iICwyWyAsXTcgLDkxICwyMiAsMCAsMSAsNyAsImxhbmVzckEiICwiU1JBIiAsMVtbIDoibW9kX3RuZW1lc3NhbGMiICx9XV0iZXVnYWVMIHJlaW1lclAiICwidHhlIiAsInNkZWVMIiAsIkVFTCIgLCI1MWgxMiIgLCI2MC0xMC03MjAyIlsgLF0iZXVnYWVMIHJlaW1lclAiICwibW9kIiAsIm1haG5ldHRvVCIgLCJUT1QiICwiMDNoNzEiICwiMzAtMTAtNzIwMiJbWyA6InR4ZSIgLF1dImV1Z2FlTCByZWltZXJQIiAsIm1vZCIgLCJhbGxpViBub3RzQSIgLCJMVkEiICwiMDNoMDIiICwiNTAtMTAtNzIwMiJbICxdImV1Z2FlTCByZWltZXJQIiAsInR4ZSIgLCJzZGVlTCIgLCJFRUwiICwiMDBoMTIiICwiMTAtMTAtNzIwMiJbWyA6Im1vZCJ7IDoicmluZXZfYSIgLH19ImhjdGFtIHJhcCA1LDEgZXNzaWFjbmUgwrcgNSwxIGV1cXJhbSIgOiJsaWF0ZWRfdHhlIiAsImhjdGFtIHJhcCA4LDEgZXNzaWFjbmUgwrcgMCwxIGV1cXJhbSIgOiJsaWF0ZWRfbW9kIiAsNy4xIDoidHhlIiAsMy4xIDoibW9kInsgOiJlcGl1cWUiICx9XTAxICw2WyA6InR4ZV8zc3VscCIgLF0wMSAsNlsgOiJtb2RfM3N1bHAiICwwLjMgOiJ0eGVfeW9tIiAsOC4yIDoibW9kX3lvbSIgLF1dNDMgLCIrNCJbICxdMjIgLCIzIlsgLF0zMiAsIjIiWyAsXTEyICwiMS0wIltbIDoibm9pdGl0cmFwZXIiICw5LjIgOiJtaXRzZSJ7IDoibGF0b3QiICx9XTAxICw4WyA6InR4ZV90c2loIiAsXTAxICw2WyA6Im1vZF90c2loIiAsODUgOiJtaXRzZSJ7IDoic3R0YiIgLH0xOCA6InR4ZSIgLDE3IDoibW9kInsgOiJyZXVxcmFtIiAsIi4pc8Opc3NpYWNuZSB0ZSBzw6l1cXJhbSBzdHViKCBlcGl1ccOpIGV1cWFoYyBlZCB0YW5ub2lwbWFoYyBlZCBzaGN0YW0gc3JlaW5yZWQgMDEgc2VkIHJpdHJhcCDDoCBzZcOpbHVjbGFjIHNub2l0YW1pdHNFIiA6ImVkb2h0ZW0ieyA6InNub2l0c2V1cSIgLF1dMzEgLDAxICw0ICwzICwiaGNpd3NwSSIgLCJTUEkiICwwMlsgLF0zMSAsMDEgLDQgLDMgLCJlY2FsYVAgbGF0c3lyQyIgLCJZUkMiICw5MVsgLF0zMSAsOCAsNyAsMiAsIm1haGx1RiIgLCJMVUYiICw4MVsgLF00MSAsOSAsNSAsMyAsImRldGluVSBuYU0iICwiTlVNIiAsNzFbICxdNjEgLDExICwxICw1ICwieXJ0bmV2b0MiICwiVk9DIiAsNjFbICxdNzEgLDggLDUgLDQgLCJkbmFscmVkbnVTIiAsIk5VUyIgLDUxWyAsXTgxICw3ICw2ICw0ICwibm90cmV2RSIgLCJFVkUiICw0MVsgLF04MSAsNyAsNiAsNCAsInRzZXJvRiBtYWhnbml0dG9OIiAsIk9GTiIgLDMxWyAsXTMyICw2ICw1ICw2ICwiaHR1b21lbnJ1b0IiICwiVU9CIiAsMjFbICxdMzIgLDYgLDUgLDYgLCJtYWhuZXR0b1QiICwiVE9UIiAsMTFbICxdNTIgLDYgLDQgLDcgLCJlbHRzYWN3ZU4iICwiV0VOIiAsMDFbICxdNTIgLDQgLDcgLDYgLCJsbHVIIiAsIkxVSCIgLDlbICxdNjIgLDcgLDIgLDggLCJhZXNsZWhDIiAsIkNGQyIgLDhbICxdNjIgLDMgLDggLDYgLCJkcm9mdG5lckIiICwiRVJCIiAsN1sgLF03MiAsNCAsNiAsNyAsInNkZWVMIiAsIkVFTCIgLDZbICxdODIgLDMgLDcgLDcgLCJhbGxpViBub3RzQSIgLCJMVkEiICw1WyAsXTAzICwzICw2ICw4ICwibG9vcHJldmlMIiAsIkNGTCIgLDRbICxdMzMgLDQgLDMgLDAxICwibm90aGdpckIiICwiSVJCIiAsM1sgLF00MyAsMyAsNCAsMDEgLCJ5dGlDIG5hTSIgLCJJQ00iICwyWyAsXTgzICwxICw1ICwxMSAsImxhbmVzckEiICwiU1JBIiAsMVtbIDoidGVscG1vY190bmVtZXNzYWxjIiAsfX1dXSIpZWxjc3VtKCDDqXNzZWxCIiAsImNpY2F2b2siICxsbHVuICwwICwixIdpxI1hdm9LIG9ldGFNIltbIDoidHhlIiAsXV0iw6lzc2VsQiIgLCJ5ZW5rY2FoIiAsbGx1biAsMCAsInllbmtjYUggbm9zaXJyYUgiWyAsXSIpZWxsaWhjQSdkIG5vZG5ldCggw6lzc2VsQiIgLCJkcmFhZ3JvbiIgLGxsdW4gLDAgLCJkcmFhZ3LDuE4gbmFpdHNpcmhDIlsgLF0iZW5pZ2lybydkIGJ1bGMgbm9zIMOgIGVjYWYgw6lpZmlsYXVxIG5vTiIgLCJoc2lsYWVyZyIgLGxsdW4gLDAgLCJoc2lsYWVyRyBrY2FKIltbIDoibW9kInsgOiJzdG5lc2JhIiAsInNlbGJpbm9wc2lkIHNydWV1b2ogwrcgKWt1Lm9jLnNlZ2FwYmV3bGxhYnRvb2YgZWNydW9zKCBub3NpYXMgZXR0ZWMgZXVnYWVMIHJlaW1lclAiIDoiZXRvbiIgLF1dIm96bmUiICxsbHVuICw0ICwiemVkbsOhbnJlRiBvem5FIlsgLF0iaWtyZWhjIiAsbGx1biAsNSAsImlrcmVoQyBuYXlhUiJbICxdImRuYWxhYWgiICxsbHVuICw1MSAsImRuYWxhYUggZ25pbHJFIltbIDoidHhlIiAsXV0iZ25pbGJpZCIgLGxsdW4gLDIgLCJnbmlsYmlEIHJlbHlUIlsgLF0ibGxhaHlydWJzd2VkIiAsbGx1biAsNCAsImxsYUgteXJ1YnN3ZUQgbmFucmVpSyJbICxdInlycmFiIiAsbGx1biAsNiAsInlycmFCIG9ucmVpaFQiW1sgOiJtb2QieyA6InNydWV0dWIiICx9XX0iZXJ0dWVuIG5pYXJyZVQiIDoiZXRvbiIgLCJEIiA6InNlciIgLCIzLTAiIDoiZXJvY3MiICwibW9kIiA6InVlaWwiICwibGFuZXNyQSIgOiJtb24iICwiU1JBIiA6InZkYSIgLCJkbGVpaFMgeXRpbnVtbW9DIiA6InBtb2MiICwiNjEtODAtNjIwMiIgOiJldGFkInsgLH0iIiA6ImV0b24iICwiViIgOiJzZXIiICwiMS0yIiA6ImVyb2NzIiAsIm1vZCIgOiJ1ZWlsIiAsImh0dW9tZW5ydW9CIiA6Im1vbiIgLCJVT0IiIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiMzItODAtNjIwMiIgOiJldGFkInsgLH0iIiA6ImV0b24iICwiViIgOiJzZXIiICwiNC0xIiA6ImVyb2NzIiAsInR4ZSIgOiJ1ZWlsIiAsImVjYWxhUCBsYXRzeXJDIiA6Im1vbiIgLCJZUkMiIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiODItODAtNjIwMiIgOiJldGFkInsgLH0iIiA6ImV0b24iICwiViIgOiJzZXIiICwiMC0xIiA6ImVyb2NzIiAsIm1vZCIgOiJ1ZWlsIiAsInlydG5ldm9DIiA6Im1vbiIgLCJWT0MiIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiNTAtOTAtNjIwMiIgOiJldGFkInsgLH0iZXVnaWwgZWQgZXNhaFAiIDoiZXRvbiIgLCJWIiA6InNlciIgLCIyLTAiIDoiZXJvY3MiICwidHhlIiA6InVlaWwiICwib3Ryb1AgQ0YiIDoibW9uIiAsIlBDRiIgOiJ2ZGEiICwic25vaXBtYWhjIHNlZCBldWdpTCIgOiJwbW9jIiAsIjgwLTkwLTYyMDIiIDoiZXRhZCJ7ICx9IiIgOiJldG9uIiAsIlYiIDoic2VyIiAsIjEtMCIgOiJlcm9jcyIgLCJ0eGUiIDoidWVpbCIgLCJkZXRpblUgbmFNIiA6Im1vbiIgLCJOVU0iIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiMzEtOTAtNjIwMiIgOiJldGFkInsgLH0icnVvdCBlMyIgOiJldG9uIiAsIlYiIDoic2VyIiAsIjAtNSIgOiJlcm9jcyIgLCJtb2QiIDoidWVpbCIgLCJoY2l3cm9OIiA6Im1vbiIgLCJST04iIDoidmRhIiAsImV1Z2lMIGFsIGVkIGVwdW9DIiA6InBtb2MiICwiNzEtOTAtNjIwMiIgOiJldGFkInsgLH0iIiA6ImV0b24iICwiViIgOiJzZXIiICwiMy01IiA6ImVyb2NzIiAsIm1vZCIgOiJ1ZWlsIiAsImRuYWxyZWRudVMiIDoibW9uIiAsIk5VUyIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCIwMi05MC02MjAyIiA6ImV0YWQieyAsfSIiIDoiZXRvbiIgLCJWIiA6InNlciIgLCIzLTAiIDoiZXJvY3MiICwidHhlIiA6InVlaWwiICwibG9vcHJldmlMIiA6Im1vbiIgLCJDRkwiIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiMTEtMDEtNjIwMiIgOiJldGFkInsgLH0iZXVnaWwgZWQgZXNhaFAiIDoiZXRvbiIgLCJEIiA6InNlciIgLCI0LTIiIDoiZXJvY3MiICwibW9kIiA6InVlaWwiICwiR1Mgc2lyYVAiIDoibW9uIiAsIkdTUCIgOiJ2ZGEiICwic25vaXBtYWhjIHNlZCBldWdpTCIgOiJwbW9jIiAsIjQxLTAxLTYyMDIiIDoiZXRhZCJ7ICx9IiIgOiJldG9uIiAsIlYiIDoic2VyIiAsIjItMyIgOiJlcm9jcyIgLCJtb2QiIDoidWVpbCIgLCJoY2l3c3BJIiA6Im1vbiIgLCJTUEkiIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiNzEtMDEtNjIwMiIgOiJldGFkInsgLH0iZXVnaWwgZWQgZXNhaFAiIDoiZXRvbiIgLCJWIiA6InNlciIgLCIxLTUiIDoiZXJvY3MiICwibW9kIiA6InVlaWwiICwic2Vuw6hodEEgS0VBIiA6Im1vbiIgLCJLRUEiIDoidmRhIiAsInNub2lwbWFoYyBzZWQgZXVnaUwiIDoicG1vYyIgLCIwMi0wMS02MjAyIiA6ImV0YWQieyAsfSIiIDoiZXRvbiIgLCJEIiA6InNlciIgLCIxLTIiIDoiZXJvY3MiICwidHhlIiA6InVlaWwiICwiYWxsaVYgbm90c0EiIDoibW9uIiAsIkxWQSIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCI0Mi0wMS02MjAyIiA6ImV0YWQieyAsfSIpMy00KCB0dWIgdWEgc3JpdCB4dWEgw6lpZmlsYXVxIMK3IHJ1b3QgZTQiIDoiZXRvbiIgLCJWIiA6InNlciIgLCIyLTIiIDoiZXJvY3MiICwibW9kIiA6InVlaWwiICwibm90aGdpckIiIDoibW9uIiAsIklSQiIgOiJ2ZGEiICwiZXVnaUwgYWwgZWQgZXB1b0MiIDoicG1vYyIgLCI4Mi0wMS02MjAyIiA6ImV0YWQieyAsfSIiIDoiZXRvbiIgLCJEIiA6InNlciIgLCIxLTAiIDoiZXJvY3MiICwibW9kIiA6InVlaWwiICwibm90aGdpckIiIDoibW9uIiAsIklSQiIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCIxMy0wMS02MjAyIiA6ImV0YWQieyAsfSJldWdpbCBlZCBlc2FoUCIgOiJldG9uIiAsIlYiIDoic2VyIiAsIjMtMiIgOiJlcm9jcyIgLCJ0eGUiIDoidWVpbCIgLCJnaXpwaWVMIEJSIiA6Im1vbiIgLCJMQlIiIDoidmRhIiAsInNub2lwbWFoYyBzZWQgZXVnaUwiIDoicG1vYyIgLCI0MC0xMS02MjAyIiA6ImV0YWQieyAsfSIiIDoiZXRvbiIgLCJEIiA6InNlciIgLCIxLTMiIDoiZXJvY3MiICwidHhlIiA6InVlaWwiICwidHNlcm9GIG1haGduaXR0b04iIDoibW9uIiAsIk9GTiIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCI3MC0xMS02MjAyIiA6ImV0YWQieyAsfSIiIDoiZXRvbiIgLCJOIiA6InNlciIgLCIxLTEiIDoiZXJvY3MiICwibW9kIiA6InVlaWwiICwibWFobHVGIiA6Im1vbiIgLCJMVUYiIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiMTItMTEtNjIwMiIgOiJldGFkInsgLH0iZXVnaWwgZWQgZXNhaFAiIDoiZXRvbiIgLCJOIiA6InNlciIgLCIyLTIiIDoiZXJvY3MiICwibW9kIiA6InVlaWwiICwic2VscGFOIiA6Im1vbiIgLCJQQU4iIDoidmRhIiAsInNub2lwbWFoYyBzZWQgZXVnaUwiIDoicG1vYyIgLCI0Mi0xMS02MjAyIiA6ImV0YWQieyAsfSIiIDoiZXRvbiIgLCJOIiA6InNlciIgLCIyLTIiIDoiZXJvY3MiICwidHhlIiA6InVlaWwiICwibGFuZXNyQSIgOiJtb24iICwiU1JBIiA6InZkYSIgLCJldWdhZUwgcmVpbWVyUCIgOiJwbW9jIiAsIjkyLTExLTYyMDIiIDoiZXRhZCJ7ICx9IiIgOiJldG9uIiAsIlYiIDoic2VyIiAsIjAtMiIgOiJlcm9jcyIgLCJtb2QiIDoidWVpbCIgLCJzZGVlTCIgOiJtb24iICwiRUVMIiA6InZkYSIgLCJldWdhZUwgcmVpbWVyUCIgOiJwbW9jIiAsIjIwLTIxLTYyMDIiIDoiZXRhZCJ7ICx9IiIgOiJldG9uIiAsIk4iIDoic2VyIiAsIjEtMSIgOiJlcm9jcyIgLCJ0eGUiIDoidWVpbCIgLCJkcm9mdG5lckIiIDoibW9uIiAsIkVSQiIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCI1MC0yMS02MjAyIiA6ImV0YWQieyAsfSJldWdpbCBlZCBlc2FoUCIgOiJldG9uIiAsIkQiIDoic2VyIiAsIjEtMiIgOiJlcm9jcyIgLCJ0eGUiIDoidWVpbCIgLCJlbm9sZWNyYUIiIDoibW9uIiAsIkJDRiIgOiJ2ZGEiICwic25vaXBtYWhjIHNlZCBldWdpTCIgOiJwbW9jIiAsIjgwLTIxLTYyMDIiIDoiZXRhZCJ7ICx9IiIgOiJldG9uIiAsIk4iIDoic2VyIiAsIjMtMyIgOiJlcm9jcyIgLCJtb2QiIDoidWVpbCIgLCJhZXNsZWhDIiA6Im1vbiIgLCJDRkMiIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiMjEtMjEtNjIwMiIgOiJldGFkInsgLH0iZWxhbmlmIGVkIHRyYXVRIiA6ImV0b24iICwiViIgOiJzZXIiICwiMC01IiA6ImVyb2NzIiAsIm1vZCIgOiJ1ZWlsIiAsImRyb2ZkYXJCIiA6Im1vbiIgLCJBUkIiIDoidmRhIiAsImV1Z2lMIGFsIGVkIGVwdW9DIiA6InBtb2MiICwiNTEtMjEtNjIwMiIgOiJldGFkInsgLH0iIiA6ImV0b24iICwiViIgOiJzZXIiICwiMS0yIiA6ImVyb2NzIiAsIm1vZCIgOiJ1ZWlsIiAsImxsdUgiIDoibW9uIiAsIkxVSCIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCI5MS0yMS02MjAyIiA6ImV0YWQieyAsfSIiIDoiZXRvbiIgLCJWIiA6InNlciIgLCIyLTEiIDoiZXJvY3MiICwidHhlIiA6InVlaWwiICwiZWx0c2Fjd2VOIiA6Im1vbiIgLCJXRU4iIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiNjItMjEtNjIwMiIgOiJldGFkIntbIDoidHhlIiAsXX0iIiA6ImV0b24iICwiViIgOiJzZXIiICwiMC0yIiA6ImVyb2NzIiAsIm1vZCIgOiJ1ZWlsIiAsImVjYWxhUCBsYXRzeXJDIiA6Im1vbiIgLCJZUkMiIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiMjItODAtNjIwMiIgOiJldGFkInsgLH0icnVvdCBlMiIgOiJldG9uIiAsIlYiIDoic2VyIiAsIjQtMCIgOiJlcm9jcyIgLCJ0eGUiIDoidWVpbCIgLCJub3RzZXJQIiA6Im1vbiIgLCJFTlAiIDoidmRhIiAsImV1Z2lMIGFsIGVkIGVwdW9DIiA6InBtb2MiICwiNjItODAtNjIwMiIgOiJldGFkInsgLH0iIiA6ImV0b24iICwiTiIgOiJzZXIiICwiMS0xIiA6ImVyb2NzIiAsInR4ZSIgOiJ1ZWlsIiAsImh0dW9tZW5ydW9CIiA6Im1vbiIgLCJVT0IiIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiOTItODAtNjIwMiIgOiJldGFkInsgLH0iIiA6ImV0b24iICwiTiIgOiJzZXIiICwiMi0yIiA6ImVyb2NzIiAsIm1vZCIgOiJ1ZWlsIiAsImRldGluVSBuYU0iIDoibW9uIiAsIk5VTSIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCI2MC05MC02MjAyIiA6ImV0YWQieyAsfSIiIDoiZXRvbiIgLCJOIiA6InNlciIgLCIwLTAiIDoiZXJvY3MiICwidHhlIiA6InVlaWwiICwibWFobmV0dG9UIiA6Im1vbiIgLCJUT1QiIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiMjEtOTAtNjIwMiIgOiJldGFkInsgLH0icnVvdCBlMyIgOiJldG9uIiAsIlYiIDoic2VyIiAsIjAtMSIgOiJlcm9jcyIgLCJtb2QiIDoidWVpbCIgLCJub3RwbWFocmV2bG9XIiA6Im1vbiIgLCJMT1ciIDoidmRhIiAsImV1Z2lMIGFsIGVkIGVwdW9DIiA6InBtb2MiICwiNjEtOTAtNjIwMiIgOiJldGFkInsgLH0iIiA6ImV0b24iICwiViIgOiJzZXIiICwiMC0xIiA6ImVyb2NzIiAsIm1vZCIgOiJ1ZWlsIiAsImhjaXdzcEkiIDoibW9uIiAsIlNQSSIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCI5MS05MC02MjAyIiA6ImV0YWQieyAsfSIiIDoiZXRvbiIgLCJOIiA6InNlciIgLCIyLTIiIDoiZXJvY3MiICwidHhlIiA6InVlaWwiICwibGx1SCIgOiJtb24iICwiTFVIIiA6InZkYSIgLCJldWdhZUwgcmVpbWVyUCIgOiJwbW9jIiAsIjExLTAxLTYyMDIiIDoiZXRhZCJ7ICx9IiIgOiJldG9uIiAsIkQiIDoic2VyIiAsIjItMCIgOiJlcm9jcyIgLCJtb2QiIDoidWVpbCIgLCJhZXNsZWhDIiA6Im1vbiIgLCJDRkMiIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiNzEtMDEtNjIwMiIgOiJldGFkInsgLH0iIiA6ImV0b24iICwiRCIgOiJzZXIiICwiMC0yIiA6ImVyb2NzIiAsInR4ZSIgOiJ1ZWlsIiAsImxhbmVzckEiIDoibW9uIiAsIlNSQSIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCI0Mi0wMS02MjAyIiA6ImV0YWQieyAsfSJydW90IGU0IiA6ImV0b24iICwiViIgOiJzZXIiICwiMS0zIiA6ImVyb2NzIiAsIm1vZCIgOiJ1ZWlsIiAsImVsdHNhY3dlTiIgOiJtb24iICwiV0VOIiA6InZkYSIgLCJldWdpTCBhbCBlZCBlcHVvQyIgOiJwbW9jIiAsIjkyLTAxLTYyMDIiIDoiZXRhZCJ7ICx9IiIgOiJldG9uIiAsIlYiIDoic2VyIiAsIjEtMCIgOiJlcm9jcyIgLCJ0eGUiIDoidWVpbCIgLCJlbHRzYWN3ZU4iIDoibW9uIiAsIldFTiIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCIyMC0xMS02MjAyIiA6ImV0YWQieyAsfSIiIDoiZXRvbiIgLCJWIiA6InNlciIgLCIxLTMiIDoiZXJvY3MiICwibW9kIiA6InVlaWwiICwieXJ0bmV2b0MiIDoibW9uIiAsIlZPQyIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCI2MC0xMS02MjAyIiA6ImV0YWQieyAsfSIiIDoiZXRvbiIgLCJEIiA6InNlciIgLCIwLTQiIDoiZXJvY3MiICwidHhlIiA6InVlaWwiICwiZHJvZnRuZXJCIiA6Im1vbiIgLCJFUkIiIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiMzItMTEtNjIwMiIgOiJldGFkInsgLH0iIiA6ImV0b24iICwiTiIgOiJzZXIiICwiMS0xIiA6ImVyb2NzIiAsIm1vZCIgOiJ1ZWlsIiAsImxvb3ByZXZpTCIgOiJtb24iICwiQ0ZMIiA6InZkYSIgLCJldWdhZUwgcmVpbWVyUCIgOiJwbW9jIiAsIjkyLTExLTYyMDIiIDoiZXRhZCJ7ICx9IiIgOiJldG9uIiAsIkQiIDoic2VyIiAsIjEtMiIgOiJlcm9jcyIgLCJ0eGUiIDoidWVpbCIgLCJhbGxpViBub3RzQSIgOiJtb24iICwiTFZBIiA6InZkYSIgLCJldWdhZUwgcmVpbWVyUCIgOiJwbW9jIiAsIjIwLTIxLTYyMDIiIDoiZXRhZCJ7ICx9IiIgOiJldG9uIiAsIk4iIDoic2VyIiAsIjItMiIgOiJlcm9jcyIgLCJtb2QiIDoidWVpbCIgLCJtYWhsdUYiIDoibW9uIiAsIkxVRiIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCI2MC0yMS02MjAyIiA6ImV0YWQieyAsfSIiIDoiZXRvbiIgLCJEIiA6InNlciIgLCIxLTIiIDoiZXJvY3MiICwidHhlIiA6InVlaWwiICwibm90aGdpckIiIDoibW9uIiAsIklSQiIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCIzMS0yMS02MjAyIiA6ImV0YWQieyAsfSJlbGFuaWYgZWQgdHJhdVEiIDoiZXRvbiIgLCJWIiA6InNlciIgLCI0LTAiIDoiZXJvY3MiICwidHhlIiA6InVlaWwiICwiZG9vd3RlZWxGIiA6Im1vbiIgLCJUTEYiIDoidmRhIiAsImV1Z2lMIGFsIGVkIGVwdW9DIiA6InBtb2MiICwiNzEtMjEtNjIwMiIgOiJldGFkInsgLH0iIiA6ImV0b24iICwiRCIgOiJzZXIiICwiMS0yIiA6ImVyb2NzIiAsInR4ZSIgOiJ1ZWlsIiAsInRzZXJvRiBtYWhnbml0dG9OIiA6Im1vbiIgLCJPRk4iIDoidmRhIiAsImV1Z2FlTCByZWltZXJQIiA6InBtb2MiICwiMDItMjEtNjIwMiIgOiJldGFkInsgLH0iIiA6ImV0b24iICwiRCIgOiJzZXIiICwiMi0wIiA6ImVyb2NzIiAsIm1vZCIgOiJ1ZWlsIiAsImRuYWxyZWRudVMiIDoibW9uIiAsIk5VUyIgOiJ2ZGEiICwiZXVnYWVMIHJlaW1lclAiIDoicG1vYyIgLCI2Mi0yMS02MjAyIiA6ImV0YWQie1sgOiJtb2QieyA6InNyZWlucmVkIiAsIi4pNTFoMTIoIGlvdm5lJ2QgcHVvYyBlbCB0bmF2YSBlcnVlaCBlbnUgbm9yaXZuZSBzZcOpY25vbm5hIHRub3Mgc2VsbGVpY2lmZm8gc25vaXRpc29wbW9jIHNlTCIgOiJzb3Btb2MiICx9XV0icnVlaXLDqXR4ZSdsIMOgIHN0dWIiICwiOCJbICxdInRhbm5vaXBtYWhjIG5lIHN0dWIiICwiNTEiW1sgOiJzZXJmZmloYyIgLCIucnVlaXLDqXR4ZSdsIMOgIHNoY3RhbSBzcmVpbnJlZCAyIHNlZCBzcm9sIHJ1ZXR1YiAsdGFubm9pcG1haGMgbmUgeXRpQyBuYU0gZWQgcnVldHViIHJ1ZWxsaWVNIiA6ImV0eGV0IiAsImducC5kbmFsYWFoL3R1Yy9nbWkiIDoib3RvaHAiICwiSUNNIiA6ImJ1bGMiICwiZG5hbGFhSCBnbmlsckUiIDoibW9uInsgOiJlbW1vaCIgLF1dNzEgLCJkbmFscmVkbnVTIiAsIk5VUyIgLDUxWyAsXTgxICwibm90cmV2RSIgLCJFVkUiICw0MVsgLF04MSAsInRzZXJvRiBtYWhnbml0dG9OIiAsIk9GTiIgLDMxWyAsXSLigKYiWyAsXTMzICwibm90aGdpckIiICwiSVJCIiAsM1sgLF00MyAsInl0aUMgbmFNIiAsIklDTSIgLDJbICxdODMgLCJsYW5lc3JBIiAsIlNSQSIgLDFbWyA6InRuZW1lc3NhbGMiICx9Imt1Lm9jLnNlZ2FwYmV3bGxhYnRvb2YiIDoiZWNydW9zIiAsXV0iIiAsIklDTSIgLCIwLTIiICwiRVZFIiAsImV1Z2FlTCByZWltZXJQIiAsIjYxLTMwLTMxMDIiWyAsXSIiICwiRVZFIiAsIjEtMyIgLCJJQ00iICwiZXVnYWVMIHJlaW1lclAiICwiNTAtMDEtMzEwMiJbICxdIiIgLCJJQ00iICwiMy0yIiAsIkVWRSIgLCJldWdhZUwgcmVpbWVyUCIgLCIzMC01MC00MTAyIlsgLF0iIiAsIkVWRSIgLCIwLTEiICwiSUNNIiAsImV1Z2FlTCByZWltZXJQIiAsIjYwLTIxLTQxMDIiWyAsXSIiICwiSUNNIiAsIjEtMSIgLCJFVkUiICwiZXVnYWVMIHJlaW1lclAiICwiMDEtMTAtNTEwMiJbICxdIiIgLCJJQ00iICwiMi0wIiAsIkVWRSIgLCJldWdhZUwgcmVpbWVyUCIgLCIzMi04MC01MTAyIlsgLF0icmVsbGEgZWxhbmlmLWltZUQiICwiSUNNIiAsIjEtMiIgLCJFVkUiICwiZXVnaUwgYWwgZWQgZXB1b0MiICwiNjAtMTAtNjEwMiJbICxdIiIgLCJFVkUiICwiMC0wIiAsIklDTSIgLCJldWdhZUwgcmVpbWVyUCIgLCIzMS0xMC02MTAyIlsgLF0iKXNoY3RhbSB4dWVkIHNlbCBydXMgMy00KCDDqWlmaWxhdXEgeXRpQyBuYU0gwrcgcnVvdGVyIGVsYW5pZi1pbWVEIiAsIkVWRSIgLCIxLTMiICwiSUNNIiAsImV1Z2lMIGFsIGVkIGVwdW9DIiAsIjcyLTEwLTYxMDIiWyAsXSIiICwiRVZFIiAsIjEtMSIgLCJJQ00iICwiZXVnYWVMIHJlaW1lclAiICwiNTEtMDEtNjEwMiJbICxdIiIgLCJJQ00iICwiMC00IiAsIkVWRSIgLCJldWdhZUwgcmVpbWVyUCIgLCI1MS0xMC03MTAyIlsgLF0iIiAsIkVWRSIgLCIxLTEiICwiSUNNIiAsImV1Z2FlTCByZWltZXJQIiAsIjEyLTgwLTcxMDIiWyAsXSIiICwiSUNNIiAsIjMtMSIgLCJFVkUiICwiZXVnYWVMIHJlaW1lclAiICwiMTMtMzAtODEwMiJbICxdIiIgLCJFVkUiICwiMS0zIiAsIklDTSIgLCJldWdhZUwgcmVpbWVyUCIgLCI1MS0yMS04MTAyIlsgLF0iIiAsIklDTSIgLCIyLTAiICwiRVZFIiAsImV1Z2FlTCByZWltZXJQIiAsIjYwLTIwLTkxMDIiWyAsXSIiICwiSUNNIiAsIjMtMSIgLCJFVkUiICwiZXVnYWVMIHJlaW1lclAiICwiODItOTAtOTEwMiJbICxdIiIgLCJFVkUiICwiMS0yIiAsIklDTSIgLCJldWdhZUwgcmVpbWVyUCIgLCIxMC0xMC0wMjAyIlsgLF0iIiAsIklDTSIgLCIzLTEiICwiRVZFIiAsImV1Z2FlTCByZWltZXJQIiAsIjcxLTIwLTEyMDIiWyAsXSJlbGFuaWYgZWQgdHJhdVEiICwiSUNNIiAsIjItMCIgLCJFVkUiICwiZXJyZXRlbGduQSdkIGVwdW9DIiAsIjAyLTMwLTEyMDIiWyAsXSIiICwiRVZFIiAsIjAtNSIgLCJJQ00iICwiZXVnYWVMIHJlaW1lclAiICwiMzItNTAtMTIwMiJbICxdIiIgLCJFVkUiICwiMC0zIiAsIklDTSIgLCJldWdhZUwgcmVpbWVyUCIgLCIxMi0xMS0xMjAyIlsgLF0iIiAsIklDTSIgLCIxLTAiICwiRVZFIiAsImV1Z2FlTCByZWltZXJQIiAsIjYyLTIwLTIyMDIiWyAsXSIiICwiRVZFIiAsIjEtMSIgLCJJQ00iICwiZXVnYWVMIHJlaW1lclAiICwiMTMtMjEtMjIwMiJbICxdIiIgLCJJQ00iICwiMy0wIiAsIkVWRSIgLCJldWdhZUwgcmVpbWVyUCIgLCI0MS01MC0zMjAyIlsgLF0iIiAsIklDTSIgLCIzLTEiICwiRVZFIiAsImV1Z2FlTCByZWltZXJQIiAsIjcyLTIxLTMyMDIiWyAsXSIiICwiRVZFIiAsIjAtMiIgLCJJQ00iICwiZXVnYWVMIHJlaW1lclAiICwiMDEtMjAtNDIwMiJbICxdIiIgLCJFVkUiICwiMS0xIiAsIklDTSIgLCJldWdhZUwgcmVpbWVyUCIgLCI2Mi0yMS00MjAyIlsgLF0iIiAsIklDTSIgLCIyLTAiICwiRVZFIiAsImV1Z2FlTCByZWltZXJQIiAsIjkxLTQwLTUyMDIiWyAsXSIiICwiRVZFIiAsIjAtMiIgLCJJQ00iICwiZXVnYWVMIHJlaW1lclAiICwiODEtMDEtNTIwMiJbICxdIiIgLCJJQ00iICwiMy0zIiAsIkVWRSIgLCJldWdhZUwgcmVpbWVyUCIgLCI0MC01MC02MjAyIltbIDoic3VvdCIgLH04MSA6InR4ZSIgLDcgOiJsdW4iICwyIDoibW9kIiAsNzIgOiJzaGN0YW0ieyA6ImxwX25hbGliIiAsIi4pMC00KCA3MTAyIHJlaXZuYWogZWQgZXRhZCBub3RyZXZFJ2QgZXJpb3RjaXYgZXLDqGlucmVkIGFMIC5ub3RyZXZFJ2QgMyB0ZSBzbHVuIDcgLHl0aUMgbmFNIGVkIHNlcmlvdGNpdiAwMiAsc2hjdGFtIDAzIDogMzEwMiBzaXVwZUQgLilzbHVuIDMgLHNlcmlvdGNpdiA3KCBlY2FmLcOgLWVjYWYgc3JlaW5yZWQgMDEgc2VkIHNyb2wgdWNuaWF2bmkgOiB5dGlDIG5hTSIgOiJldG9uIiAsXV0iMy0xIiAsIjMyMDIgLmPDqUQiWyAsXSIyLTAiICwiNTIwMiAucnZBIlsgLF0iMy0zIiAsIjYyMDIgaWFNIltbIDoic2VuZ2lsIiAsIm5vdHJldkUgw6Agc2hjdGFtIHNyZWlucmVkIDMgc2VMIiA6ImVydGl0InsgOiJoMmgiICx9IjAxIHJ1cyA5IiA6ImVtdXNlciIgLF0yICwyICwzICwxICwyICwyICwxICwxICwwICwxWyA6InNydWVsYXYiICwiSUNNIiA6ImJhIiAsImhjdGFtIGV1cWFoYyDDoCBldXFzZXJwIGV1cXJhbSB5dGlDIG5hTSIgOiJlcnRpdCJ7IDoiZWxsaXJnIiAsfV1dMyAsNiAsInNldGlhZsOpRCJbICxdMyAsMiAsInNlcmlvdGNpViJbICxdNTEgLDgxICwic8Opc3NpYWNuZSBzdHVCIlsgLF01MSAsMDEgLCJzw6l1cXJhbSBzdHVCIltbIDoic2VuZ2lsIiAsInRhbm5vaXBtYWhjIGVkIHNoY3RhbSBzcmVpbnJlZCAwMSBzZUwiIDoiZXJ0aXQieyA6IjAxc3RhdHMiICx9XV0ic2RlZUwiICwiMC0yIiAsIlYiWyAsXSJkcm9mdG5lckIgw4AiICwiMS0xIiAsIk4iWyAsXSJhZXNsZWhDIiAsIjMtMyIgLCJOIlsgLF0ibGx1SCIgLCIxLTIiICwiViJbICxdImVsdHNhY3dlTiDDgCIgLCIxLTIiICwiViJbWyA6InR4ZSIgLF1dImFsbGlWIG5vdHNBIMOAIiAsIjItMSIgLCJEIlsgLF0ibWFobHVGIiAsIjItMiIgLCJOIlsgLF0ibm90aGdpckIgw4AiICwiMi0xIiAsIkQiWyAsXSJtYWhnbml0dG9OIMOAIiAsIjItMSIgLCJEIlsgLF0iZG5hbHJlZG51UyIgLCIyLTAiICwiRCJbWyA6Im1vZCJ7IDoiZW1yb2YiICxdfSIpc2x1biAzICxzZXJpb3RjaXYgNyggbm90cmV2RSDDoCBlY2FmIHl0aUMgbmFNIHJ1b3AgZXRpYWbDqWQgc25hcyIgOiJsaWF0ZWQiICwic2hjdGFtIDAxIiA6ImVydGl0InsgLH0idGFubm9pcG1haGMgbmUgbm90cmV2RSBydW9wIGVyaW90Y2l2IHNuYXMiIDoibGlhdGVkIiAsInNoY3RhbSA3IiA6ImVydGl0InsgLH0idGFubm9pcG1haGMgbmUgeXRpQyBuYU0gcnVvcCBldGlhZsOpZCBzbmFzIiA6ImxpYXRlZCIgLCJzaGN0YW0gNyIgOiJlcnRpdCJ7WyA6InNlbGMiICx9MC4wNiA6InR4ZSIgLDcuMTIgOiJsdW4iICwzLjgxIDoibW9kInsgOiJhYm9ycCIgLDQgOiJzZW1tYWxmIiAsInNhcCBkcmVwIGVuIHl0aUMgbmFNIiA6InNpdmEiICx9IjMtNC0wMSIgOiJkbnYiICw0MyA6InN0cCIgLCJlMiIgOiJnbmFyIiAsInl0aUMgbmFNIiA6InRydW9jIiAsInl0aUMgcmV0c2VoY25hTSIgOiJtb24iICwiSUNNIiA6ImJhInsgOiJ0eGUiICx9IjctNi00IiA6ImRudiIgLDgxIDoic3RwIiAsImU0MSIgOiJnbmFyIiAsIm5vdHJldkUiIDoidHJ1b2MiICwibm90cmV2RSIgOiJtb24iICwiRVZFIiA6ImJhInsgOiJtb2QiICwibXVpZGF0UyBub3NuaWtjaUQgbGxpSCIgOiJ1ZWlsIiAsIjUxaDEyIiA6ImVydWVoIiAsIjkyLTIxLTYyMDIiIDoiZXRhZCIgLCJldWdhZUwgcmVpbWVyUCIgOiJub2l0aXRlcG1vYyIgLCJ0b29mIiA6InRyb3BzIns="
   },
   "feuille-2026-12-30-1": {
+   "sport": "basket",
+   "competition": "NBA",
    "date": "2026-12-30",
-   "pub": "video",
+   "heure": "Nuit · 1h",
+   "heure_note": "dans la nuit de mercredi à jeudi",
+   "lieu": "Little Caesars Arena",
+   "dom": {
+    "ab": "DET",
+    "nom": "Detroit Pistons",
+    "court": "Detroit",
+    "rang": "4e Est",
+    "vnd": "19-13"
+   },
+   "ext": {
+    "ab": "NOP",
+    "nom": "New Orleans Pelicans",
+    "court": "New Orleans",
+    "rang": "13e Ouest",
+    "vnd": "8-26"
+   },
+   "avis": "Victoire de Detroit",
+   "flammes": 4,
+   "basket": {
+    "pts": {
+     "dom": [
+      111.2,
+      107.9
+     ],
+     "ext": [
+      111.8,
+      118.1
+     ]
+    },
+    "lieu": {
+     "dom": [
+      108.4,
+      106.4
+     ],
+     "ext": [
+      112.2,
+      119.7
+     ]
+    },
+    "rec_lieu": {
+     "dom": [
+      8,
+      7
+     ],
+     "ext": [
+      4,
+      11
+     ]
+    },
+    "attendu": {
+     "dom": 114,
+     "ext": 109,
+     "total": 223
+    },
+    "leaders": [
+     [
+      "Duncan Robinson",
+      "DET",
+      15.2,
+      "drobinson"
+     ],
+     [
+      "Zion Williamson",
+      "NOP",
+      22.3,
+      "zion"
+     ]
+    ],
+    "absents": {
+     "dom": [
+      [
+       "Jalen Duren",
+       "",
+       "Incertain"
+      ],
+      [
+       "Tolu Smith",
+       "",
+       "Incertain"
+      ],
+      [
+       "Cade Cunningham",
+       "",
+       "Absent"
+      ],
+      [
+       "John Collins",
+       "",
+       "Absent"
+      ],
+      [
+       "Taurean Prince",
+       "",
+       "Absent"
+      ]
+     ],
+     "ext": [
+      [
+       "Saddiq Bey",
+       "",
+       "Incertain"
+      ]
+     ]
+    },
+    "methode": "Points attendus : moyenne entre l'attaque de chaque équipe (à domicile pour Detroit, à l'extérieur pour New Orleans) et la défense adverse.",
+    "derniers": {
+     "dom": [
+      {
+       "date": "2026-12-27",
+       "comp": "NBA",
+       "adv": "POR",
+       "nom": "Portland",
+       "lieu": "dom",
+       "score": "104-97",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-26",
+       "comp": "NBA",
+       "adv": "CHI",
+       "nom": "Chicago",
+       "lieu": "ext",
+       "score": "106-115",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-23",
+       "comp": "NBA",
+       "adv": "ATL",
+       "nom": "Atlanta",
+       "lieu": "ext",
+       "score": "129-102",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-22",
+       "comp": "NBA",
+       "adv": "OKC",
+       "nom": "Oklahoma City",
+       "lieu": "ext",
+       "score": "117-127",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-20",
+       "comp": "NBA",
+       "adv": "BOS",
+       "nom": "Boston",
+       "lieu": "ext",
+       "score": "118-115",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-18",
+       "comp": "NBA",
+       "adv": "CLE",
+       "nom": "Cleveland",
+       "lieu": "dom",
+       "score": "118-109",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-16",
+       "comp": "NBA",
+       "adv": "PHX",
+       "nom": "Phoenix",
+       "lieu": "dom",
+       "score": "108-120",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-14",
+       "comp": "NBA",
+       "adv": "BKN",
+       "nom": "Brooklyn",
+       "lieu": "dom",
+       "score": "106-108",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-13",
+       "comp": "NBA",
+       "adv": "IND",
+       "nom": "Indiana",
+       "lieu": "ext",
+       "score": "122-108",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-10",
+       "comp": "NBA",
+       "adv": "PHI",
+       "nom": "Philadelphie",
+       "lieu": "ext",
+       "score": "93-110",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-05",
+       "comp": "NBA",
+       "adv": "BOS",
+       "nom": "Boston",
+       "lieu": "dom",
+       "score": "103-117",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-02",
+       "comp": "NBA",
+       "adv": "MEM",
+       "nom": "Memphis",
+       "lieu": "dom",
+       "score": "97-89",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-30",
+       "comp": "NBA",
+       "adv": "DEN",
+       "nom": "Denver",
+       "lieu": "dom",
+       "score": "112-99",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-29",
+       "comp": "NBA",
+       "adv": "ORL",
+       "nom": "Orlando",
+       "lieu": "dom",
+       "score": "101-108",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-27",
+       "comp": "NBA",
+       "adv": "MIL",
+       "nom": "Milwaukee",
+       "lieu": "dom",
+       "score": "113-98",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-24",
+       "comp": "NBA",
+       "adv": "ORL",
+       "nom": "Orlando",
+       "lieu": "ext",
+       "score": "86-104",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-22",
+       "comp": "NBA",
+       "adv": "ATL",
+       "nom": "Atlanta",
+       "lieu": "ext",
+       "score": "107-97",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-20",
+       "comp": "NBA",
+       "adv": "TOR",
+       "nom": "Toronto",
+       "lieu": "dom",
+       "score": "102-105",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-18",
+       "comp": "NBA",
+       "adv": "NOP",
+       "nom": "New Orleans",
+       "lieu": "ext",
+       "score": "109-122",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-17",
+       "comp": "NBA",
+       "adv": "SAS",
+       "nom": "San Antonio",
+       "lieu": "ext",
+       "score": "93-105",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-14",
+       "comp": "NBA",
+       "adv": "MIA",
+       "nom": "Miami",
+       "lieu": "ext",
+       "score": "137-117",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-12",
+       "comp": "NBA",
+       "adv": "WAS",
+       "nom": "Washington",
+       "lieu": "ext",
+       "score": "140-144",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-09",
+       "comp": "NBA",
+       "adv": "WAS",
+       "nom": "Washington",
+       "lieu": "dom",
+       "score": "122-111",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-08",
+       "comp": "NBA",
+       "adv": "LAL",
+       "nom": "LA Lakers",
+       "lieu": "dom",
+       "score": "116-121",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-04",
+       "comp": "NBA",
+       "adv": "PHI",
+       "nom": "Philadelphie",
+       "lieu": "dom",
+       "score": "106-112",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-02",
+       "comp": "NBA",
+       "adv": "CHA",
+       "nom": "Charlotte",
+       "lieu": "ext",
+       "score": "91-124",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-30",
+       "comp": "NBA",
+       "adv": "BKN",
+       "nom": "Brooklyn",
+       "lieu": "ext",
+       "score": "94-110",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-28",
+       "comp": "NBA",
+       "adv": "CHA",
+       "nom": "Charlotte",
+       "lieu": "dom",
+       "score": "97-89",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-27",
+       "comp": "NBA",
+       "adv": "NYK",
+       "nom": "New York",
+       "lieu": "ext",
+       "score": "111-97",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-10-25",
+       "comp": "NBA",
+       "adv": "PHI",
+       "nom": "Philadelphie",
+       "lieu": "ext",
+       "score": "93-106",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-23",
+       "comp": "NBA",
+       "adv": "MIA",
+       "nom": "Miami",
+       "lieu": "ext",
+       "score": "111-128",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-20",
+       "comp": "NBA",
+       "adv": "BOS",
+       "nom": "Boston",
+       "lieu": "dom",
+       "score": "121-113",
+       "res": "V",
+       "note": ""
+      }
+     ],
+     "ext": [
+      {
+       "date": "2026-12-28",
+       "comp": "NBA",
+       "adv": "TOR",
+       "nom": "Toronto",
+       "lieu": "ext",
+       "score": "108-95",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-26",
+       "comp": "NBA",
+       "adv": "BKN",
+       "nom": "Brooklyn",
+       "lieu": "ext",
+       "score": "113-110",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-23",
+       "comp": "NBA",
+       "adv": "OKC",
+       "nom": "Oklahoma City",
+       "lieu": "dom",
+       "score": "98-108",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-21",
+       "comp": "NBA",
+       "adv": "MEM",
+       "nom": "Memphis",
+       "lieu": "dom",
+       "score": "90-102",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-20",
+       "comp": "NBA",
+       "adv": "SAS",
+       "nom": "San Antonio",
+       "lieu": "dom",
+       "score": "96-109",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-18",
+       "comp": "NBA",
+       "adv": "SAC",
+       "nom": "Sacramento",
+       "lieu": "dom",
+       "score": "112-123",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-16",
+       "comp": "NBA",
+       "adv": "NYK",
+       "nom": "New York",
+       "lieu": "dom",
+       "score": "113-114",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-14",
+       "comp": "NBA",
+       "adv": "LAL",
+       "nom": "LA Lakers",
+       "lieu": "ext",
+       "score": "111-103",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-13",
+       "comp": "NBA",
+       "adv": "SAC",
+       "nom": "Sacramento",
+       "lieu": "ext",
+       "score": "110-122",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-10",
+       "comp": "NBA",
+       "adv": "BKN",
+       "nom": "Brooklyn",
+       "lieu": "ext",
+       "score": "121-116",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-07",
+       "comp": "NBA",
+       "adv": "GSW",
+       "nom": "Golden State",
+       "lieu": "dom",
+       "score": "119-120",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-02",
+       "comp": "NBA",
+       "adv": "LAL",
+       "nom": "LA Lakers",
+       "lieu": "dom",
+       "score": "123-129",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-30",
+       "comp": "NBA",
+       "adv": "SAC",
+       "nom": "Sacramento",
+       "lieu": "ext",
+       "score": "105-113",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-29",
+       "comp": "NBA",
+       "adv": "POR",
+       "nom": "Portland",
+       "lieu": "ext",
+       "score": "112-109",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-27",
+       "comp": "NBA",
+       "adv": "LAC",
+       "nom": "LA Clippers",
+       "lieu": "ext",
+       "score": "104-105",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-23",
+       "comp": "NBA",
+       "adv": "PHX",
+       "nom": "Phoenix",
+       "lieu": "dom",
+       "score": "119-123",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-21",
+       "comp": "NBA",
+       "adv": "SAS",
+       "nom": "San Antonio",
+       "lieu": "ext",
+       "score": "114-91",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-20",
+       "comp": "NBA",
+       "adv": "OKC",
+       "nom": "Oklahoma City",
+       "lieu": "ext",
+       "score": "126-120",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-18",
+       "comp": "NBA",
+       "adv": "DET",
+       "nom": "Detroit",
+       "lieu": "dom",
+       "score": "109-122",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-16",
+       "comp": "NBA",
+       "adv": "GSW",
+       "nom": "Golden State",
+       "lieu": "dom",
+       "score": "115-94",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-14",
+       "comp": "NBA",
+       "adv": "DEN",
+       "nom": "Denver",
+       "lieu": "dom",
+       "score": "108-116",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-13",
+       "comp": "NBA",
+       "adv": "MEM",
+       "nom": "Memphis",
+       "lieu": "dom",
+       "score": "111-142",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-11",
+       "comp": "NBA",
+       "adv": "BKN",
+       "nom": "Brooklyn",
+       "lieu": "dom",
+       "score": "111-145",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-09",
+       "comp": "NBA",
+       "adv": "GSW",
+       "nom": "Golden State",
+       "lieu": "ext",
+       "score": "138-87",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-08",
+       "comp": "NBA",
+       "adv": "LAC",
+       "nom": "LA Clippers",
+       "lieu": "ext",
+       "score": "139-123",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-06",
+       "comp": "NBA",
+       "adv": "MIN",
+       "nom": "Minnesota",
+       "lieu": "dom",
+       "score": "109-115",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-04",
+       "comp": "NBA",
+       "adv": "UTA",
+       "nom": "Utah",
+       "lieu": "dom",
+       "score": "120-113",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-02",
+       "comp": "NBA",
+       "adv": "MEM",
+       "nom": "Memphis",
+       "lieu": "ext",
+       "score": "134-135",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-31",
+       "comp": "NBA",
+       "adv": "ATL",
+       "nom": "Atlanta",
+       "lieu": "dom",
+       "score": "121-99",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-29",
+       "comp": "NBA",
+       "adv": "SAC",
+       "nom": "Sacramento",
+       "lieu": "dom",
+       "score": "132-120",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-28",
+       "comp": "NBA",
+       "adv": "DEN",
+       "nom": "Denver",
+       "lieu": "dom",
+       "score": "91-104",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-10-24",
+       "comp": "NBA",
+       "adv": "DEN",
+       "nom": "Denver",
+       "lieu": "ext",
+       "score": "141-135",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-10-23",
+       "comp": "NBA",
+       "adv": "UTA",
+       "nom": "Utah",
+       "lieu": "ext",
+       "score": "120-119",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-10-21",
+       "comp": "NBA",
+       "adv": "IND",
+       "nom": "Indiana",
+       "lieu": "dom",
+       "score": "120-123",
+       "res": "D",
+       "note": ""
+      }
+     ]
+    }
+   },
+   "buteurs": {
+    "dom": [
+     [
+      "Duncan Robinson",
+      15.2,
+      25,
+      "drobinson",
+      14.4,
+      12,
+      16.0,
+      13,
+      {
+       "all": [
+        25,
+        29.9,
+        42.7,
+        3.4,
+        2.1,
+        2.4,
+        15.2
+       ],
+       "dom": [
+        12,
+        29.9,
+        41.8,
+        3.1,
+        1.9,
+        2.3,
+        14.4
+       ],
+       "ext": [
+        13,
+        29.9,
+        43.4,
+        3.6,
+        2.3,
+        2.5,
+        16.0
+       ],
+       "dec": [
+        12,
+        13.8
+       ]
+      }
+     ],
+     [
+      "Daniss Jenkins",
+      14.9,
+      32,
+      "jenkins",
+      14.7,
+      15,
+      15.1,
+      17,
+      {
+       "all": [
+        32,
+        31.5,
+        44.1,
+        2.4,
+        3.3,
+        4.7,
+        14.9
+       ],
+       "dom": [
+        15,
+        31.1,
+        43.8,
+        2.5,
+        2.9,
+        3.8,
+        14.7
+       ],
+       "ext": [
+        17,
+        31.8,
+        44.4,
+        2.3,
+        3.6,
+        5.5,
+        15.1
+       ],
+       "dec": [
+        12,
+        17.6
+       ]
+      }
+     ],
+     [
+      "Isaiah Joe",
+      14.5,
+      21,
+      "ijoe",
+      15.7,
+      10,
+      13.4,
+      11,
+      {
+       "all": [
+        21,
+        26.9,
+        43.2,
+        2.9,
+        2.3,
+        3.1,
+        14.5
+       ],
+       "dom": [
+        10,
+        29.5,
+        39.7,
+        3.2,
+        2.4,
+        3.3,
+        15.7
+       ],
+       "ext": [
+        11,
+        24.5,
+        46.8,
+        2.5,
+        2.2,
+        2.9,
+        13.4
+       ],
+       "dec": [
+        11,
+        14.5
+       ]
+      }
+     ]
+    ],
+    "ext": [
+     [
+      "Zion Williamson",
+      22.3,
+      30,
+      "zion"
+     ],
+     [
+      "Jeremiah Fears",
+      15.1,
+      34,
+      "fears"
+     ],
+     [
+      "Derik Queen",
+      10.9,
+      34,
+      "queen"
+     ]
+    ],
+    "note": "Points par match en saison régulière NBA (sources ESPN et basketball-reference, au 30 décembre). Trey Murphy III a été transféré à Brooklyn."
+   },
+   "h2h": {
+    "note": "Depuis la saison 2012-2013 : 29 matchs, 9 victoires de Detroit et 20 de New Orleans. À domicile, Detroit a gagné 4 de ses 14 matchs.",
+    "tous": [
+     [
+      "2026-11-18",
+      "NBA",
+      "NOP",
+      "109-122",
+      "DET",
+      ""
+     ],
+     [
+      "2026-03-26",
+      "NBA",
+      "DET",
+      "129-108",
+      "NOP",
+      ""
+     ],
+     [
+      "2026-01-21",
+      "NBA",
+      "NOP",
+      "104-112",
+      "DET",
+      ""
+     ],
+     [
+      "2025-03-23",
+      "NBA",
+      "DET",
+      "136-130",
+      "NOP",
+      ""
+     ],
+     [
+      "2025-03-17",
+      "NBA",
+      "NOP",
+      "81-127",
+      "DET",
+      ""
+     ],
+     [
+      "2024-03-24",
+      "NBA",
+      "DET",
+      "101-114",
+      "NOP",
+      ""
+     ],
+     [
+      "2023-11-02",
+      "NBA",
+      "NOP",
+      "125-116",
+      "DET",
+      ""
+     ],
+     [
+      "2023-01-13",
+      "NBA",
+      "DET",
+      "110-116",
+      "NOP",
+      ""
+     ],
+     [
+      "2022-12-07",
+      "NBA",
+      "NOP",
+      "104-98",
+      "DET",
+      ""
+     ],
+     [
+      "2022-02-01",
+      "NBA",
+      "DET",
+      "101-111",
+      "NOP",
+      ""
+     ],
+     [
+      "2021-12-10",
+      "NBA",
+      "NOP",
+      "109-93",
+      "DET",
+      ""
+     ],
+     [
+      "2021-02-24",
+      "NBA",
+      "NOP",
+      "128-118",
+      "DET",
+      ""
+     ],
+     [
+      "2021-02-14",
+      "NBA",
+      "DET",
+      "123-112",
+      "NOP",
+      ""
+     ],
+     [
+      "2020-01-13",
+      "NBA",
+      "DET",
+      "110-117",
+      "NOP",
+      ""
+     ],
+     [
+      "2019-12-09",
+      "NBA",
+      "NOP",
+      "103-105",
+      "DET",
+      ""
+     ],
+     [
+      "2019-01-23",
+      "NBA",
+      "NOP",
+      "94-98",
+      "DET",
+      ""
+     ],
+     [
+      "2018-12-09",
+      "NBA",
+      "DET",
+      "108-116",
+      "NOP",
+      ""
+     ],
+     [
+      "2018-02-12",
+      "NBA",
+      "DET",
+      "103-118",
+      "NOP",
+      ""
+     ],
+     [
+      "2018-01-08",
+      "NBA",
+      "NOP",
+      "112-109",
+      "DET",
+      ""
+     ],
+     [
+      "2017-03-01",
+      "NBA",
+      "NOP",
+      "109-86",
+      "DET",
+      ""
+     ],
+     [
+      "2017-02-01",
+      "NBA",
+      "DET",
+      "118-98",
+      "NOP",
+      ""
+     ],
+     [
+      "2016-02-21",
+      "NBA",
+      "DET",
+      "106-111",
+      "NOP",
+      ""
+     ],
+     [
+      "2016-01-21",
+      "NBA",
+      "NOP",
+      "115-99",
+      "DET",
+      ""
+     ],
+     [
+      "2015-03-04",
+      "NBA",
+      "NOP",
+      "88-85",
+      "DET",
+      ""
+     ],
+     [
+      "2015-01-14",
+      "NBA",
+      "DET",
+      "94-105",
+      "NOP",
+      ""
+     ],
+     [
+      "2014-01-24",
+      "NBA",
+      "DET",
+      "101-103",
+      "NOP",
+      ""
+     ],
+     [
+      "2013-12-11",
+      "NBA",
+      "NOP",
+      "111-106",
+      "DET",
+      ""
+     ],
+     [
+      "2013-03-01",
+      "NBA",
+      "NOP",
+      "100-95",
+      "DET",
+      ""
+     ],
+     [
+      "2013-02-11",
+      "NBA",
+      "DET",
+      "86-105",
+      "NOP",
+      ""
+     ]
+    ],
+    "source": "basketball-reference.com"
+   },
+   "classements": [
+    [
+     "Est",
+     [
+      [
+       1,
+       "BOS",
+       "Boston",
+       24,
+       8
+      ],
+      [
+       2,
+       "PHI",
+       "Philadelphie",
+       22,
+       11
+      ],
+      [
+       3,
+       "MIA",
+       "Miami",
+       20,
+       13
+      ],
+      [
+       4,
+       "DET",
+       "Detroit",
+       19,
+       13
+      ],
+      [
+       5,
+       "ATL",
+       "Atlanta",
+       19,
+       13
+      ],
+      [
+       6,
+       "ORL",
+       "Orlando",
+       17,
+       15
+      ],
+      [
+       7,
+       "NYK",
+       "New York",
+       16,
+       16
+      ],
+      [
+       8,
+       "CLE",
+       "Cleveland",
+       15,
+       18
+      ],
+      [
+       9,
+       "IND",
+       "Indiana",
+       15,
+       18
+      ],
+      [
+       10,
+       "CHA",
+       "Charlotte",
+       14,
+       18
+      ],
+      [
+       11,
+       "CHI",
+       "Chicago",
+       13,
+       19
+      ],
+      [
+       12,
+       "TOR",
+       "Toronto",
+       13,
+       19
+      ],
+      [
+       13,
+       "BKN",
+       "Brooklyn",
+       12,
+       21
+      ],
+      [
+       14,
+       "WAS",
+       "Washington",
+       12,
+       21
+      ],
+      [
+       15,
+       "MIL",
+       "Milwaukee",
+       5,
+       29
+      ]
+     ]
+    ],
+    [
+     "Ouest",
+     [
+      [
+       1,
+       "SAS",
+       "San Antonio",
+       29,
+       6
+      ],
+      [
+       2,
+       "LAL",
+       "LA Lakers",
+       25,
+       8
+      ],
+      [
+       3,
+       "HOU",
+       "Houston",
+       22,
+       10
+      ],
+      [
+       4,
+       "MIN",
+       "Minnesota",
+       22,
+       12
+      ],
+      [
+       5,
+       "DAL",
+       "Dallas",
+       20,
+       11
+      ],
+      [
+       6,
+       "MEM",
+       "Memphis",
+       22,
+       13
+      ],
+      [
+       7,
+       "DEN",
+       "Denver",
+       18,
+       13
+      ],
+      [
+       8,
+       "OKC",
+       "Oklahoma City",
+       19,
+       14
+      ],
+      [
+       9,
+       "POR",
+       "Portland",
+       18,
+       15
+      ],
+      [
+       10,
+       "PHX",
+       "Phoenix",
+       16,
+       16
+      ],
+      [
+       11,
+       "GSW",
+       "Golden State",
+       16,
+       17
+      ],
+      [
+       12,
+       "UTA",
+       "Utah",
+       9,
+       24
+      ],
+      [
+       13,
+       "NOP",
+       "New Orleans",
+       8,
+       26
+      ],
+      [
+       14,
+       "LAC",
+       "LA Clippers",
+       6,
+       26
+      ],
+      [
+       15,
+       "SAC",
+       "Sacramento",
+       4,
+       27
+      ]
+     ]
+    ]
+   ],
+   "classements_dom": [
+    [
+     "Est",
+     [
+      [
+       1,
+       "BOS",
+       "Boston",
+       14,
+       2
+      ],
+      [
+       2,
+       "MIA",
+       "Miami",
+       13,
+       5
+      ],
+      [
+       3,
+       "PHI",
+       "Philadelphie",
+       11,
+       6
+      ],
+      [
+       4,
+       "ATL",
+       "Atlanta",
+       9,
+       7
+      ],
+      [
+       5,
+       "CLE",
+       "Cleveland",
+       10,
+       8
+      ],
+      [
+       6,
+       "DET",
+       "Detroit",
+       8,
+       7
+      ],
+      [
+       7,
+       "CHA",
+       "Charlotte",
+       9,
+       9
+      ],
+      [
+       8,
+       "NYK",
+       "New York",
+       8,
+       8
+      ],
+      [
+       9,
+       "TOR",
+       "Toronto",
+       8,
+       8
+      ],
+      [
+       10,
+       "IND",
+       "Indiana",
+       7,
+       8
+      ],
+      [
+       11,
+       "WAS",
+       "Washington",
+       7,
+       9
+      ],
+      [
+       12,
+       "CHI",
+       "Chicago",
+       6,
+       10
+      ],
+      [
+       13,
+       "ORL",
+       "Orlando",
+       5,
+       9
+      ],
+      [
+       14,
+       "BKN",
+       "Brooklyn",
+       5,
+       11
+      ],
+      [
+       15,
+       "MIL",
+       "Milwaukee",
+       4,
+       13
+      ]
+     ]
+    ],
+    [
+     "Ouest",
+     [
+      [
+       1,
+       "LAL",
+       "LA Lakers",
+       14,
+       3
+      ],
+      [
+       2,
+       "HOU",
+       "Houston",
+       14,
+       3
+      ],
+      [
+       3,
+       "SAS",
+       "San Antonio",
+       13,
+       4
+      ],
+      [
+       4,
+       "GSW",
+       "Golden State",
+       11,
+       4
+      ],
+      [
+       5,
+       "DAL",
+       "Dallas",
+       12,
+       5
+      ],
+      [
+       6,
+       "OKC",
+       "Oklahoma City",
+       9,
+       5
+      ],
+      [
+       7,
+       "POR",
+       "Portland",
+       8,
+       6
+      ],
+      [
+       8,
+       "MIN",
+       "Minnesota",
+       10,
+       8
+      ],
+      [
+       9,
+       "MEM",
+       "Memphis",
+       9,
+       9
+      ],
+      [
+       10,
+       "DEN",
+       "Denver",
+       7,
+       7
+      ],
+      [
+       11,
+       "PHX",
+       "Phoenix",
+       8,
+       9
+      ],
+      [
+       12,
+       "LAC",
+       "LA Clippers",
+       5,
+       11
+      ],
+      [
+       13,
+       "NOP",
+       "New Orleans",
+       4,
+       15
+      ],
+      [
+       14,
+       "UTA",
+       "Utah",
+       3,
+       13
+      ],
+      [
+       15,
+       "SAC",
+       "Sacramento",
+       2,
+       16
+      ]
+     ]
+    ]
+   ],
+   "classements_ext": [
+    [
+     "Est",
+     [
+      [
+       1,
+       "PHI",
+       "Philadelphie",
+       11,
+       5
+      ],
+      [
+       2,
+       "ORL",
+       "Orlando",
+       12,
+       6
+      ],
+      [
+       3,
+       "DET",
+       "Detroit",
+       11,
+       6
+      ],
+      [
+       4,
+       "BOS",
+       "Boston",
+       10,
+       6
+      ],
+      [
+       5,
+       "ATL",
+       "Atlanta",
+       10,
+       6
+      ],
+      [
+       6,
+       "NYK",
+       "New York",
+       8,
+       8
+      ],
+      [
+       7,
+       "MIA",
+       "Miami",
+       7,
+       8
+      ],
+      [
+       8,
+       "IND",
+       "Indiana",
+       8,
+       10
+      ],
+      [
+       9,
+       "CHI",
+       "Chicago",
+       7,
+       9
+      ],
+      [
+       10,
+       "BKN",
+       "Brooklyn",
+       7,
+       10
+      ],
+      [
+       11,
+       "CHA",
+       "Charlotte",
+       5,
+       9
+      ],
+      [
+       12,
+       "CLE",
+       "Cleveland",
+       5,
+       10
+      ],
+      [
+       13,
+       "TOR",
+       "Toronto",
+       5,
+       11
+      ],
+      [
+       14,
+       "WAS",
+       "Washington",
+       5,
+       12
+      ],
+      [
+       15,
+       "MIL",
+       "Milwaukee",
+       1,
+       16
+      ]
+     ]
+    ],
+    [
+     "Ouest",
+     [
+      [
+       1,
+       "SAS",
+       "San Antonio",
+       16,
+       2
+      ],
+      [
+       2,
+       "MEM",
+       "Memphis",
+       13,
+       4
+      ],
+      [
+       3,
+       "MIN",
+       "Minnesota",
+       12,
+       4
+      ],
+      [
+       4,
+       "LAL",
+       "LA Lakers",
+       11,
+       5
+      ],
+      [
+       5,
+       "DEN",
+       "Denver",
+       11,
+       6
+      ],
+      [
+       6,
+       "DAL",
+       "Dallas",
+       8,
+       6
+      ],
+      [
+       7,
+       "HOU",
+       "Houston",
+       8,
+       7
+      ],
+      [
+       8,
+       "PHX",
+       "Phoenix",
+       8,
+       7
+      ],
+      [
+       9,
+       "OKC",
+       "Oklahoma City",
+       10,
+       9
+      ],
+      [
+       10,
+       "POR",
+       "Portland",
+       10,
+       9
+      ],
+      [
+       11,
+       "UTA",
+       "Utah",
+       6,
+       11
+      ],
+      [
+       12,
+       "GSW",
+       "Golden State",
+       5,
+       13
+      ],
+      [
+       13,
+       "NOP",
+       "New Orleans",
+       4,
+       11
+      ],
+      [
+       14,
+       "SAC",
+       "Sacramento",
+       2,
+       11
+      ],
+      [
+       15,
+       "LAC",
+       "LA Clippers",
+       1,
+       15
+      ]
+     ]
+    ]
+   ],
+   "classement_complet": [
+    [
+     1,
+     "BOS",
+     "Boston",
+     24,
+     8
+    ],
+    [
+     2,
+     "PHI",
+     "Philadelphie",
+     22,
+     11
+    ],
+    [
+     3,
+     "MIA",
+     "Miami",
+     20,
+     13
+    ],
+    [
+     4,
+     "DET",
+     "Detroit",
+     19,
+     13
+    ],
+    [
+     5,
+     "ATL",
+     "Atlanta",
+     19,
+     13
+    ],
+    [
+     6,
+     "ORL",
+     "Orlando",
+     17,
+     15
+    ],
+    [
+     7,
+     "NYK",
+     "New York",
+     16,
+     16
+    ],
+    [
+     8,
+     "CLE",
+     "Cleveland",
+     15,
+     18
+    ],
+    [
+     9,
+     "IND",
+     "Indiana",
+     15,
+     18
+    ],
+    [
+     10,
+     "CHA",
+     "Charlotte",
+     14,
+     18
+    ],
+    [
+     11,
+     "CHI",
+     "Chicago",
+     13,
+     19
+    ],
+    [
+     12,
+     "TOR",
+     "Toronto",
+     13,
+     19
+    ],
+    [
+     13,
+     "BKN",
+     "Brooklyn",
+     12,
+     21
+    ],
+    [
+     14,
+     "WAS",
+     "Washington",
+     12,
+     21
+    ],
+    [
+     15,
+     "MIL",
+     "Milwaukee",
+     5,
+     29
+    ]
+   ],
+   "conf": "Est",
+   "homme": {
+    "nom": "Zion Williamson",
+    "club": "NOP",
+    "photo": "img/cut/zion.png",
+    "texte": "Meilleur marqueur de New Orleans, présent sur 30 des 34 matchs de la saison.",
+    "chiffres": [
+     [
+      "22,3",
+      "points par match"
+     ],
+     [
+      "30",
+      "matchs joués"
+     ]
+    ]
+   },
+   "compos": "Les cinq de départ sont annoncés environ 30 minutes avant le coup d'envoi. Statuts des joueurs : rapport ESPN du 29 décembre, à confirmer avant le match.",
+   "derniers": {
+    "dom": [
+     {
+      "date": "2026-12-27",
+      "comp": "NBA",
+      "adv": "POR",
+      "nom": "Portland",
+      "lieu": "dom",
+      "score": "104-97",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-26",
+      "comp": "NBA",
+      "adv": "CHI",
+      "nom": "Chicago",
+      "lieu": "ext",
+      "score": "106-115",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-23",
+      "comp": "NBA",
+      "adv": "ATL",
+      "nom": "Atlanta",
+      "lieu": "ext",
+      "score": "129-102",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-22",
+      "comp": "NBA",
+      "adv": "OKC",
+      "nom": "Oklahoma City",
+      "lieu": "ext",
+      "score": "117-127",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-20",
+      "comp": "NBA",
+      "adv": "BOS",
+      "nom": "Boston",
+      "lieu": "ext",
+      "score": "118-115",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-18",
+      "comp": "NBA",
+      "adv": "CLE",
+      "nom": "Cleveland",
+      "lieu": "dom",
+      "score": "118-109",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-16",
+      "comp": "NBA",
+      "adv": "PHX",
+      "nom": "Phoenix",
+      "lieu": "dom",
+      "score": "108-120",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-14",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "dom",
+      "score": "106-108",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-13",
+      "comp": "NBA",
+      "adv": "IND",
+      "nom": "Indiana",
+      "lieu": "ext",
+      "score": "122-108",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-10",
+      "comp": "NBA",
+      "adv": "PHI",
+      "nom": "Philadelphie",
+      "lieu": "ext",
+      "score": "93-110",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-05",
+      "comp": "NBA",
+      "adv": "BOS",
+      "nom": "Boston",
+      "lieu": "dom",
+      "score": "103-117",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-02",
+      "comp": "NBA",
+      "adv": "MEM",
+      "nom": "Memphis",
+      "lieu": "dom",
+      "score": "97-89",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-30",
+      "comp": "NBA",
+      "adv": "DEN",
+      "nom": "Denver",
+      "lieu": "dom",
+      "score": "112-99",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-29",
+      "comp": "NBA",
+      "adv": "ORL",
+      "nom": "Orlando",
+      "lieu": "dom",
+      "score": "101-108",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-27",
+      "comp": "NBA",
+      "adv": "MIL",
+      "nom": "Milwaukee",
+      "lieu": "dom",
+      "score": "113-98",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-24",
+      "comp": "NBA",
+      "adv": "ORL",
+      "nom": "Orlando",
+      "lieu": "ext",
+      "score": "86-104",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-22",
+      "comp": "NBA",
+      "adv": "ATL",
+      "nom": "Atlanta",
+      "lieu": "ext",
+      "score": "107-97",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-20",
+      "comp": "NBA",
+      "adv": "TOR",
+      "nom": "Toronto",
+      "lieu": "dom",
+      "score": "102-105",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-18",
+      "comp": "NBA",
+      "adv": "NOP",
+      "nom": "New Orleans",
+      "lieu": "ext",
+      "score": "109-122",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-17",
+      "comp": "NBA",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "ext",
+      "score": "93-105",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-14",
+      "comp": "NBA",
+      "adv": "MIA",
+      "nom": "Miami",
+      "lieu": "ext",
+      "score": "137-117",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-12",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "ext",
+      "score": "140-144",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-09",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "dom",
+      "score": "122-111",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-08",
+      "comp": "NBA",
+      "adv": "LAL",
+      "nom": "LA Lakers",
+      "lieu": "dom",
+      "score": "116-121",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-04",
+      "comp": "NBA",
+      "adv": "PHI",
+      "nom": "Philadelphie",
+      "lieu": "dom",
+      "score": "106-112",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-02",
+      "comp": "NBA",
+      "adv": "CHA",
+      "nom": "Charlotte",
+      "lieu": "ext",
+      "score": "91-124",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-30",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "ext",
+      "score": "94-110",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-28",
+      "comp": "NBA",
+      "adv": "CHA",
+      "nom": "Charlotte",
+      "lieu": "dom",
+      "score": "97-89",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-27",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "ext",
+      "score": "111-97",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-25",
+      "comp": "NBA",
+      "adv": "PHI",
+      "nom": "Philadelphie",
+      "lieu": "ext",
+      "score": "93-106",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-23",
+      "comp": "NBA",
+      "adv": "MIA",
+      "nom": "Miami",
+      "lieu": "ext",
+      "score": "111-128",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-20",
+      "comp": "NBA",
+      "adv": "BOS",
+      "nom": "Boston",
+      "lieu": "dom",
+      "score": "121-113",
+      "res": "V",
+      "note": ""
+     }
+    ],
+    "ext": [
+     {
+      "date": "2026-12-28",
+      "comp": "NBA",
+      "adv": "TOR",
+      "nom": "Toronto",
+      "lieu": "ext",
+      "score": "108-95",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-26",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "ext",
+      "score": "113-110",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-23",
+      "comp": "NBA",
+      "adv": "OKC",
+      "nom": "Oklahoma City",
+      "lieu": "dom",
+      "score": "98-108",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-21",
+      "comp": "NBA",
+      "adv": "MEM",
+      "nom": "Memphis",
+      "lieu": "dom",
+      "score": "90-102",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-20",
+      "comp": "NBA",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "dom",
+      "score": "96-109",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-18",
+      "comp": "NBA",
+      "adv": "SAC",
+      "nom": "Sacramento",
+      "lieu": "dom",
+      "score": "112-123",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-16",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "dom",
+      "score": "113-114",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-14",
+      "comp": "NBA",
+      "adv": "LAL",
+      "nom": "LA Lakers",
+      "lieu": "ext",
+      "score": "111-103",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-13",
+      "comp": "NBA",
+      "adv": "SAC",
+      "nom": "Sacramento",
+      "lieu": "ext",
+      "score": "110-122",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-10",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "ext",
+      "score": "121-116",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-07",
+      "comp": "NBA",
+      "adv": "GSW",
+      "nom": "Golden State",
+      "lieu": "dom",
+      "score": "119-120",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-02",
+      "comp": "NBA",
+      "adv": "LAL",
+      "nom": "LA Lakers",
+      "lieu": "dom",
+      "score": "123-129",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-30",
+      "comp": "NBA",
+      "adv": "SAC",
+      "nom": "Sacramento",
+      "lieu": "ext",
+      "score": "105-113",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-29",
+      "comp": "NBA",
+      "adv": "POR",
+      "nom": "Portland",
+      "lieu": "ext",
+      "score": "112-109",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-27",
+      "comp": "NBA",
+      "adv": "LAC",
+      "nom": "LA Clippers",
+      "lieu": "ext",
+      "score": "104-105",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-23",
+      "comp": "NBA",
+      "adv": "PHX",
+      "nom": "Phoenix",
+      "lieu": "dom",
+      "score": "119-123",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-21",
+      "comp": "NBA",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "ext",
+      "score": "114-91",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-20",
+      "comp": "NBA",
+      "adv": "OKC",
+      "nom": "Oklahoma City",
+      "lieu": "ext",
+      "score": "126-120",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-18",
+      "comp": "NBA",
+      "adv": "DET",
+      "nom": "Detroit",
+      "lieu": "dom",
+      "score": "109-122",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-16",
+      "comp": "NBA",
+      "adv": "GSW",
+      "nom": "Golden State",
+      "lieu": "dom",
+      "score": "115-94",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-14",
+      "comp": "NBA",
+      "adv": "DEN",
+      "nom": "Denver",
+      "lieu": "dom",
+      "score": "108-116",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-13",
+      "comp": "NBA",
+      "adv": "MEM",
+      "nom": "Memphis",
+      "lieu": "dom",
+      "score": "111-142",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-11",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "dom",
+      "score": "111-145",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-09",
+      "comp": "NBA",
+      "adv": "GSW",
+      "nom": "Golden State",
+      "lieu": "ext",
+      "score": "138-87",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-08",
+      "comp": "NBA",
+      "adv": "LAC",
+      "nom": "LA Clippers",
+      "lieu": "ext",
+      "score": "139-123",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-06",
+      "comp": "NBA",
+      "adv": "MIN",
+      "nom": "Minnesota",
+      "lieu": "dom",
+      "score": "109-115",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-04",
+      "comp": "NBA",
+      "adv": "UTA",
+      "nom": "Utah",
+      "lieu": "dom",
+      "score": "120-113",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-02",
+      "comp": "NBA",
+      "adv": "MEM",
+      "nom": "Memphis",
+      "lieu": "ext",
+      "score": "134-135",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-31",
+      "comp": "NBA",
+      "adv": "ATL",
+      "nom": "Atlanta",
+      "lieu": "dom",
+      "score": "121-99",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-29",
+      "comp": "NBA",
+      "adv": "SAC",
+      "nom": "Sacramento",
+      "lieu": "dom",
+      "score": "132-120",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-28",
+      "comp": "NBA",
+      "adv": "DEN",
+      "nom": "Denver",
+      "lieu": "dom",
+      "score": "91-104",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-24",
+      "comp": "NBA",
+      "adv": "DEN",
+      "nom": "Denver",
+      "lieu": "ext",
+      "score": "141-135",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-23",
+      "comp": "NBA",
+      "adv": "UTA",
+      "nom": "Utah",
+      "lieu": "ext",
+      "score": "120-119",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-21",
+      "comp": "NBA",
+      "adv": "IND",
+      "nom": "Indiana",
+      "lieu": "dom",
+      "score": "120-123",
+      "res": "D",
+      "note": ""
+     }
+    ]
+   },
    "feuille": 1,
    "nf": 2,
    "bonus": false
   },
   "feuille-2026-12-30-2": {
+   "sport": "basket",
+   "competition": "NBA",
    "date": "2026-12-30",
-   "pub": "video",
+   "heure": "Nuit · 2h",
+   "heure_note": "dans la nuit de mercredi à jeudi",
+   "lieu": "United Center",
+   "dom": {
+    "ab": "CHI",
+    "nom": "Chicago Bulls",
+    "court": "Chicago",
+    "rang": "11e Est",
+    "vnd": "13-19"
+   },
+   "ext": {
+    "ab": "BOS",
+    "nom": "Boston Celtics",
+    "court": "Boston",
+    "rang": "1er Est",
+    "vnd": "24-8"
+   },
+   "avis": "Victoire de Boston",
+   "flammes": 4,
+   "basket": {
+    "pts": {
+     "dom": [
+      115.4,
+      118.5
+     ],
+     "ext": [
+      114.8,
+      104.4
+     ]
+    },
+    "lieu": {
+     "dom": [
+      116.9,
+      117.7
+     ],
+     "ext": [
+      109.9,
+      102.2
+     ]
+    },
+    "rec_lieu": {
+     "dom": [
+      6,
+      10
+     ],
+     "ext": [
+      10,
+      6
+     ]
+    },
+    "attendu": {
+     "dom": 110,
+     "ext": 114,
+     "total": 224
+    },
+    "leaders": [
+     [
+      "Norman Powell",
+      "CHI",
+      21.2,
+      "powell"
+     ],
+     [
+      "Jayson Tatum",
+      "BOS",
+      27.8,
+      "tatum"
+     ]
+    ],
+    "absents": {
+     "dom": [
+      [
+       "Zach Collins",
+       "",
+       "Incertain"
+      ],
+      [
+       "Nic Claxton",
+       "",
+       "Incertain"
+      ],
+      [
+       "Jalen Smith",
+       "",
+       "Absent"
+      ]
+     ],
+     "ext": [
+      [
+       "Devin Carter",
+       "",
+       "Incertain"
+      ]
+     ]
+    },
+    "methode": "Points attendus : moyenne entre l'attaque de chaque équipe (à domicile pour Chicago, à l'extérieur pour Boston) et la défense adverse.",
+    "derniers": {
+     "dom": [
+      {
+       "date": "2026-12-29",
+       "comp": "NBA",
+       "adv": "ATL",
+       "nom": "Atlanta",
+       "lieu": "ext",
+       "score": "112-111",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-26",
+       "comp": "NBA",
+       "adv": "DET",
+       "nom": "Detroit",
+       "lieu": "dom",
+       "score": "106-115",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-23",
+       "comp": "NBA",
+       "adv": "MIA",
+       "nom": "Miami",
+       "lieu": "ext",
+       "score": "110-143",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-21",
+       "comp": "NBA",
+       "adv": "MIA",
+       "nom": "Miami",
+       "lieu": "ext",
+       "score": "128-122",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-19",
+       "comp": "NBA",
+       "adv": "DAL",
+       "nom": "Dallas",
+       "lieu": "ext",
+       "score": "128-107",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-18",
+       "comp": "NBA",
+       "adv": "SAS",
+       "nom": "San Antonio",
+       "lieu": "ext",
+       "score": "107-111",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-16",
+       "comp": "NBA",
+       "adv": "UTA",
+       "nom": "Utah",
+       "lieu": "dom",
+       "score": "131-96",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-14",
+       "comp": "NBA",
+       "adv": "MIA",
+       "nom": "Miami",
+       "lieu": "dom",
+       "score": "120-125",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-13",
+       "comp": "NBA",
+       "adv": "HOU",
+       "nom": "Houston",
+       "lieu": "dom",
+       "score": "115-107",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-10",
+       "comp": "NBA",
+       "adv": "ORL",
+       "nom": "Orlando",
+       "lieu": "ext",
+       "score": "101-106",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-07",
+       "comp": "NBA",
+       "adv": "BKN",
+       "nom": "Brooklyn",
+       "lieu": "dom",
+       "score": "91-118",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-03",
+       "comp": "NBA",
+       "adv": "CLE",
+       "nom": "Cleveland",
+       "lieu": "dom",
+       "score": "104-116",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-12-01",
+       "comp": "NBA",
+       "adv": "NYK",
+       "nom": "New York",
+       "lieu": "dom",
+       "score": "123-117",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-28",
+       "comp": "NBA",
+       "adv": "IND",
+       "nom": "Indiana",
+       "lieu": "dom",
+       "score": "108-107",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-25",
+       "comp": "NBA",
+       "adv": "CHA",
+       "nom": "Charlotte",
+       "lieu": "ext",
+       "score": "105-107",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-23",
+       "comp": "NBA",
+       "adv": "CLE",
+       "nom": "Cleveland",
+       "lieu": "dom",
+       "score": "122-108",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-22",
+       "comp": "NBA",
+       "adv": "DEN",
+       "nom": "Denver",
+       "lieu": "dom",
+       "score": "145-151",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-20",
+       "comp": "NBA",
+       "adv": "WAS",
+       "nom": "Washington",
+       "lieu": "dom",
+       "score": "94-98",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-18",
+       "comp": "NBA",
+       "adv": "BKN",
+       "nom": "Brooklyn",
+       "lieu": "ext",
+       "score": "107-137",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-16",
+       "comp": "NBA",
+       "adv": "CLE",
+       "nom": "Cleveland",
+       "lieu": "ext",
+       "score": "126-115",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-14",
+       "comp": "NBA",
+       "adv": "MIN",
+       "nom": "Minnesota",
+       "lieu": "ext",
+       "score": "106-117",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-13",
+       "comp": "NBA",
+       "adv": "ATL",
+       "nom": "Atlanta",
+       "lieu": "dom",
+       "score": "125-117",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-11",
+       "comp": "NBA",
+       "adv": "SAS",
+       "nom": "San Antonio",
+       "lieu": "dom",
+       "score": "119-124",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-08",
+       "comp": "NBA",
+       "adv": "PHI",
+       "nom": "Philadelphie",
+       "lieu": "dom",
+       "score": "121-127",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-04",
+       "comp": "NBA",
+       "adv": "NYK",
+       "nom": "New York",
+       "lieu": "ext",
+       "score": "135-105",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-02",
+       "comp": "NBA",
+       "adv": "PHI",
+       "nom": "Philadelphie",
+       "lieu": "ext",
+       "score": "126-107",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-10-30",
+       "comp": "NBA",
+       "adv": "BOS",
+       "nom": "Boston",
+       "lieu": "ext",
+       "score": "125-111",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-10-28",
+       "comp": "NBA",
+       "adv": "NYK",
+       "nom": "New York",
+       "lieu": "dom",
+       "score": "127-133",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-10-26",
+       "comp": "NBA",
+       "adv": "BOS",
+       "nom": "Boston",
+       "lieu": "ext",
+       "score": "134-99",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-10-24",
+       "comp": "NBA",
+       "adv": "WAS",
+       "nom": "Washington",
+       "lieu": "dom",
+       "score": "120-124",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-10-23",
+       "comp": "NBA",
+       "adv": "MIL",
+       "nom": "Milwaukee",
+       "lieu": "ext",
+       "score": "125-132",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-21",
+       "comp": "NBA",
+       "adv": "TOR",
+       "nom": "Toronto",
+       "lieu": "ext",
+       "score": "135-92",
+       "res": "D",
+       "note": ""
+      }
+     ],
+     "ext": [
+      {
+       "date": "2026-12-28",
+       "comp": "NBA",
+       "adv": "CLE",
+       "nom": "Cleveland",
+       "lieu": "dom",
+       "score": "134-120",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-25",
+       "comp": "NBA",
+       "adv": "MIA",
+       "nom": "Miami",
+       "lieu": "dom",
+       "score": "131-85",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-23",
+       "comp": "NBA",
+       "adv": "POR",
+       "nom": "Portland",
+       "lieu": "dom",
+       "score": "107-104",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-20",
+       "comp": "NBA",
+       "adv": "DET",
+       "nom": "Detroit",
+       "lieu": "dom",
+       "score": "118-115",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-18",
+       "comp": "NBA",
+       "adv": "UTA",
+       "nom": "Utah",
+       "lieu": "dom",
+       "score": "144-129",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-16",
+       "comp": "NBA",
+       "adv": "WAS",
+       "nom": "Washington",
+       "lieu": "dom",
+       "score": "119-114",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-14",
+       "comp": "NBA",
+       "adv": "WAS",
+       "nom": "Washington",
+       "lieu": "dom",
+       "score": "134-103",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-13",
+       "comp": "NBA",
+       "adv": "BKN",
+       "nom": "Brooklyn",
+       "lieu": "ext",
+       "score": "105-115",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-08",
+       "comp": "NBA",
+       "adv": "ATL",
+       "nom": "Atlanta",
+       "lieu": "ext",
+       "score": "97-111",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-05",
+       "comp": "NBA",
+       "adv": "DET",
+       "nom": "Detroit",
+       "lieu": "ext",
+       "score": "103-117",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-12-02",
+       "comp": "NBA",
+       "adv": "CHA",
+       "nom": "Charlotte",
+       "lieu": "dom",
+       "score": "105-99",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-30",
+       "comp": "NBA",
+       "adv": "DAL",
+       "nom": "Dallas",
+       "lieu": "ext",
+       "score": "101-125",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-29",
+       "comp": "NBA",
+       "adv": "SAS",
+       "nom": "San Antonio",
+       "lieu": "ext",
+       "score": "126-105",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-27",
+       "comp": "NBA",
+       "adv": "ATL",
+       "nom": "Atlanta",
+       "lieu": "dom",
+       "score": "86-87",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-24",
+       "comp": "NBA",
+       "adv": "WAS",
+       "nom": "Washington",
+       "lieu": "ext",
+       "score": "116-131",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-22",
+       "comp": "NBA",
+       "adv": "GSW",
+       "nom": "Golden State",
+       "lieu": "ext",
+       "score": "88-87",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-21",
+       "comp": "NBA",
+       "adv": "SAC",
+       "nom": "Sacramento",
+       "lieu": "ext",
+       "score": "97-96",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-18",
+       "comp": "NBA",
+       "adv": "DEN",
+       "nom": "Denver",
+       "lieu": "ext",
+       "score": "105-101",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-16",
+       "comp": "NBA",
+       "adv": "ORL",
+       "nom": "Orlando",
+       "lieu": "dom",
+       "score": "105-115",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-15",
+       "comp": "NBA",
+       "adv": "DAL",
+       "nom": "Dallas",
+       "lieu": "dom",
+       "score": "131-94",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-11",
+       "comp": "NBA",
+       "adv": "TOR",
+       "nom": "Toronto",
+       "lieu": "ext",
+       "score": "93-98",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-10",
+       "comp": "NBA",
+       "adv": "PHI",
+       "nom": "Philadelphie",
+       "lieu": "ext",
+       "score": "101-123",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-08",
+       "comp": "NBA",
+       "adv": "MIL",
+       "nom": "Milwaukee",
+       "lieu": "ext",
+       "score": "97-117",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-06",
+       "comp": "NBA",
+       "adv": "CHA",
+       "nom": "Charlotte",
+       "lieu": "ext",
+       "score": "80-119",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-04",
+       "comp": "NBA",
+       "adv": "MIL",
+       "nom": "Milwaukee",
+       "lieu": "dom",
+       "score": "109-102",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-11-02",
+       "comp": "NBA",
+       "adv": "HOU",
+       "nom": "Houston",
+       "lieu": "ext",
+       "score": "109-93",
+       "res": "D",
+       "note": ""
+      },
+      {
+       "date": "2026-11-01",
+       "comp": "NBA",
+       "adv": "ORL",
+       "nom": "Orlando",
+       "lieu": "ext",
+       "score": "97-108",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-30",
+       "comp": "NBA",
+       "adv": "CHI",
+       "nom": "Chicago",
+       "lieu": "dom",
+       "score": "125-111",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-27",
+       "comp": "NBA",
+       "adv": "BKN",
+       "nom": "Brooklyn",
+       "lieu": "dom",
+       "score": "125-124",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-26",
+       "comp": "NBA",
+       "adv": "CHI",
+       "nom": "Chicago",
+       "lieu": "dom",
+       "score": "134-99",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-23",
+       "comp": "NBA",
+       "adv": "NYK",
+       "nom": "New York",
+       "lieu": "dom",
+       "score": "107-103",
+       "res": "V",
+       "note": ""
+      },
+      {
+       "date": "2026-10-20",
+       "comp": "NBA",
+       "adv": "DET",
+       "nom": "Detroit",
+       "lieu": "ext",
+       "score": "121-113",
+       "res": "D",
+       "note": ""
+      }
+     ]
+    }
+   },
+   "buteurs": {
+    "dom": [
+     [
+      "Norman Powell",
+      21.2,
+      21,
+      "powell"
+     ],
+     [
+      "Caleb Wilson",
+      17.9,
+      11,
+      "cwilson"
+     ],
+     [
+      "Matas Buzelis",
+      15.6,
+      31,
+      "buzelis"
+     ]
+    ],
+    "ext": [
+     [
+      "Jayson Tatum",
+      27.8,
+      28,
+      "tatum"
+     ],
+     [
+      "Paul George",
+      18.5,
+      25,
+      "george"
+     ],
+     [
+      "Derrick White",
+      13.9,
+      29,
+      "white"
+     ]
+    ],
+    "note": "Points par match en saison régulière NBA (source basketball-reference, au 29 décembre)"
+   },
+   "h2h": {
+    "note": "Depuis la saison 2012-2013 : 55 matchs, 22 victoires de Chicago et 33 de Boston. À domicile, Chicago a gagné 13 de ses 27 matchs.",
+    "tous": [
+     [
+      "2026-10-30",
+      "NBA",
+      "BOS",
+      "125-111",
+      "CHI",
+      ""
+     ],
+     [
+      "2026-10-26",
+      "NBA",
+      "BOS",
+      "134-99",
+      "CHI",
+      ""
+     ],
+     [
+      "2026-02-11",
+      "NBA",
+      "BOS",
+      "124-105",
+      "CHI",
+      ""
+     ],
+     [
+      "2026-01-24",
+      "NBA",
+      "CHI",
+      "114-111",
+      "BOS",
+      ""
+     ],
+     [
+      "2026-01-05",
+      "NBA",
+      "BOS",
+      "115-101",
+      "CHI",
+      ""
+     ],
+     [
+      "2025-01-29",
+      "NBA",
+      "BOS",
+      "122-100",
+      "CHI",
+      ""
+     ],
+     [
+      "2024-12-21",
+      "NBA",
+      "CHI",
+      "98-123",
+      "BOS",
+      ""
+     ],
+     [
+      "2024-12-19",
+      "NBA",
+      "BOS",
+      "108-117",
+      "CHI",
+      ""
+     ],
+     [
+      "2024-11-29",
+      "NBA",
+      "CHI",
+      "129-138",
+      "BOS",
+      ""
+     ],
+     [
+      "2024-03-23",
+      "NBA",
+      "CHI",
+      "113-124",
+      "BOS",
+      ""
+     ],
+     [
+      "2024-02-22",
+      "NBA",
+      "CHI",
+      "112-129",
+      "BOS",
+      ""
+     ],
+     [
+      "2023-11-28",
+      "NBA",
+      "BOS",
+      "124-97",
+      "CHI",
+      ""
+     ],
+     [
+      "2023-01-09",
+      "NBA",
+      "BOS",
+      "107-99",
+      "CHI",
+      ""
+     ],
+     [
+      "2022-11-21",
+      "NBA",
+      "CHI",
+      "121-107",
+      "BOS",
+      ""
+     ],
+     [
+      "2022-11-04",
+      "NBA",
+      "BOS",
+      "123-119",
+      "CHI",
+      ""
+     ],
+     [
+      "2022-10-24",
+      "NBA",
+      "CHI",
+      "120-102",
+      "BOS",
+      ""
+     ],
+     [
+      "2022-04-06",
+      "NBA",
+      "CHI",
+      "94-117",
+      "BOS",
+      ""
+     ],
+     [
+      "2022-01-15",
+      "NBA",
+      "BOS",
+      "114-112",
+      "CHI",
+      ""
+     ],
+     [
+      "2021-11-01",
+      "NBA",
+      "BOS",
+      "114-128",
+      "CHI",
+      ""
+     ],
+     [
+      "2021-05-07",
+      "NBA",
+      "CHI",
+      "121-99",
+      "BOS",
+      ""
+     ],
+     [
+      "2021-04-19",
+      "NBA",
+      "BOS",
+      "96-102",
+      "CHI",
+      ""
+     ],
+     [
+      "2021-01-25",
+      "NBA",
+      "CHI",
+      "103-119",
+      "BOS",
+      ""
+     ],
+     [
+      "2020-01-13",
+      "NBA",
+      "BOS",
+      "113-101",
+      "CHI",
+      ""
+     ],
+     [
+      "2020-01-04",
+      "NBA",
+      "CHI",
+      "104-111",
+      "BOS",
+      ""
+     ],
+     [
+      "2019-02-23",
+      "NBA",
+      "CHI",
+      "126-116",
+      "BOS",
+      ""
+     ],
+     [
+      "2018-12-08",
+      "NBA",
+      "CHI",
+      "77-133",
+      "BOS",
+      ""
+     ],
+     [
+      "2018-11-14",
+      "NBA",
+      "BOS",
+      "111-82",
+      "CHI",
+      ""
+     ],
+     [
+      "2018-04-06",
+      "NBA",
+      "BOS",
+      "111-104",
+      "CHI",
+      ""
+     ],
+     [
+      "2018-03-05",
+      "NBA",
+      "CHI",
+      "89-105",
+      "BOS",
+      ""
+     ],
+     [
+      "2017-12-23",
+      "NBA",
+      "BOS",
+      "117-92",
+      "CHI",
+      ""
+     ],
+     [
+      "2017-12-11",
+      "NBA",
+      "CHI",
+      "108-85",
+      "BOS",
+      ""
+     ],
+     [
+      "2017-04-28",
+      "Playoffs NBA",
+      "CHI",
+      "83-105",
+      "BOS",
+      "Playoffs"
+     ],
+     [
+      "2017-04-26",
+      "Playoffs NBA",
+      "BOS",
+      "108-97",
+      "CHI",
+      "Playoffs"
+     ],
+     [
+      "2017-04-23",
+      "Playoffs NBA",
+      "CHI",
+      "95-104",
+      "BOS",
+      "Playoffs"
+     ],
+     [
+      "2017-04-21",
+      "Playoffs NBA",
+      "CHI",
+      "87-104",
+      "BOS",
+      "Playoffs"
+     ],
+     [
+      "2017-04-18",
+      "Playoffs NBA",
+      "BOS",
+      "97-111",
+      "CHI",
+      "Playoffs"
+     ],
+     [
+      "2017-04-16",
+      "Playoffs NBA",
+      "BOS",
+      "102-106",
+      "CHI",
+      "Playoffs"
+     ],
+     [
+      "2017-03-12",
+      "NBA",
+      "BOS",
+      "100-80",
+      "CHI",
+      ""
+     ],
+     [
+      "2017-02-16",
+      "NBA",
+      "CHI",
+      "104-103",
+      "BOS",
+      ""
+     ],
+     [
+      "2016-11-02",
+      "NBA",
+      "BOS",
+      "107-100",
+      "CHI",
+      ""
+     ],
+     [
+      "2016-10-27",
+      "NBA",
+      "CHI",
+      "105-99",
+      "BOS",
+      ""
+     ],
+     [
+      "2016-01-22",
+      "NBA",
+      "BOS",
+      "110-101",
+      "CHI",
+      ""
+     ],
+     [
+      "2016-01-07",
+      "NBA",
+      "CHI",
+      "101-92",
+      "BOS",
+      ""
+     ],
+     [
+      "2015-12-09",
+      "NBA",
+      "BOS",
+      "105-100",
+      "CHI",
+      ""
+     ],
+     [
+      "2015-01-16",
+      "NBA",
+      "BOS",
+      "103-119",
+      "CHI",
+      ""
+     ],
+     [
+      "2015-01-03",
+      "NBA",
+      "CHI",
+      "109-104",
+      "BOS",
+      ""
+     ],
+     [
+      "2014-11-28",
+      "NBA",
+      "BOS",
+      "102-109",
+      "CHI",
+      ""
+     ],
+     [
+      "2014-11-08",
+      "NBA",
+      "CHI",
+      "101-106",
+      "BOS",
+      ""
+     ],
+     [
+      "2014-03-31",
+      "NBA",
+      "CHI",
+      "94-80",
+      "BOS",
+      ""
+     ],
+     [
+      "2014-03-30",
+      "NBA",
+      "BOS",
+      "102-107",
+      "CHI",
+      ""
+     ],
+     [
+      "2014-01-02",
+      "NBA",
+      "CHI",
+      "94-82",
+      "BOS",
+      ""
+     ],
+     [
+      "2013-02-13",
+      "NBA",
+      "BOS",
+      "71-69",
+      "CHI",
+      ""
+     ],
+     [
+      "2013-01-18",
+      "NBA",
+      "BOS",
+      "99-100",
+      "CHI",
+      ""
+     ],
+     [
+      "2012-12-18",
+      "NBA",
+      "CHI",
+      "100-89",
+      "BOS",
+      ""
+     ],
+     [
+      "2012-11-12",
+      "NBA",
+      "CHI",
+      "95-101",
+      "BOS",
+      ""
+     ]
+    ],
+    "source": "basketball-reference.com"
+   },
+   "classements": [
+    [
+     "Est",
+     [
+      [
+       1,
+       "BOS",
+       "Boston",
+       24,
+       8
+      ],
+      [
+       2,
+       "PHI",
+       "Philadelphie",
+       22,
+       11
+      ],
+      [
+       3,
+       "MIA",
+       "Miami",
+       20,
+       13
+      ],
+      [
+       4,
+       "DET",
+       "Detroit",
+       19,
+       13
+      ],
+      [
+       5,
+       "ATL",
+       "Atlanta",
+       19,
+       13
+      ],
+      [
+       6,
+       "ORL",
+       "Orlando",
+       17,
+       15
+      ],
+      [
+       7,
+       "NYK",
+       "New York",
+       16,
+       16
+      ],
+      [
+       8,
+       "CLE",
+       "Cleveland",
+       15,
+       18
+      ],
+      [
+       9,
+       "IND",
+       "Indiana",
+       15,
+       18
+      ],
+      [
+       10,
+       "CHA",
+       "Charlotte",
+       14,
+       18
+      ],
+      [
+       11,
+       "CHI",
+       "Chicago",
+       13,
+       19
+      ],
+      [
+       12,
+       "TOR",
+       "Toronto",
+       13,
+       19
+      ],
+      [
+       13,
+       "BKN",
+       "Brooklyn",
+       12,
+       21
+      ],
+      [
+       14,
+       "WAS",
+       "Washington",
+       12,
+       21
+      ],
+      [
+       15,
+       "MIL",
+       "Milwaukee",
+       5,
+       29
+      ]
+     ]
+    ]
+   ],
+   "classements_dom": [
+    [
+     "Est",
+     [
+      [
+       1,
+       "BOS",
+       "Boston",
+       14,
+       2
+      ],
+      [
+       2,
+       "MIA",
+       "Miami",
+       13,
+       5
+      ],
+      [
+       3,
+       "PHI",
+       "Philadelphie",
+       11,
+       6
+      ],
+      [
+       4,
+       "ATL",
+       "Atlanta",
+       9,
+       7
+      ],
+      [
+       5,
+       "CLE",
+       "Cleveland",
+       10,
+       8
+      ],
+      [
+       6,
+       "DET",
+       "Detroit",
+       8,
+       7
+      ],
+      [
+       7,
+       "CHA",
+       "Charlotte",
+       9,
+       9
+      ],
+      [
+       8,
+       "NYK",
+       "New York",
+       8,
+       8
+      ],
+      [
+       9,
+       "TOR",
+       "Toronto",
+       8,
+       8
+      ],
+      [
+       10,
+       "IND",
+       "Indiana",
+       7,
+       8
+      ],
+      [
+       11,
+       "WAS",
+       "Washington",
+       7,
+       9
+      ],
+      [
+       12,
+       "CHI",
+       "Chicago",
+       6,
+       10
+      ],
+      [
+       13,
+       "ORL",
+       "Orlando",
+       5,
+       9
+      ],
+      [
+       14,
+       "BKN",
+       "Brooklyn",
+       5,
+       11
+      ],
+      [
+       15,
+       "MIL",
+       "Milwaukee",
+       4,
+       13
+      ]
+     ]
+    ]
+   ],
+   "classements_ext": [
+    [
+     "Est",
+     [
+      [
+       1,
+       "PHI",
+       "Philadelphie",
+       11,
+       5
+      ],
+      [
+       2,
+       "ORL",
+       "Orlando",
+       12,
+       6
+      ],
+      [
+       3,
+       "DET",
+       "Detroit",
+       11,
+       6
+      ],
+      [
+       4,
+       "BOS",
+       "Boston",
+       10,
+       6
+      ],
+      [
+       5,
+       "ATL",
+       "Atlanta",
+       10,
+       6
+      ],
+      [
+       6,
+       "NYK",
+       "New York",
+       8,
+       8
+      ],
+      [
+       7,
+       "MIA",
+       "Miami",
+       7,
+       8
+      ],
+      [
+       8,
+       "IND",
+       "Indiana",
+       8,
+       10
+      ],
+      [
+       9,
+       "CHI",
+       "Chicago",
+       7,
+       9
+      ],
+      [
+       10,
+       "BKN",
+       "Brooklyn",
+       7,
+       10
+      ],
+      [
+       11,
+       "CHA",
+       "Charlotte",
+       5,
+       9
+      ],
+      [
+       12,
+       "CLE",
+       "Cleveland",
+       5,
+       10
+      ],
+      [
+       13,
+       "TOR",
+       "Toronto",
+       5,
+       11
+      ],
+      [
+       14,
+       "WAS",
+       "Washington",
+       5,
+       12
+      ],
+      [
+       15,
+       "MIL",
+       "Milwaukee",
+       1,
+       16
+      ]
+     ]
+    ]
+   ],
+   "classement_complet": [
+    [
+     1,
+     "BOS",
+     "Boston",
+     24,
+     8
+    ],
+    [
+     2,
+     "PHI",
+     "Philadelphie",
+     22,
+     11
+    ],
+    [
+     3,
+     "MIA",
+     "Miami",
+     20,
+     13
+    ],
+    [
+     4,
+     "DET",
+     "Detroit",
+     19,
+     13
+    ],
+    [
+     5,
+     "ATL",
+     "Atlanta",
+     19,
+     13
+    ],
+    [
+     6,
+     "ORL",
+     "Orlando",
+     17,
+     15
+    ],
+    [
+     7,
+     "NYK",
+     "New York",
+     16,
+     16
+    ],
+    [
+     8,
+     "CLE",
+     "Cleveland",
+     15,
+     18
+    ],
+    [
+     9,
+     "IND",
+     "Indiana",
+     15,
+     18
+    ],
+    [
+     10,
+     "CHA",
+     "Charlotte",
+     14,
+     18
+    ],
+    [
+     11,
+     "CHI",
+     "Chicago",
+     13,
+     19
+    ],
+    [
+     12,
+     "TOR",
+     "Toronto",
+     13,
+     19
+    ],
+    [
+     13,
+     "BKN",
+     "Brooklyn",
+     12,
+     21
+    ],
+    [
+     14,
+     "WAS",
+     "Washington",
+     12,
+     21
+    ],
+    [
+     15,
+     "MIL",
+     "Milwaukee",
+     5,
+     29
+    ]
+   ],
+   "conf": "Est",
+   "homme": {
+    "nom": "Jayson Tatum",
+    "club": "BOS",
+    "photo": "img/cut/tatum.png",
+    "texte": "Meilleur marqueur de Boston, qui reste sur 9 victoires de suite.",
+    "chiffres": [
+     [
+      "27,8",
+      "points par match"
+     ],
+     [
+      "28",
+      "matchs joués"
+     ]
+    ]
+   },
+   "compos": "Les cinq de départ sont annoncés environ 30 minutes avant le coup d'envoi. Statuts des joueurs : rapport ESPN du 29 décembre, à confirmer avant le match.",
+   "derniers": {
+    "dom": [
+     {
+      "date": "2026-12-29",
+      "comp": "NBA",
+      "adv": "ATL",
+      "nom": "Atlanta",
+      "lieu": "ext",
+      "score": "112-111",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-26",
+      "comp": "NBA",
+      "adv": "DET",
+      "nom": "Detroit",
+      "lieu": "dom",
+      "score": "106-115",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-23",
+      "comp": "NBA",
+      "adv": "MIA",
+      "nom": "Miami",
+      "lieu": "ext",
+      "score": "110-143",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-21",
+      "comp": "NBA",
+      "adv": "MIA",
+      "nom": "Miami",
+      "lieu": "ext",
+      "score": "128-122",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-19",
+      "comp": "NBA",
+      "adv": "DAL",
+      "nom": "Dallas",
+      "lieu": "ext",
+      "score": "128-107",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-18",
+      "comp": "NBA",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "ext",
+      "score": "107-111",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-16",
+      "comp": "NBA",
+      "adv": "UTA",
+      "nom": "Utah",
+      "lieu": "dom",
+      "score": "131-96",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-14",
+      "comp": "NBA",
+      "adv": "MIA",
+      "nom": "Miami",
+      "lieu": "dom",
+      "score": "120-125",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-13",
+      "comp": "NBA",
+      "adv": "HOU",
+      "nom": "Houston",
+      "lieu": "dom",
+      "score": "115-107",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-10",
+      "comp": "NBA",
+      "adv": "ORL",
+      "nom": "Orlando",
+      "lieu": "ext",
+      "score": "101-106",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-07",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "dom",
+      "score": "91-118",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-03",
+      "comp": "NBA",
+      "adv": "CLE",
+      "nom": "Cleveland",
+      "lieu": "dom",
+      "score": "104-116",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-12-01",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "dom",
+      "score": "123-117",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-28",
+      "comp": "NBA",
+      "adv": "IND",
+      "nom": "Indiana",
+      "lieu": "dom",
+      "score": "108-107",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-25",
+      "comp": "NBA",
+      "adv": "CHA",
+      "nom": "Charlotte",
+      "lieu": "ext",
+      "score": "105-107",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-23",
+      "comp": "NBA",
+      "adv": "CLE",
+      "nom": "Cleveland",
+      "lieu": "dom",
+      "score": "122-108",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-22",
+      "comp": "NBA",
+      "adv": "DEN",
+      "nom": "Denver",
+      "lieu": "dom",
+      "score": "145-151",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-20",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "dom",
+      "score": "94-98",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-18",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "ext",
+      "score": "107-137",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-16",
+      "comp": "NBA",
+      "adv": "CLE",
+      "nom": "Cleveland",
+      "lieu": "ext",
+      "score": "126-115",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-14",
+      "comp": "NBA",
+      "adv": "MIN",
+      "nom": "Minnesota",
+      "lieu": "ext",
+      "score": "106-117",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-13",
+      "comp": "NBA",
+      "adv": "ATL",
+      "nom": "Atlanta",
+      "lieu": "dom",
+      "score": "125-117",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-11",
+      "comp": "NBA",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "dom",
+      "score": "119-124",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-08",
+      "comp": "NBA",
+      "adv": "PHI",
+      "nom": "Philadelphie",
+      "lieu": "dom",
+      "score": "121-127",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-04",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "ext",
+      "score": "135-105",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-02",
+      "comp": "NBA",
+      "adv": "PHI",
+      "nom": "Philadelphie",
+      "lieu": "ext",
+      "score": "126-107",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-30",
+      "comp": "NBA",
+      "adv": "BOS",
+      "nom": "Boston",
+      "lieu": "ext",
+      "score": "125-111",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-28",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "dom",
+      "score": "127-133",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-26",
+      "comp": "NBA",
+      "adv": "BOS",
+      "nom": "Boston",
+      "lieu": "ext",
+      "score": "134-99",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-24",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "dom",
+      "score": "120-124",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-10-23",
+      "comp": "NBA",
+      "adv": "MIL",
+      "nom": "Milwaukee",
+      "lieu": "ext",
+      "score": "125-132",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-21",
+      "comp": "NBA",
+      "adv": "TOR",
+      "nom": "Toronto",
+      "lieu": "ext",
+      "score": "135-92",
+      "res": "D",
+      "note": ""
+     }
+    ],
+    "ext": [
+     {
+      "date": "2026-12-28",
+      "comp": "NBA",
+      "adv": "CLE",
+      "nom": "Cleveland",
+      "lieu": "dom",
+      "score": "134-120",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-25",
+      "comp": "NBA",
+      "adv": "MIA",
+      "nom": "Miami",
+      "lieu": "dom",
+      "score": "131-85",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-23",
+      "comp": "NBA",
+      "adv": "POR",
+      "nom": "Portland",
+      "lieu": "dom",
+      "score": "107-104",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-20",
+      "comp": "NBA",
+      "adv": "DET",
+      "nom": "Detroit",
+      "lieu": "dom",
+      "score": "118-115",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-18",
+      "comp": "NBA",
+      "adv": "UTA",
+      "nom": "Utah",
+      "lieu": "dom",
+      "score": "144-129",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-16",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "dom",
+      "score": "119-114",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-14",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "dom",
+      "score": "134-103",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-13",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "ext",
+      "score": "105-115",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-08",
+      "comp": "NBA",
+      "adv": "ATL",
+      "nom": "Atlanta",
+      "lieu": "ext",
+      "score": "97-111",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-05",
+      "comp": "NBA",
+      "adv": "DET",
+      "nom": "Detroit",
+      "lieu": "ext",
+      "score": "103-117",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-12-02",
+      "comp": "NBA",
+      "adv": "CHA",
+      "nom": "Charlotte",
+      "lieu": "dom",
+      "score": "105-99",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-30",
+      "comp": "NBA",
+      "adv": "DAL",
+      "nom": "Dallas",
+      "lieu": "ext",
+      "score": "101-125",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-29",
+      "comp": "NBA",
+      "adv": "SAS",
+      "nom": "San Antonio",
+      "lieu": "ext",
+      "score": "126-105",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-27",
+      "comp": "NBA",
+      "adv": "ATL",
+      "nom": "Atlanta",
+      "lieu": "dom",
+      "score": "86-87",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-24",
+      "comp": "NBA",
+      "adv": "WAS",
+      "nom": "Washington",
+      "lieu": "ext",
+      "score": "116-131",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-22",
+      "comp": "NBA",
+      "adv": "GSW",
+      "nom": "Golden State",
+      "lieu": "ext",
+      "score": "88-87",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-21",
+      "comp": "NBA",
+      "adv": "SAC",
+      "nom": "Sacramento",
+      "lieu": "ext",
+      "score": "97-96",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-18",
+      "comp": "NBA",
+      "adv": "DEN",
+      "nom": "Denver",
+      "lieu": "ext",
+      "score": "105-101",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-16",
+      "comp": "NBA",
+      "adv": "ORL",
+      "nom": "Orlando",
+      "lieu": "dom",
+      "score": "105-115",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-15",
+      "comp": "NBA",
+      "adv": "DAL",
+      "nom": "Dallas",
+      "lieu": "dom",
+      "score": "131-94",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-11",
+      "comp": "NBA",
+      "adv": "TOR",
+      "nom": "Toronto",
+      "lieu": "ext",
+      "score": "93-98",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-10",
+      "comp": "NBA",
+      "adv": "PHI",
+      "nom": "Philadelphie",
+      "lieu": "ext",
+      "score": "101-123",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-08",
+      "comp": "NBA",
+      "adv": "MIL",
+      "nom": "Milwaukee",
+      "lieu": "ext",
+      "score": "97-117",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-06",
+      "comp": "NBA",
+      "adv": "CHA",
+      "nom": "Charlotte",
+      "lieu": "ext",
+      "score": "80-119",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-04",
+      "comp": "NBA",
+      "adv": "MIL",
+      "nom": "Milwaukee",
+      "lieu": "dom",
+      "score": "109-102",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-11-02",
+      "comp": "NBA",
+      "adv": "HOU",
+      "nom": "Houston",
+      "lieu": "ext",
+      "score": "109-93",
+      "res": "D",
+      "note": ""
+     },
+     {
+      "date": "2026-11-01",
+      "comp": "NBA",
+      "adv": "ORL",
+      "nom": "Orlando",
+      "lieu": "ext",
+      "score": "97-108",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-30",
+      "comp": "NBA",
+      "adv": "CHI",
+      "nom": "Chicago",
+      "lieu": "dom",
+      "score": "125-111",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-27",
+      "comp": "NBA",
+      "adv": "BKN",
+      "nom": "Brooklyn",
+      "lieu": "dom",
+      "score": "125-124",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-26",
+      "comp": "NBA",
+      "adv": "CHI",
+      "nom": "Chicago",
+      "lieu": "dom",
+      "score": "134-99",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-23",
+      "comp": "NBA",
+      "adv": "NYK",
+      "nom": "New York",
+      "lieu": "dom",
+      "score": "107-103",
+      "res": "V",
+      "note": ""
+     },
+     {
+      "date": "2026-10-20",
+      "comp": "NBA",
+      "adv": "DET",
+      "nom": "Detroit",
+      "lieu": "ext",
+      "score": "121-113",
+      "res": "D",
+      "note": ""
+     }
+    ]
+   },
    "feuille": 2,
    "nf": 2,
    "bonus": false
