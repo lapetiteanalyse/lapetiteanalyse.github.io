@@ -366,7 +366,7 @@ function home(){
   const items=dayItems(today,today);
   return `<h2 class="t bb">Les avis <span class="grad">du jour</span></h2><p style="color:var(--soft);margin:-4px 0 6px;text-transform:capitalize">${esc(fd(today))}</p>
   ${items.length?`<div class="cgrid">${items.map(x=>`<div>${x}</div>`).join('')}</div>`:'<p class="empty">Pas encore d\'avis aujourd\'hui.</p>'}
-  ${(()=>{const tm=new Date(Date.now()+864e5).toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});const L=Object.entries(D.matchs).filter(([,m])=>m.date===tm&&m.locked).sort((a,b)=>(a[1].feuille||0)-(b[1].feuille||0));
+  ${(()=>{const tm=new Date(Date.now()+864e5).toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});const L=Object.entries(D.matchs).filter(([,m])=>m.date===tm&&m.locked).sort((a,b)=>(a[1].bonus?99:(a[1].feuille||0))-(b[1].bonus?99:(b[1].feuille||0)));
     return L.length?`<h3 class="sec bb">Demain</h3><div class="cgrid">${L.map(([id,m])=>`<div>${(m.feuille===1?FHEAD(m):'')+card(id,m)}</div>`).join('')}</div>`:''})()}
   <h3 class="sec bb">La série</h3>${perf()}${perfBonus()}
   <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span class="bb" style="font-size:26px">La feuille de match</span><span class="ftag">CHAQUE SOIR</span></div><p style="color:var(--soft);margin:8px 0 0">Je passe tous les matchs de la soirée aux mêmes critères : classement, forme, lieu du match, face-à-face, absents. Je ne garde que ceux où les stats ont vraiment quelque chose à dire, <b style="color:#fff">2 ou 3 feuilles</b>. Elles sortent d'abord en vidéo, puis ici.</p></div>`;
@@ -604,7 +604,7 @@ function hist(){
 }
 const FHEAD=m=>`</div><div class="fhead"><div class="bb">La feuille de <span class="grad">match</span></div><p>${m.nf} matchs passés aux mêmes critères, gardés parce que les stats ont vraiment quelque chose à dire. En vidéo d'abord, puis ici.</p></div><div>`;
 function dayItems(sel,today){
-  const ms=Object.entries(D.matchs).filter(([,m])=>m.date===sel).sort((a,b)=>(a[1].feuille||0)-(b[1].feuille||0));
+  const ms=Object.entries(D.matchs).filter(([,m])=>m.date===sel).sort((a,b)=>(a[1].bonus?99:(a[1].feuille||0))-(b[1].bonus?99:(b[1].feuille||0)));
   const hs=D.historique.filter(h=>h.date===sel&&!ms.some(([,m])=>m.dom&&(m.dom.ab===h.logo||m.ext.ab===h.logo)));
   let items=ms.map(([id,m])=>{const h=m.dom&&[...D.historique,...(D.historique_bonus||[])].find(x=>x.date===sel&&(x.logo===m.dom.ab||x.logo===m.ext.ab));
     if(m.locked)return (m.feuille===1?FHEAD(m):'')+card(id,m);
