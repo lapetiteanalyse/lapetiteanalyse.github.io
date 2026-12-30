@@ -19980,6 +19980,15 @@
    "ctx": "Everton – Man City · Premier League",
    "score": "0-0",
    "ok": true
+  },
+  {
+   "date": "2026-12-30",
+   "sport": "foot",
+   "avis": "Arsenal ne perd pas",
+   "logo": "ARS",
+   "ctx": "Fulham – Arsenal · Premier League",
+   "score": "1-2",
+   "ok": true
   }
  ]
 }
