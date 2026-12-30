@@ -242,6 +242,7 @@ footer a{color:var(--soft)}
 .past{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;margin:12px 0}
 .past .sc{font-size:36px}
 .bonus{border-style:dashed;margin:12px 0}
+.hbonus{margin-top:22px}
 /* ordinateur */
 .narrow{max-width:760px;margin-left:auto;margin-right:auto}
 @media (min-width:900px){
@@ -600,7 +601,10 @@ function hist(){
     ${L.length?L.map(h=>`<div class="card hist">${h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`}${logo(h.logo,'s')}<div><div class="bb">${esc(h.avis)}</div><small>${esc(fd(h.date,{day:'numeric',month:'short'}))} · ${esc(h.ctx)}</small></div><span class="sc">${esc(h.score||'—')}</span></div>`).join(''):'<p class="empty">Aucun avis pour l\'instant.</p>'}</section>`};
   return `<h2 class="t bb">L'historique <span class="grad">complet</span></h2><p style="color:var(--soft);margin:0 0 8px">Chaque avis reste en ligne, réussi ou raté. Rien n'est supprimé.</p>${perf()}${perfBonus()}
   <div class="fbar">${fsel('lpaHS',hs,[['all','Tous les sports'],['foot','⚽ Foot'],['basket','🏀 Basket']])}${fsel('lpaHR',hr,[['all','Tous les résultats'],['ok','Avis validés'],['ko','Avis ratés'],['wait','En attente']])}</div>
-  <div class="hcols ${hs!=='all'?'one':''}">${hs!=='basket'?col('foot','Foot','⚽'):''}${hs!=='foot'?col('basket','Basket','🏀'):''}</div>`;
+  <div class="hcols ${hs!=='all'?'one':''}">${hs!=='basket'?col('foot','Foot','⚽'):''}${hs!=='foot'?col('basket','Basket','🏀'):''}</div>
+  ${(()=>{const L=(D.historique_bonus||[]).slice().reverse().filter(h=>(hs==='all'||h.sport===hs)&&(hr==='all'||(hr==='ok'?h.ok===true:hr==='ko'?h.ok===false:h.ok===null))),done=L.filter(h=>h.ok!==null),w=done.filter(h=>h.ok).length;
+    return `<section class="hcol hbonus"><div class="hhead"><span class="bb">Les avis bonus <span style="color:#c8f53c;font-size:.7em;letter-spacing:.5px">· EXCLUSIF SITE</span></span><span class="pill ${done.length&&w===done.length?'g':''}">${w} sur ${done.length}</span></div>
+    ${L.length?L.map(h=>`<div class="card hist bonusp">${h.ok===null?'<span class="dot q">?</span>':`<span class="dot ${h.ok?'w':'l'}">${h.ok?'✓':'✗'}</span>`}${logo(h.logo,'s')}<div><div class="bb">${esc(h.avis)}</div><small>${esc(fd(h.date,{day:'numeric',month:'short'}))} · ${h.sport==='foot'?'⚽':'🏀'} ${esc(h.ctx)}</small></div><span class="sc">${esc(h.score||'—')}</span></div>`).join(''):'<p class="empty">Aucun avis bonus pour ce filtre.</p>'}</section>`})()}`;
 }
 const FHEAD=m=>`</div><div class="fhead"><div class="bb">La feuille de <span class="grad">match</span></div><p>${m.nf} matchs passés aux mêmes critères, gardés parce que les stats ont vraiment quelque chose à dire. En vidéo d'abord, puis ici.</p></div><div>`;
 function dayItems(sel,today){
