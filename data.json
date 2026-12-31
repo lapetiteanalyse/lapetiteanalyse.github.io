@@ -2417,7 +2417,8 @@
       [
        "Alperen Şengün",
        "À vérifier",
-       "Incertain"
+       "Incertain",
+       "sengun"
       ],
       [
        "Fred VanVleet",
@@ -2429,22 +2430,26 @@
       [
        "Chet Holmgren",
        "",
-       "Absent"
+       "Absent",
+       "holmgren"
       ],
       [
        "Jalen Williams",
        "",
-       "Absent"
+       "Absent",
+       "jalenwilliams"
       ],
       [
        "Isaiah Hartenstein",
        "",
-       "Absent"
+       "Absent",
+       "hartenstein"
       ],
       [
        "Cason Wallace",
        "",
-       "Absent"
+       "Absent",
+       "wallace"
       ]
      ]
     },
@@ -6965,34 +6970,40 @@
       [
        "Keegan Murray",
        "",
-       "Absent"
+       "Absent",
+       "kmurray"
       ],
       [
        "Leaky Black",
        "",
-       "Absent"
+       "Absent",
+       "black"
       ],
       [
        "Ben Simmons",
        "",
-       "Absent"
+       "Absent",
+       "simmons"
       ]
      ],
      "ext": [
       [
        "Joel Embiid",
        "",
-       "Incertain"
+       "Incertain",
+       "embiid"
       ],
       [
        "LeBron James",
        "",
-       "Incertain"
+       "Incertain",
+       "lebron"
       ],
       [
        "Ariel Hukporti",
        "",
-       "Absent"
+       "Absent",
+       "hukporti"
       ]
      ]
     },
@@ -9622,49 +9633,58 @@
       [
        "Jalen Williams",
        "",
-       "Absent"
+       "Absent",
+       "jalenwilliams"
       ],
       [
        "Jaylin Williams",
        "",
-       "Absent"
+       "Absent",
+       "jaylinwilliams"
       ],
       [
        "Chet Holmgren",
        "",
-       "Absent"
+       "Absent",
+       "holmgren"
       ],
       [
        "Cason Wallace",
        "",
-       "Absent"
+       "Absent",
+       "wallace"
       ],
       [
        "Thomas Sorber",
        "",
-       "Absent"
+       "Absent",
+       "sorber"
       ],
       [
        "Ajay Mitchell",
        "",
-       "Absent"
+       "Absent",
+       "ajaymitchell"
       ]
      ],
      "ext": [
       [
        "Kyle Kuzma",
        "",
-       "Absent"
+       "Absent",
+       "kuzma"
       ],
       [
        "Jaime Jaquez Jr.",
        "",
-       "Absent"
+       "Absent",
+       "jaquez"
       ],
       [
        "Myles Turner",
        "",
-       "Absent"
+       "Absent",
+       "turner"
       ]
      ]
     },
@@ -12370,54 +12390,64 @@
       [
        "Pascal Siakam",
        "",
-       "Incertain"
+       "Incertain",
+       "siakam"
       ],
       [
        "Jarace Walker",
        "",
-       "Incertain"
+       "Incertain",
+       "jwalker"
       ],
       [
        "Tyrese Haliburton",
        "",
-       "Absent"
+       "Absent",
+       "haliburton"
       ],
       [
        "Ben Sheppard",
        "",
-       "Absent"
+       "Absent",
+       "sheppard"
       ],
       [
        "Quenton Jackson",
        "",
-       "Absent"
+       "Absent",
+       "qjackson"
       ]
      ],
      "ext": [
       [
        "Darius Garland",
        "",
-       "Incertain"
+       "Incertain",
+       "garland"
       ],
       [
        "Isaiah Jackson",
        "",
-       "Incertain"
+       "Incertain",
+       "isaiahjackson"
       ],
       [
        "Baba Miller",
        "",
-       "Incertain"
+       "Incertain",
+       "babamiller"
       ],
       [
        "Bradley Beal",
        "",
-       "Absent"
+       "Absent",
+       "beal"
       ],
       [
        "Jordan Miller",
        "",
-       "Absent"
+       "Absent",
+       "jordanmiller"
       ]
      ]
     },
@@ -15092,7 +15122,8 @@
       [
        "Saddiq Bey",
        "",
-       "Incertain"
+       "Incertain",
+       "bey"
       ]
      ]
     },
@@ -15901,19 +15932,31 @@
       "Zion Williamson",
       22.3,
       30,
-      "zion"
+      "zion",
+      21.3,
+      17,
+      23.6,
+      13
      ],
      [
       "Jeremiah Fears",
       15.1,
       34,
-      "fears"
+      "fears",
+      15.6,
+      19,
+      14.1,
+      16
      ],
      [
       "Derik Queen",
       10.9,
       34,
-      "queen"
+      "queen",
+      8.9,
+      18,
+      13.1,
+      16
      ]
     ],
     "note": "Points par match en saison régulière NBA (sources ESPN et basketball-reference, au 30 décembre). Trey Murphy III a été transféré à Brooklyn."
@@ -18370,19 +18413,31 @@
       "Norman Powell",
       21.2,
       21,
-      "powell"
+      "powell",
+      22.9,
+      8,
+      20.2,
+      13
      ],
      [
       "Caleb Wilson",
       17.9,
       11,
-      "cwilson"
+      "cwilson",
+      15.7,
+      6,
+      20.5,
+      5
      ],
      [
       "Matas Buzelis",
       15.6,
       31,
-      "buzelis"
+      "buzelis",
+      16.4,
+      17,
+      14.6,
+      14
      ]
     ],
     "ext": [
@@ -18390,19 +18445,31 @@
       "Jayson Tatum",
       27.8,
       28,
-      "tatum"
+      "tatum",
+      29.8,
+      12,
+      26.3,
+      16
      ],
      [
       "Paul George",
       18.5,
       25,
-      "george"
+      "george",
+      16.7,
+      13,
+      20.4,
+      12
      ],
      [
       "Derrick White",
       13.9,
       29,
-      "white"
+      "white",
+      15.6,
+      13,
+      12.5,
+      16
      ]
     ],
     "note": "Points par match en saison régulière NBA (source basketball-reference, au 29 décembre)"
