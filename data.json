@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30",
+ "maj": "2026-12-31",
  "aujourdhui": "cry-ars-2026-12-27",
  "historique": [
   {
@@ -117,6 +117,24 @@
    "logo": "IND",
    "ctx": "Indiana – LA Clippers · NBA",
    "score": "120-118",
+   "ok": true
+  },
+  {
+   "date": "2026-12-30",
+   "sport": "basket",
+   "avis": "Victoire de Detroit",
+   "logo": "DET",
+   "ctx": "Detroit – New Orleans · NBA",
+   "score": "115-97",
+   "ok": true
+  },
+  {
+   "date": "2026-12-30",
+   "sport": "basket",
+   "avis": "Victoire de Boston",
+   "logo": "BOS",
+   "ctx": "Chicago – Boston · NBA",
+   "score": "100-115",
    "ok": true
   }
  ],
