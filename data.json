@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "aujourdhui": "cry-ars-2026-12-27",
  "historique": [
   {
@@ -135,6 +135,33 @@
    "logo": "BOS",
    "ctx": "Chicago – Boston · NBA",
    "score": "100-115",
+   "ok": true
+  },
+  {
+   "date": "2026-12-31",
+   "sport": "basket",
+   "avis": "Victoire de Cleveland",
+   "logo": "CLE",
+   "ctx": "Cleveland – LA Clippers · NBA",
+   "score": "135-123",
+   "ok": true
+  },
+  {
+   "date": "2026-12-31",
+   "sport": "basket",
+   "avis": "Victoire d'Atlanta",
+   "logo": "ATL",
+   "ctx": "Atlanta – Milwaukee · NBA",
+   "score": "128-111",
+   "ok": true
+  },
+  {
+   "date": "2026-12-31",
+   "sport": "basket",
+   "avis": "Victoire des Lakers",
+   "logo": "LAL",
+   "ctx": "New Orleans – LA Lakers · NBA",
+   "score": "111-116",
    "ok": true
   }
  ],
@@ -27478,6 +27505,15 @@
    "logo": "ARS",
    "ctx": "Fulham – Arsenal · Premier League",
    "score": "1-2",
+   "ok": true
+  },
+  {
+   "date": "2026-12-31",
+   "sport": "basket",
+   "avis": "Victoire de San Antonio",
+   "logo": "SAS",
+   "ctx": "Charlotte – San Antonio · NBA",
+   "score": "93-115",
    "ok": true
   }
  ]
