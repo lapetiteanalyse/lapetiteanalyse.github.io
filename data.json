@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "aujourdhui": "cry-ars-2026-12-27",
  "historique": [
   {
@@ -162,6 +162,33 @@
    "logo": "LAL",
    "ctx": "New Orleans – LA Lakers · NBA",
    "score": "111-116",
+   "ok": true
+  },
+  {
+   "date": "2027-01-01",
+   "sport": "basket",
+   "avis": "Victoire de San Antonio",
+   "logo": "SAS",
+   "ctx": "Washington – San Antonio · NBA",
+   "score": "101-120",
+   "ok": true
+  },
+  {
+   "date": "2027-01-01",
+   "sport": "basket",
+   "avis": "Victoire de Toronto",
+   "logo": "TOR",
+   "ctx": "Toronto – LA Clippers · NBA",
+   "score": "130-95",
+   "ok": true
+  },
+  {
+   "date": "2027-01-01",
+   "sport": "basket",
+   "avis": "Victoire de Philadelphie",
+   "logo": "PHI",
+   "ctx": "Milwaukee – Philadelphie · NBA",
+   "score": "101-113",
    "ok": true
   }
  ],
@@ -35198,6 +35225,15 @@
    "logo": "SAS",
    "ctx": "Charlotte – San Antonio · NBA",
    "score": "93-115",
+   "ok": true
+  },
+  {
+   "date": "2027-01-01",
+   "sport": "basket",
+   "avis": "Victoire de Boston",
+   "logo": "BOS",
+   "ctx": "Utah – Boston · NBA",
+   "score": "107-121",
    "ok": true
   }
  ]
